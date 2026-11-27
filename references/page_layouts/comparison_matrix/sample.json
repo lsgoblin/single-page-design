@@ -1,0 +1,12 @@
+{
+  "template_id": "comparison_matrix",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/comparison_matrix",
+  "preview": "preview.png",
+  "preview_kind": "powerpoint-render",
+  "note": "独立演示文案及数据；PowerPoint 实际渲染。",
+  "source": {
+    "reference_structure": "06_对比/01_功能对比表.jpg",
+    "asset_policy": "仅借鉴构图，版式几何为独立重绘。"
+  }
+}

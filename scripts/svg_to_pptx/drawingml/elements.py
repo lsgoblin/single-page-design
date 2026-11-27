@@ -31,7 +31,7 @@ from pptx_effects import (
     preserved_native_effect_xml,
 )
 from hyperlink_contract import svg_hyperlink_href
-from pptx_to_svg.preset_authoring import AUTHORING_ATTR, AUTHORING_VALUE
+from pptx_shapes.preset_authoring import AUTHORING_ATTR, AUTHORING_VALUE
 from resource_paths import (
     resolve_external_image_reference,
     svg_image_payload_error,

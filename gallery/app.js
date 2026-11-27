@@ -7,7 +7,7 @@ const VIEW_META = {
   layouts: { title: '版式', desc: '一页 PPT 的完整版式：结构规格、SVG 原型与可替换素材。' },
   styles: { title: '图片风格', desc: '以你的图片为起点，改造成不同视觉风格；样张只说明风格。' },
   palettes: { title: '配色', desc: '56 组五色配色，三种模式共用；选用后回到对话说明用途。' },
-  projects: { title: '作品', desc: '已生成作品的预览与导出；修改仍在对话里进行。' },
+  projects: { title: '作品', desc: '预览已排好的单页作品；内容仍在对话中修改。' },
 };
 
 const state = {
@@ -203,7 +203,7 @@ function introPanel() {
       el('li', {}, el('b', { text: '浏览' }), '按类别看版式、图片风格和配色；点开卡片看大图与说明。'),
       el('li', {}, el('b', { text: '选用' }), '在详情里点「选用」，展厅会把选择写进本次任务。'),
       el('li', {}, el('b', { text: '回对话' }), '告诉技能用途、文案和修改要求；成品仍由技能生成。')),
-    el('p', { class: 'intro-note', text: '浏览器不编辑内容，也不代替 PPT 流程里的确认节点。' }));
+    el('p', { class: 'intro-note', text: '展厅不编辑内容、不导出作品。' }));
 }
 
 function renderResource(kind, item) {
@@ -256,12 +256,7 @@ function renderProject(item) {
   if (item.unavailable) addMeta(dl, '状态', '工作目录不可用');
   detail.append(dl);
 
-  const status = el('p', { class: 'export-status' });
-  const actions = el('div');
-  const button = el('button', { type: 'button', class: 'primary', text: '导出这一页 PPTX' });
-  button.addEventListener('click', () => startExport(item, button, status, actions));
-  detail.append(button, status, actions);
-  detail.append(el('p', { class: 'detail-note', text: '导出需要可用的 SVG 渲染器（CairoSVG）；正式 PPT 仍按原流程检查与导出。' }));
+  detail.append(el('p', { class: 'detail-note', text: '此处仅预览；以 single_page.py export 导出 PPTX 和 PNG。' }));
 }
 
 function addMeta(dl, label, value) {
@@ -359,43 +354,6 @@ async function copySelection() {
       toast('复制失败，请手动记录选择。');
     }
     area.remove();
-  }
-}
-
-async function startExport(item, button, status, actions) {
-  button.disabled = true;
-  status.textContent = '正在导出…';
-  try {
-    const { job } = await api('/api/export', { method: 'POST', body: JSON.stringify({ project: item.id }) });
-    const poll = async () => {
-      try {
-        const jobState = await api('/api/job?id=' + encodeURIComponent(job));
-        if (jobState.status === 'running') {
-          setTimeout(poll, 700);
-          return;
-        }
-        if (jobState.status === 'error') {
-          status.textContent = jobState.error || '导出失败。';
-          button.disabled = false;
-          return;
-        }
-        status.textContent = `导出完成：${jobState.filename}`;
-        actions.replaceChildren(el('a', {
-          class: 'download',
-          href: `/api/download?id=${encodeURIComponent(item.id)}&key=${encodeURIComponent(TOKEN)}`,
-          text: '下载 PPTX',
-        }));
-        button.textContent = '重新导出';
-        button.disabled = false;
-      } catch (error) {
-        status.textContent = error.message;
-        button.disabled = false;
-      }
-    };
-    setTimeout(poll, 600);
-  } catch (error) {
-    status.textContent = error.message;
-    button.disabled = false;
   }
 }
 

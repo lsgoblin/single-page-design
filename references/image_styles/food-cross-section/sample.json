@@ -1,0 +1,18 @@
+{
+  "template_id": "food-cross-section",
+  "mode": "image-transform",
+  "template": "templates/image_styles/food-cross-section/template.json",
+  "preview": "preview.jpg",
+  "preview_kind": "style-reference",
+  "note": "核心是剖面，不是摆盘。",
+  "source": {
+    "platform": "X",
+    "post_type": "文生图",
+    "author": "AllaAisling",
+    "url": "https://x.com/AllaAisling/status/2025686032700805436",
+    "published": "2026-02-22",
+    "collected": "2026-11-25"
+  },
+  "license": "CC BY 4.0",
+  "attribution": "AllaAisling（https://x.com/AllaAisling/status/2025686032700805436），经 jau123/nanobanana-trending-prompts 整理，CC BY 4.0"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "product-exploded",
+  "name": "产品爆炸拆解",
+  "use_when": "3C/硬件/工业产品说明",
+  "composition": "方形 1:1；产品居中炸开，零件沿轴向排列，背景纯白。",
+  "material": "高精度 3D 渲染、金属与塑料质感、细标注线。",
+  "identity": "产品可换，保留拆解轴向与零件顺序。",
+  "text": "可选零件标注。",
+  "avoid": "照片、手绘、暗背景。",
+  "aspect": "1:1",
+  "slots": [
+    "产品",
+    "零件",
+    "标注（可空）"
+  ],
+  "tags": [
+    "产品",
+    "爆炸图",
+    "3C",
+    "广告"
+  ],
+  "prompt_language": "en",
+  "prompt_assembly": "源提示词为英文；把 [product] 换成用户图片中的设备，保留爆炸轴向与零件顺序。",
+  "source_prompt": "Create an exploded products with inner mechanics [product], high-end product advertising, white seamless background, exploded view with inner mechanics revealed, outer shell hovering above core, micro screws and components suspended, perfect alignment guides implied, crisp soft shadow, ultra realistic, macro product photography, 100mm lens look, f/8, 8k, 1:1",
+  "origin": "X @azed_ai · 2026-01-11 · https://x.com/azed_ai/status/2010350005870276897",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "poster-layout",
+  "reference": "references/image_styles/product-exploded/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "license": "CC BY 4.0",
+  "attribution": "azed_ai（https://x.com/azed_ai/status/2010350005870276897），经 jau123/nanobanana-trending-prompts 整理，CC BY 4.0"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "search-and-find-illustration",
+  "name": "密集寻找插画",
+  "use_when": "儿童内容、活动海报、互动插画",
+  "composition": "横幅 3:2；满幅手绘场景，人物与物件密度高，边缘不留白。",
+  "material": "钢笔线稿 + 水彩上色，纸张纹理，细节丰富。",
+  "identity": "场景可换（市集、车站、校园），保留密集度与找物线索。",
+  "text": "默认无字；需要时在角落加一句提示。",
+  "avoid": "照片、3D、留白过多、扁平矢量。",
+  "aspect": "3:2",
+  "slots": [
+    "场景",
+    "目标物",
+    "提示语（可空）"
+  ],
+  "tags": [
+    "插画",
+    "密集",
+    "手绘",
+    "互动"
+  ],
+  "prompt_language": "en",
+  "prompt_assembly": "源提示词为英文；把场景换成用户图片中的地点，保留满幅密度与找物线索。",
+  "source_prompt": "Highly detailed, hand-drawn crowded search-and-find illustration, vertical composition. Scene: [CITY / LOCATION] in a lively, busy moment — [SPECIFIC ENVIRONMENT: street market / park / subway entrance / rooftop / waterfront]. Filled with hundreds of small characters doing unique activities: [LIST 5–10 MICRO-SCENES: street musicians, food vendors, tourists taking photos, dogs, cyclists, performers, etc.]. Include dense environmental storytelling: [OBJECTS: signs, vehicles, architecture details, storefronts, props, textures]. Main goal: hide a specific character (\"Kris\") naturally within the crowd. Kris description: [APPEARANCE: hair, face vibe] [OUTFIT: hoodie with graphic, colors] [POSE: walking, smiling, looking at camera, etc.] Kris should be: - visible but not obvious - not centered compositionally - similar scale to surrounding characters - blending into the environment Add a playful title panel in the corner: \"WHERE IS KRIS?\" Subtext: \"Can you find Kris in [LOCATION]?\" Style: - colorful, dense, highly detailed - clean linework, expressive characters - slightly exaggerated proportions - packed composition with minimal empty space Camera: wide angle, slightly elevated perspective, everything in focus Lighting: bright daylight, cheerful tones No references to existing characters, brands, or copyrighted IP.",
+  "origin": "X @Kris Kashtanova · 2026-04-22 · https://t.co/DkZT0KeTC5",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "image-restyle",
+  "reference": "references/image_styles/search-and-find-illustration/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "license": "CC BY 4.0",
+  "attribution": "Kris Kashtanova（https://t.co/DkZT0KeTC5），经 ToseaAI/awesome-gpt-image-2-prompts 整理，CC BY 4.0"
+}

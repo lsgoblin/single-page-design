@@ -1,0 +1,33 @@
+{
+  "id": "editorial-lookbook",
+  "name": "时装画册跨页",
+  "use_when": "服装品牌、系列发布、lookbook",
+  "composition": "竖幅 4:5；整幅人物/服装图，文字只在边角，网格严格。",
+  "material": "时尚摄影质感、自然光或棚光、低饱和高级灰。",
+  "identity": "模特与服装可换，保留画册式留白与字距。",
+  "text": "系列名 + 页码/季节小字，克制。",
+  "avoid": "电商白底、促销标签、花哨字体。",
+  "aspect": "4:5",
+  "slots": [
+    "模特",
+    "服装",
+    "系列名"
+  ],
+  "tags": [
+    "lookbook",
+    "时装",
+    "画册",
+    "编辑"
+  ],
+  "prompt_language": "en",
+  "prompt_assembly": "源提示词为英文；以用户图片中的人物与服装为准，保留画册式留白与边角小字。",
+  "source_prompt": "Editorial fashion lookbook, 4:5 aspect ratio, for a fictional brandcalled VINCO. Shoot a 6-image series for their debut collection. Thecreative direction references Italian archival graphic design (Olivetti,Archivio Grafica Italiana) colliding with late-90s Southern Californiastreetwear - sun-faded, slightly chaotic, but typographicallydisciplined. The collection lives between natural wine culture andskate utility. Models should feel like real people, not fashion models -specific faces, unselfconscious posture, midday outdoor light.Clothing is unstructured, earthy-toned with one fluorescent accentpiece per look. Typography appears in frame as physical objects -printed cards, stamped envelopes, event flyers held or worn or lyingnearby. Each image should feel like it was pulled from a differentcontext - a mailer, a record sleeve, a wine label, a race bib - butthey all belong to the same world. Gritty but considered. Sun-bleached but precise.",
+  "origin": "X @Justin Rands · 2026-04-22 · https://t.co/s9xIhjENm8",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "poster-layout",
+  "reference": "references/image_styles/editorial-lookbook/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "license": "CC BY 4.0",
+  "attribution": "Justin Rands（https://t.co/s9xIhjENm8），经 ToseaAI/awesome-gpt-image-2-prompts 整理，CC BY 4.0"
+}

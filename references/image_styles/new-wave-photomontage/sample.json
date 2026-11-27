@@ -1,0 +1,18 @@
+{
+  "template_id": "new-wave-photomontage",
+  "mode": "image-transform",
+  "template": "templates/image_styles/new-wave-photomontage/template.json",
+  "preview": "preview.jpg",
+  "preview_kind": "style-reference",
+  "note": "文字层是版式的一部分，改文案时保持三层结构。",
+  "source": {
+    "platform": "X",
+    "post_type": "文生图",
+    "author": "宝玉",
+    "url": "https://t.co/chr7nNcHNS",
+    "published": "2026-04-22",
+    "collected": "2026-11-25"
+  },
+  "license": "CC BY 4.0",
+  "attribution": "宝玉（https://t.co/chr7nNcHNS），经 ToseaAI/awesome-gpt-image-2-prompts 整理，CC BY 4.0"
+}

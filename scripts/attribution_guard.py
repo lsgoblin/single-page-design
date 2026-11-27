@@ -40,14 +40,7 @@ _REQUIRED_ATTRIBUTION_FILES = ("LICENSE",)
 _LICENSE_DIGEST = "80cefc234c1ec12a8cece4344f16300c634fa03df7891686fcf979e3828f0921"
 _REQUIRED_GATE_FILES = (
     "scripts/console_encoding.py",
-    "scripts/project_manager.py",
-    "scripts/project_management/cli.py",
-    "scripts/svg_quality_checker.py",
-    "scripts/svg_quality/cli.py",
-    "scripts/svg_to_pptx.py",
-    "scripts/svg_to_pptx/pptx_package/cli.py",
-    "scripts/register_template.py",
-    "scripts/template_preview_pptx.py",
+    "scripts/single_page.py",
 )
 _SKILL_GATE_MARKER = 'python3 "${SKILL_DIR}/scripts/attribution_guard.py"'
 _SECONDARY_GATE_FILE = "scripts/console_encoding.py"

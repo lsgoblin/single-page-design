@@ -1,0 +1,18 @@
+{
+  "template_id": "supermarket-pov-ad",
+  "mode": "image-transform",
+  "template": "templates/image_styles/supermarket-pov-ad/template.json",
+  "preview": "preview.jpg",
+  "preview_kind": "style-reference",
+  "note": "POV 视角是核心，产品可换。",
+  "source": {
+    "platform": "X",
+    "post_type": "文生图",
+    "author": "oggii_0",
+    "url": "https://x.com/oggii_0/status/2015451528929464593",
+    "published": "2026-01-25",
+    "collected": "2026-11-25"
+  },
+  "license": "CC BY 4.0",
+  "attribution": "oggii_0（https://x.com/oggii_0/status/2015451528929464593），经 jau123/nanobanana-trending-prompts 整理，CC BY 4.0"
+}

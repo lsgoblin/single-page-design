@@ -33,7 +33,7 @@ from typing import Optional
 from xml.etree import ElementTree as ET
 
 from console_encoding import configure_utf8_stdio
-from pptx_to_svg.preset_authoring import authored_preset_encoding
+from pptx_shapes.preset_authoring import authored_preset_encoding
 from svg_to_pptx.drawingml.utils import INHERITABLE_ATTRS
 
 configure_utf8_stdio()

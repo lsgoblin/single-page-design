@@ -1,0 +1,33 @@
+{
+  "id": "ruin-luxury-brochure",
+  "name": "废墟豪宅画册",
+  "use_when": "概念广告、品牌反差叙事、地产/建筑主题",
+  "composition": "竖幅 4:5；场景主体（废墟/工厂/空城）居中或偏一侧，大面积天空或墙体留白，角落小字像楼书。",
+  "material": "高清建筑摄影质感 + 做旧纸张与细衬线，冷暖对比。",
+  "identity": "场景可换（废墟、工厂、空城），保留地产画册的冷静秩序。",
+  "text": "少量小字（项目名/卖点），像楼书，不加装饰字。",
+  "avoid": "恐怖片打光、废墟探险风、满屏文字。",
+  "aspect": "4:5",
+  "slots": [
+    "场景",
+    "项目名",
+    "卖点短句"
+  ],
+  "tags": [
+    "概念广告",
+    "建筑",
+    "反差",
+    "画册"
+  ],
+  "prompt_language": "en",
+  "prompt_assembly": "源提示词为英文；把废墟场景换成用户图片中的主体，保留楼书式排版与小字层级。",
+  "source_prompt": "Post-apocalyptic ruin, but like a luxury real estate brochure",
+  "origin": "X @Kazım Taşkın · 2026-04-22 · https://t.co/Xtri6P1U7b",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "poster-layout",
+  "reference": "references/image_styles/ruin-luxury-brochure/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "license": "CC BY 4.0",
+  "attribution": "Kazım Taşkın（https://t.co/Xtri6P1U7b），经 ToseaAI/awesome-gpt-image-2-prompts 整理，CC BY 4.0"
+}

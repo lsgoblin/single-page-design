@@ -1,0 +1,12 @@
+{
+  "template_id": "quote_centered",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/quote_centered",
+  "preview": "preview.png",
+  "preview_kind": "powerpoint-render",
+  "note": "独立演示文案及数据；PowerPoint 实际渲染。",
+  "source": {
+    "reference_structure": "04_金句/01_极简引言页.jpg",
+    "asset_policy": "仅借鉴构图，版式几何为独立重绘。"
+  }
+}

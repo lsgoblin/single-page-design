@@ -1,0 +1,31 @@
+{
+  "id": "dessert-commercial",
+  "name": "甜品商业摄影",
+  "use_when": "甜品/烘焙广告、菜单、社媒",
+  "composition": "竖幅 3:4；主体占画面 2/3，浅景深，背景同色系。",
+  "material": "商业棚拍、糖霜/奶油/水果质感、柔光。",
+  "identity": "甜品可换，保留材质与光泽。",
+  "text": "默认无字。",
+  "avoid": "暗调、杂乱道具、过度滤镜。",
+  "aspect": "3:4",
+  "slots": [
+    "甜品",
+    "背景色"
+  ],
+  "tags": [
+    "甜品",
+    "商业摄影",
+    "美食广告"
+  ],
+  "prompt_language": "en",
+  "prompt_assembly": "源提示词为英文；以用户图片中的甜品为准，保留棚拍光与材质。",
+  "source_prompt": "{\n  \"resolution\": \"8K UHD\",\n  \"aspect_ratio\": \"3:4\",\n  \"image_style\": \"hyper-realistic commercial dessert photography\",\n  \"global_settings\": {\n    \"quality\": \"Ultra-high detail, razor-sharp focus, luxury dessert clarity\",\n    \"lighting\": \"Controlled studio lighting emphasizing texture, layers, and syrup highlights\",\n    \"motion\": \"Frozen mid-air elements with subtle gravity realism\",\n    \"background_style\": \"Solid or smooth gradient background, color varies per module\",\n    \"camera\": \"High-speed photography look, shallow to medium depth of field\",\n    \"post_processing\": \"Rich contrast, warm tones, natural shine, no artificial glow\"\n  },\n  \"modules\": { \"module_1_classic_baklava_stack_explosion\": {\n      \"scene_description\": \"A dramatic stack of classic pistachio baklava with flying syrup droplets\",\n      \"baklava\": {\n        \"type\": \"Traditional pistachio baklava\",\n        \"layers\": \"Ultra-thin phyllo layers clearly visible\",\n        \"cut\": \"Diamond-shaped pieces\",\n        \"position\": \"Stacked and floating mid-air\"\n      },\n      \"details\": {\n        \"nuts\": \"Finely ground bright green pistachios between layers\",\n        \"syrup\": \"Golden sugar syrup glistening on edges\"\n      },\n      \"motion_effects\": {\n        \"syrup\": \"Small syrup droplets splashing outward\",\n        \"crumbs\": \"Tiny phyllo flakes suspended in air\"\n      },\n      \"background\": {\n        \"color\": \"Deep emerald green\",\n        \"texture\": \"Smooth, seamless\"\n      }\n    }, \"module_2_minimal_baklava_plate_floating\": {\n      \"scene_description\": \"Minimalist premium baklava presentation with controlled floating crumbs\",\n      \"baklava\": {\n        \"type\": \"Single-layer pistachio baklava pieces\",\n        \"arrangement\": \"Neatly aligned rectangular cuts\",\n        \"surface\": \"Glossy with light syrup sheen\"\n      },\n      \"accent_elements\": {\n        \"nuts\": \"Crushed pistachio dust lightly floating\",\n        \"syrup\": \"Thin syrup drizzle frozen mid-air\"\n      },\n      \"motion_effects\": {\n        \"particles\": \"Subtle floating crumbs and nut dust\"\n      },\n      \"background\": {\n        \"color\": \"Warm beige\",\n        \"gradient\": \"Very soft tonal gradient\"\n      }\n    }, \"module_3_baklava_syrup_pour_drama\": {\n      \"scene_description\": \"Cinematic syrup pour over baklava stack\",\n      \"baklava\": {\n        \"type\": \"Thick stacked baklava slices\",\n        \"texture\": \"Highly detailed crispy layers\"\n      },\n      \"additional_elements\": {\n        \"syrup\": {\n          \"state\": \"Thick golden syrup pouring from above\",\n          \"motion\": \"Frozen in elegant flowing strands\"\n        },\n        \"nuts\": [\n          \"Whole pistachio kernels\",\n          \"Crushed pistachio fragments\"\n        ]\n      },\n      \"motion_effects\": {\n        \"splashes\": \"Micro syrup splashes on impact points\",\n        \"particles\": \"Floating nut fragments\"\n      },\n      \"background\": {\n        \"color\": \"Dark chocolate brown\",\n        \"tone\": \"High contrast, luxury feel\"\n      }\n    }, \"module_4_modern_baklava_floating_composition\": {\n      \"scene_description\": \"Modern deconstructed baklava composition in mid-air\",\n      \"elements\": {\n        \"phyllo\": \"Crispy golden phyllo sheets floating separately\",\n        \"nuts\": \"Pistachio layers suspended between sheets\",\n        \"syrup\": \"Glossy syrup threads connecting elements\"\n      },\n      \"motion_effects\": {\n        \"flakes\": \"Ultra-fine pastry flakes suspended\",\n        \"drops\": \"Minimal syrup droplets\"\n      },\n      \"background\": {\n        \"color\": \"Muted olive green\",\n        \"texture\": \"Smooth, seamless\"\n      }\n    }\n  },\n  \"negative_prompt\": [\n    \"text\",\n    \"logos\",\n    \"branding\",\n    \"hands\",\n    \"people\",\n    \"utensils\",\n    \"plates\",\n    \"tables\",\n    \"cartoon style\",\n    \"excessive syrup pooling\",\n    \"burnt pastry\",\n    \"overexposure\",\n    \"artificial glow\",\n    \"low detail textures\"\n  ]\n}",
+  "origin": "X @kaanakz · 2026-01-08 · https://x.com/kaanakz/status/2009204329236828239",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "poster-layout",
+  "reference": "references/image_styles/dessert-commercial/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "license": "CC BY 4.0",
+  "attribution": "kaanakz（https://x.com/kaanakz/status/2009204329236828239），经 jau123/nanobanana-trending-prompts 整理，CC BY 4.0"
+}

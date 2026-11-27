@@ -1,0 +1,31 @@
+{
+  "id": "food-cross-section",
+  "name": "美食剖面",
+  "use_when": "食品广告、菜单、食谱",
+  "composition": "横幅 16:9；主体居中，正切面朝向镜头，背景简洁，浅景深。",
+  "material": "电影级打光、湿润质感、层次清晰，轻微蒸汽。",
+  "identity": "菜品可换，保留剖面结构与分层。",
+  "text": "默认无字。",
+  "avoid": "俯拍平铺、卡通、过曝。",
+  "aspect": "16:9",
+  "slots": [
+    "菜品",
+    "背景"
+  ],
+  "tags": [
+    "美食广告",
+    "剖面",
+    "电影感"
+  ],
+  "prompt_language": "en",
+  "prompt_assembly": "源提示词为英文；把 [DISH] 换成用户图片中的食物，保留正切面与分层。",
+  "source_prompt": "Perfect cinematic cross-section cut through [DISH], sliced cleanly down the center revealing every internal layer in full detail. The cut face is facing the camera straight-on, like a geological diagram of flavor. Each visible layer is labeled with a thin horizontal line extending to the right — uppercase sans-serif \"[INGREDIENT NAME]\" with italic descriptor below. Background: flat matte [COLOR]. Lighting: dramatic side light from left casting long shadows, single warm spotlight on the cut face. Every texture hyperreal — visible moisture, air pockets, char, glaze, and steam. Mood: architectural food photography meets scientific illustration. Dish name \"[DISH NAME]\" in large elegant type at top. Subtitle: \"[TAGLINE]\". 4K, tack sharp, Style ref: Wes Anderson symmetry meets Michelin-star kitchen.",
+  "origin": "X @AllaAisling · 2026-02-22 · https://x.com/AllaAisling/status/2025686032700805436",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "poster-layout",
+  "reference": "references/image_styles/food-cross-section/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "license": "CC BY 4.0",
+  "attribution": "AllaAisling（https://x.com/AllaAisling/status/2025686032700805436），经 jau123/nanobanana-trending-prompts 整理，CC BY 4.0"
+}

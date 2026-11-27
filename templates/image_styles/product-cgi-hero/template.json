@@ -1,0 +1,33 @@
+{
+  "id": "product-cgi-hero",
+  "name": "CGI 巨型产品",
+  "use_when": "产品发布、品牌 campaign、户外广告",
+  "composition": "竖幅 4:5；巨型产品占据画面主体，人物/环境做尺度对比。",
+  "material": "高端 CGI、金属/玻璃/磨砂材质、体积光。",
+  "identity": "产品可换，保留巨物尺度与材质。",
+  "text": "品牌名 + 一句 slogan，位置固定。",
+  "avoid": "平铺电商图、卡通、杂乱背景。",
+  "aspect": "4:5",
+  "slots": [
+    "产品",
+    "品牌名",
+    "slogan"
+  ],
+  "tags": [
+    "CGI",
+    "产品",
+    "巨物",
+    "广告"
+  ],
+  "prompt_language": "en",
+  "prompt_assembly": "源提示词为英文；把产品换成用户图片中的对象，保留巨物尺度与环境对比。",
+  "source_prompt": "Act as a High-End Product Photographer and CGI Artist.\n\nPHASE 1: SUBJECT & LOGIC\nGenerate a massive, perfectly centered, three-dimensional physical sculpture of the official, unaltered corporate logo for [BRAND NAME]. The sculpture must strictly adhere to the brand’s precise logo geometry and proportions (1:1 from brandbook). The sculpture is suspended in mid-air. Autonomously identify the exact official shape and structure of the [BRAND NAME] logo and render it as a single, flawless glass object without any modifications.\nPHASE 2: MATERIALITY (GLASS)\nThe entire logo is made of hyper-realistic, optical-grade crystal glass (not water, not gel). The material is solid, colorless, and boasts high clarity with a high refractive index. It must look heavy and монолитное (monolithic). The glass structure contains subtle, photorealistic microscopic flaws: fine polished scratches on the surface and minor internal inclusions (dust particles/seed bubbles, very few) to avoid “CGI plastic.” The edges must be precision-beveled and fire-polished.\n\nPHASE 3: ENVIRONMENT & CAUSTICS\nThe logo is suspended against a strictly clean, bright blue sky with sparse, naturally defined white cumulus clouds. NO land, NO trees, NO palms. The background is purely atmospheric. The focus is entirely on the glass logo. Critically render hyper-realistic, complex glass caustics: intense, sharp patterns of focused light and color (refractions of the blue sky) cast inside and onto the surface of the glass form due to the sunlight passing through it.\n\nTECH SPECS\nRendered with Arnold or Octane. Phase One XF, 120mm Macro lens. Aperture f/5.6 for sharp depth across the entire glass sculpture. Intense, direct sunlight (hard lighting) to maximize caustics. Global illumination, ray-traced refractions (double-sided geometry), and chromatic aberration emulation (subtle) for optical realism. Fine grain film emulation (Fujifilm Velvia 50).",
+  "origin": "X @AmirMushich · 2026-04-11 · https://x.com/AmirMushich/status/2043027627640799569",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "poster-layout",
+  "reference": "references/image_styles/product-cgi-hero/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "license": "CC BY 4.0",
+  "attribution": "AmirMushich（https://x.com/AmirMushich/status/2043027627640799569），经 jau123/nanobanana-trending-prompts 整理，CC BY 4.0"
+}

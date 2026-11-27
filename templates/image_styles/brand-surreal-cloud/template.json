@@ -1,0 +1,32 @@
+{
+  "id": "brand-surreal-cloud",
+  "name": "极简超现实品牌图",
+  "use_when": "品牌形象、概念广告、社媒封面",
+  "composition": "方形 1:1；大面积留白，单一物体构成品牌符号，品牌名极小压在底部。",
+  "material": "极简 3D/摄影混合、柔和渐变天空、干净阴影。",
+  "identity": "主体形态（云、石、纸船等）与品牌可换，保留「一个主体 + 大片留白」。",
+  "text": "品牌名小字，克制。",
+  "avoid": "多主体、复杂背景、促销文案。",
+  "aspect": "1:1",
+  "slots": [
+    "品牌名",
+    "主体形态"
+  ],
+  "tags": [
+    "品牌",
+    "极简",
+    "超现实",
+    "概念"
+  ],
+  "prompt_language": "en",
+  "prompt_assembly": "源提示词为英文；把 [BRAND NAME] 换成中性品牌占位或用户品牌，把云朵换成任意单一物体（石、纸船、装置），保留留白与底部小字。",
+  "source_prompt": "[BRAND NAME]: The name of the brand.\nGoal: Generate a single, minimalist, and surreal image where a cloud is shaped like the brand's logo.\n\n1. THE LOGO CLOUD\n- **Subject**: A massive, photorealistic cumulus cloud in the exact geometric shape of the [BRAND NAME] logo.\n- **Texture**: Puffy, soft, and voluminous with natural sunlight illuminating the edges.\n- **Volume**: 3D sculptural appearance with realistic shadows within the cloud folds to show depth.\n\n2. ENVIRONMENT & BACKGROUND\n- **Sky**: A vast, clear, vibrant blue summer sky.\n- **Secondary Elements**: A few small, wispy, natural clouds scattered far in the background to enhance the sense of scale and realism.\n- **Lighting**: Bright, direct daylight coming from the side to create high-contrast highlights and shadows.\n\n3. INTEGRATED BRANDING\n- **Text**: The word \"[BRAND NAME]\" written in a clean, bold white sans-serif font.\n- **Icon**: A small, flat white version of the brand's logo placed next to the text.\n- **Positioning**: The branding (text + logo) is centered at the bottom of the frame, acting as a subtle anchor to the giant cloud above.\n\n4. STYLE\n- Surrealist photography, ultra-minimalist composition, high resolution, 8k, cinematic look, clean and airy vibe.",
+  "origin": "X @AmirMushich · 2026-03-14 · https://x.com/AmirMushich/status/2032908105994961090",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "poster-layout",
+  "reference": "references/image_styles/brand-surreal-cloud/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "license": "CC BY 4.0",
+  "attribution": "AmirMushich（https://x.com/AmirMushich/status/2032908105994961090），经 jau123/nanobanana-trending-prompts 整理，CC BY 4.0"
+}

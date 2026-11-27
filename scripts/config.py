@@ -34,9 +34,6 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 # Core directories
 SCRIPTS_DIR = PROJECT_ROOT / 'scripts'
-REFERENCES_DIR = PROJECT_ROOT / 'workflows' / 'pptx' / 'guides'
-TEMPLATES_DIR = PROJECT_ROOT / 'workflows' / 'pptx' / 'resources'
-WORKFLOWS_DIR = PROJECT_ROOT / 'workflows' / 'pptx'
 
 # Nearest enclosing checkout; a standalone package needs no external repository.
 REPO_ROOT = next(
@@ -44,9 +41,6 @@ REPO_ROOT = next(
     PROJECT_ROOT,
 )
 PROJECTS_DIR = PROJECT_ROOT.parent / f'{PROJECT_ROOT.name}-projects'
-
-# Template subdirectories
-CHART_TEMPLATES_DIR = TEMPLATES_DIR / 'charts'
 
 
 # ============================================================
@@ -489,26 +483,6 @@ LAYOUT_MARGINS = {
 
 
 # ============================================================
-# SVG Policy Reference
-# ============================================================
-
-# Do not mirror element/attribute rules here. The router selects the mandatory
-# core and feature-triggered interfaces; the quality checker enforces them.
-# Keep the exported authority key as the compatibility router for existing
-# config consumers.
-SVG_CONSTRAINTS = {
-    'authority': str(REFERENCES_DIR / 'shared-standards.md'),
-    'core_authority': str(REFERENCES_DIR / 'shared-standards-core.md'),
-    'conditional_authorities': {
-        'effects': str(REFERENCES_DIR / 'svg-effects.md'),
-        'native_data': str(REFERENCES_DIR / 'native-data-interface.md'),
-        'pptx_structure': str(REFERENCES_DIR / 'pptx-structure-interface.md'),
-    },
-    'validator': str(SCRIPTS_DIR / 'svg_quality_checker.py'),
-}
-
-
-# ============================================================
 # Configuration Manager Class
 # ============================================================
 
@@ -632,7 +606,6 @@ class Config:
             'industry_colors': INDUSTRY_COLORS,
             'fonts': FONTS,
             'font_sizes': FONT_SIZES,
-            'svg_constraints': SVG_CONSTRAINTS
         }
 
         with open(output_file, 'w', encoding='utf-8') as f:

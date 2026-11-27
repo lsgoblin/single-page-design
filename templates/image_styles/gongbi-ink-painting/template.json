@@ -1,0 +1,32 @@
+{
+  "id": "gongbi-ink-painting",
+  "name": "工笔国风",
+  "use_when": "国风、文博、非遗、节气主题",
+  "composition": "横幅 16:9；主体居中或偏侧，留白与题款位置固定，不堆元素。",
+  "material": "绢本/宣纸底、矿物颜料、细线勾勒、淡墨晕染。",
+  "identity": "主体可换（花鸟、人物、器物），保留工笔造型与设色。",
+  "text": "默认无字；需要时只加短题，不加印章水印。",
+  "avoid": "写实照片、3D、厚涂油画、现代排版。",
+  "aspect": "16:9",
+  "slots": [
+    "主体",
+    "题款（可空）"
+  ],
+  "tags": [
+    "工笔",
+    "国风",
+    "绢本",
+    "插画"
+  ],
+  "prompt_language": "en",
+  "prompt_assembly": "源提示词为中文；把主体换成用户图片中的对象，保留工笔线描、矿物色与绢本底。",
+  "source_prompt": "A traditional Chinese ink and color painting in Gongbi style on aged rice paper texture. A noblewoman in elaborate Tang Dynasty Hanfu robes sits on a wooden stool, holding a modern hairdryer to dry her long flowing hair. She is wearing black stockings, red high heels on one foot, resting on a small stool. Three 小黄人 dressed in ancient Chinese servant robes and hats attend to her: one on the left looks stressed holding the hairdryer's power cord, one center kneels polishing her red shoe with a cloth, and one on the right holds up a smartphone taking a photo for her. The background features classical gnarled pine trees, bamboo groves, and Taihu rocks. Traditional Chinese calligraphy written in the top right corner, accompanied by a red artist chop seal (寶玉). The color palette is muted mineral pigments. Humorous, anachronistic fusion. --ar 16:9",
+  "origin": "X @宝玉 · 2026-04-22 · https://t.co/9LMAC9R2Rv",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "image-restyle",
+  "reference": "references/image_styles/gongbi-ink-painting/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "license": "CC BY 4.0",
+  "attribution": "宝玉（https://t.co/9LMAC9R2Rv），经 ToseaAI/awesome-gpt-image-2-prompts 整理，CC BY 4.0"
+}

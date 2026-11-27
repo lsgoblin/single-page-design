@@ -1,0 +1,34 @@
+{
+  "id": "illustrated-recipe-poster",
+  "name": "手绘食谱海报",
+  "use_when": "餐饮、烘焙、食谱、生活方式内容",
+  "composition": "竖幅 2:3；主菜插画居中偏上，手写标题压顶，步骤与食材用小图标环绕，底部一条说明。",
+  "material": "水彩/彩铅手绘、米色纸底、轻微纸纹。",
+  "identity": "菜品可换，保留手绘质感与信息分区。",
+  "text": "标题 + 步骤短句 + 食材标签，英文或中文均可。",
+  "avoid": "照片、3D、密集表格、深色背景。",
+  "aspect": "2:3",
+  "slots": [
+    "菜品",
+    "标题",
+    "步骤",
+    "食材"
+  ],
+  "tags": [
+    "手绘",
+    "食谱",
+    "餐饮",
+    "海报"
+  ],
+  "prompt_language": "en",
+  "prompt_assembly": "源提示词为英文；把菜品换成用户图片中的食物，步骤与食材按任务改写，保留手绘与分区。",
+  "source_prompt": "A premium, hand-crafted illustrated recipe poster titled “CLASSIC AMERICAN APPLE PIE” in elegant, flowing cinnamon-brown calligraphy at the top. The background features a warm, textured watercolor paper with subtle grain and soft beige tones, giving a cozy, vintage kitchen feel. At the top-right, a beautifully detailed, hand-drawn apple pie with a perfectly golden lattice crust sits slightly angled, with a scoop of melting vanilla bean ice cream gently cascading over the edge. Soft shadows and delicate highlights add depth and realism, with visible watercolor brush strokes and ink outlines. Below the title, an “INGREDIENTS” section is neatly arranged with charming, minimal hand-drawn icons and clean handwritten labels: • 6 Granny Smith apples (illustrated as a small pile of fresh green apples) • 200g granulated sugar (tiny bowl with sugar crystals) • 1 tsp ground cinnamon (small spoon with warm brown spice) • A knob of unsalted butter (soft butter cube sketch) • Handmade flaky pastry dough (rolled dough with a wooden pin) Each ingredient is spaced evenly with a balanced, aesthetic layout. The lower half features a structured “METHOD” section in a 2x3 illustrated grid, each step inside a soft-bordered square with light watercolor accents: 1- Slice apples thinly 2- Toss with cinnamon and sugar 3- Roll out the bottom crust 4- Fill pie dish with apples 5- Weave a lattice pastry top 6- Bake until golden at 375°F Each step includes a small, expressive illustration with consistent line art and soft color washes. At the bottom, a handwritten note reads: “Best served warm with a scoop of vanilla bean ice cream!”",
+  "origin": "X @Ai Girllie · 2026-04-22 · https://t.co/S9ch8JM6Vk",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "poster-layout",
+  "reference": "references/image_styles/illustrated-recipe-poster/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "license": "CC BY 4.0",
+  "attribution": "Ai Girllie（https://t.co/S9ch8JM6Vk），经 ToseaAI/awesome-gpt-image-2-prompts 整理，CC BY 4.0"
+}

@@ -1,0 +1,12 @@
+{
+  "template_id": "kpi_dashboard",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/kpi_dashboard",
+  "preview": "preview.png",
+  "preview_kind": "powerpoint-render",
+  "note": "独立演示文案及数据；PowerPoint 实际渲染。",
+  "source": {
+    "reference_structure": "05_数据/03_KPI 看板.jpg",
+    "asset_policy": "仅借鉴构图，版式几何为独立重绘。"
+  }
+}

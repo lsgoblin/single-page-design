@@ -1,0 +1,33 @@
+{
+  "id": "supermarket-pov-ad",
+  "name": "超市货架 POV",
+  "use_when": "快消品广告、社媒种草、电商详情",
+  "composition": "方形 1:1；手部特写举着产品，货架纵深虚化，视线引导到产品。",
+  "material": "写实摄影、货架灯光明亮、轻微手持晃动感。",
+  "identity": "产品与手可换，保留第一人称视角。",
+  "text": "默认无字；需要时加价格/卖点贴纸。",
+  "avoid": "影棚白底、3D、过度摆拍。",
+  "aspect": "1:1",
+  "slots": [
+    "产品",
+    "手部",
+    "货架背景"
+  ],
+  "tags": [
+    "POV",
+    "快消",
+    "广告",
+    "写实"
+  ],
+  "prompt_language": "en",
+  "prompt_assembly": "源提示词为英文；把产品换成用户图片中的商品，保留第一人称与货架纵深。",
+  "source_prompt": "First-person perspective inside a brightly lit supermarket aisle. Realistic human hands are holding a bottle of Fanta soda close to the camera. The vivid orange drink in its iconic branded bottle is surrounded by a multi-layered holographic augmented reality interface displaying nutritional data, including calorie count, sugar content, caffeine level, freshness indicator, expiration date, and recommended refreshing recipes and cocktails based on Fanta.\nThe UI elements smoothly shift and reorganize based on the viewer’s gaze direction, as if dynamically responding to user focus. In the left peripheral vision, a vertical semi-transparent shopping list is visible with checked-off items, where Fanta is highlighted as the currently active selection.\nHyper-realistic mixed reality, clean futuristic AR design, glass-like UI panels, soft ambient glow, realistic lighting and shadows, natural depth of field, immersive first-person interface, showcasing next-generation retail technology.",
+  "origin": "X @oggii_0 · 2026-01-25 · https://x.com/oggii_0/status/2015451528929464593",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "poster-layout",
+  "reference": "references/image_styles/supermarket-pov-ad/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "license": "CC BY 4.0",
+  "attribution": "oggii_0（https://x.com/oggii_0/status/2015451528929464593），经 jau123/nanobanana-trending-prompts 整理，CC BY 4.0"
+}

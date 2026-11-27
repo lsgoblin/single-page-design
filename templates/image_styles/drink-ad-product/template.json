@@ -1,0 +1,33 @@
+{
+  "id": "drink-ad-product",
+  "name": "饮品广告特写",
+  "use_when": "饮品/咖啡广告、新品发布",
+  "composition": "竖幅 9:16；容器（杯/瓶/罐）居中，背景虚化，顶部留白放 logo。",
+  "material": "商业摄影、冷凝水珠、塑料/玻璃质感、轮廓光。",
+  "identity": "饮品可换，保留杯型与配料层次。",
+  "text": "顶部 logo 或短标。",
+  "avoid": "平铺、卡通、暗背景。",
+  "aspect": "9:16",
+  "slots": [
+    "饮品",
+    "容器",
+    "logo（可空）"
+  ],
+  "tags": [
+    "饮品",
+    "广告",
+    "特写",
+    "商业"
+  ],
+  "prompt_language": "en",
+  "prompt_assembly": "源提示词为英文；把饮品与杯型换成用户图片中的对象，保留冷凝水与商业光。",
+  "source_prompt": "Ultra-realistic commercial product photography of a caramel frappuccino in a clear plastic cup with dome lid and green straw, topped with whipped cream and caramel drizzle, floating mid-air. Coffee beans exploding around the cup with fine coffee powder dust particles suspended in the air, dynamic caramel splash trails swirling around the drink. Dark smoky background with dramatic spotlight from above, warm golden rim lighting, high contrast, sharp focus, macro details, cinematic depth of field, hyper-detailed texture, premium beverage advertisement, 8K resolution.",
+  "origin": "X @Kashberg_0 · 2026-02-20 · https://x.com/Kashberg_0/status/2024707382727889320",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "poster-layout",
+  "reference": "references/image_styles/drink-ad-product/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "license": "CC BY 4.0",
+  "attribution": "Kashberg_0（https://x.com/Kashberg_0/status/2024707382727889320），经 jau123/nanobanana-trending-prompts 整理，CC BY 4.0"
+}

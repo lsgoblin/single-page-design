@@ -6,7 +6,7 @@ Own the semantic on-disk paths and package-resource inventory shared by PPTX
 import, template preparation, and source-preserving SVG round trips.
 
 Usage:
-    Imported by pptx_to_svg.py, pptx_template_import.py, and svg_to_pptx.py.
+    Imported by the SVG-to-PPTX package builder.
 
 Examples:
     inventory = inventory_package_resources(package)

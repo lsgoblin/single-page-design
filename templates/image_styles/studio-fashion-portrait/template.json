@@ -1,0 +1,33 @@
+{
+  "id": "studio-fashion-portrait",
+  "name": "棚拍时装人像",
+  "use_when": "品牌人像、时装、美妆、人物介绍",
+  "composition": "竖幅 9:16；人物居中偏侧，纯色背景，留出顶部与侧面空间。",
+  "material": "硬光/柔光结合、皮肤质感真实、布料纹理清晰，轻微胶片颗粒。",
+  "identity": "保留人物五官、发型与体态；服装与配色可换。",
+  "text": "默认无字；需要时只加小字署名。",
+  "avoid": "过度磨皮、塑料感、杂乱背景、卡通化。",
+  "aspect": "9:16",
+  "slots": [
+    "人物",
+    "服装",
+    "背景色"
+  ],
+  "tags": [
+    "人像",
+    "棚拍",
+    "时装",
+    "商业"
+  ],
+  "prompt_language": "en",
+  "prompt_assembly": "源提示词为英文；以用户图片中的人物为准，替换服装与背景色，保留棚拍光线与质感。",
+  "source_prompt": "Professional studio fashion photography, ultra-clean high-end digital editorial portrait in a pure white seamless cyclorama photography studio, massive soft octabox key light + large softbox fill light creating flawless even illumination with gentle sculpting shadows, Vogue-level minimalist high fashion aesthetic, eye-level shot, 3/4 body shot, early 20s Korean idol-type young woman with ultra-realistic delicate refined Korean features, slightly upturned almond-shaped fox eyes with natural double eyelids, small sharp jawline, flawless yet realistic porcelain skin with cool ivory undertone, completely natural post-workout no-makeup look, soft natural flush on cheeks, subtle dewy skin glow from light sweat, natural dusty rose lips slightly parted, subtle natural freckles across nose and cheeks, visible subtle skin texture, pores and micro skin details, long naturally wavy dark brown hair slightly messy with realistic loose strands, wearing a white fitted tennis polo or short-sleeve athletic top and a high-waisted white tennis skirt, standing naturally in the center of the pure white studio, holding a white tennis racket casually resting on one shoulder, the other hand relaxed at her side or lightly on her hip, one leg slightly forward, posture natural and confident, looking directly at the viewer at eye level with a calm, confident and fresh expression, pure soft professional studio lighting with large diffused sources, flawless even illumination, gentle sculpting shadows that naturally define the figure, clean high-key minimalist aesthetic, ultra-clean high-end digital photography, extremely sharp yet soft skin rendering with natural dewy glow, no film grain, no noise, no halation, no vignette, perfect neutral color grading, authentic Korean idol studio editorial aesthetic, visible realistic tennis racket texture, natural skin texture with freckles and subtle sweat sheen, no plastic skin, no digital over-sharpening, no airbrushing, no watermark, no text --ar 9:16",
+  "origin": "X @BubbleBrain · 2026-04-22 · https://t.co/JfSKdoNAMo",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "image-restyle",
+  "reference": "references/image_styles/studio-fashion-portrait/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "license": "CC BY 4.0",
+  "attribution": "BubbleBrain（https://t.co/JfSKdoNAMo），经 ToseaAI/awesome-gpt-image-2-prompts 整理，CC BY 4.0"
+}

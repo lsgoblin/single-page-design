@@ -1,0 +1,18 @@
+{
+  "template_id": "brand-surreal-cloud",
+  "mode": "image-transform",
+  "template": "templates/image_styles/brand-surreal-cloud/template.json",
+  "preview": "preview.jpg",
+  "preview_kind": "style-reference",
+  "note": "品牌名是占位，转模板时替换。",
+  "source": {
+    "platform": "X",
+    "post_type": "文生图",
+    "author": "AmirMushich",
+    "url": "https://x.com/AmirMushich/status/2032908105994961090",
+    "published": "2026-03-14",
+    "collected": "2026-11-25"
+  },
+  "license": "CC BY 4.0",
+  "attribution": "AmirMushich（https://x.com/AmirMushich/status/2032908105994961090），经 jau123/nanobanana-trending-prompts 整理，CC BY 4.0"
+}

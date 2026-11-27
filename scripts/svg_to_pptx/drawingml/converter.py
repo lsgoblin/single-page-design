@@ -28,7 +28,7 @@ from pptx_shapes import (
     validate_ooxml_xfrm,
 )
 from pptx_effects import project_effect_status_errors, txbody_has_run_effects
-from pptx_to_svg.preset_authoring import (
+from pptx_shapes.preset_authoring import (
     materialize_compact_authored_preset_tree,
     validate_authored_preset_tree,
 )

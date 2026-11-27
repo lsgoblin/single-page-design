@@ -1,0 +1,18 @@
+{
+  "template_id": "food-exploded-infographic",
+  "mode": "image-transform",
+  "template": "templates/image_styles/food-exploded-infographic/template.json",
+  "preview": "preview.jpg",
+  "preview_kind": "style-reference",
+  "note": "分层顺序是风格核心。",
+  "source": {
+    "platform": "X",
+    "post_type": "文生图",
+    "author": "TechieBySA",
+    "url": "https://x.com/TechieBySA/status/2010305720764551520",
+    "published": "2026-01-11",
+    "collected": "2026-11-25"
+  },
+  "license": "CC BY 4.0",
+  "attribution": "TechieBySA（https://x.com/TechieBySA/status/2010305720764551520），经 jau123/nanobanana-trending-prompts 整理，CC BY 4.0"
+}

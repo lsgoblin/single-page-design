@@ -1,0 +1,18 @@
+{
+  "template_id": "food-ad-floating-stack",
+  "mode": "image-transform",
+  "template": "templates/image_styles/food-ad-floating-stack/template.json",
+  "preview": "preview.jpg",
+  "preview_kind": "style-reference",
+  "note": "主体是当前食物；悬浮关系是风格核心。",
+  "source": {
+    "platform": "X",
+    "post_type": "文生图",
+    "author": "azed_ai",
+    "url": "https://x.com/azed_ai/status/2009625733933736157",
+    "published": "2026-01-09",
+    "collected": "2026-11-25"
+  },
+  "license": "CC BY 4.0",
+  "attribution": "azed_ai（https://x.com/azed_ai/status/2009625733933736157），经 jau123/nanobanana-trending-prompts 整理，CC BY 4.0"
+}

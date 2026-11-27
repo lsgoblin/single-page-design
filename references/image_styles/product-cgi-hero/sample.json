@@ -1,0 +1,18 @@
+{
+  "template_id": "product-cgi-hero",
+  "mode": "image-transform",
+  "template": "templates/image_styles/product-cgi-hero/template.json",
+  "preview": "preview.jpg",
+  "preview_kind": "style-reference",
+  "note": "尺度对比是风格核心，产品本身可换。",
+  "source": {
+    "platform": "X",
+    "post_type": "文生图",
+    "author": "AmirMushich",
+    "url": "https://x.com/AmirMushich/status/2043027627640799569",
+    "published": "2026-04-11",
+    "collected": "2026-11-25"
+  },
+  "license": "CC BY 4.0",
+  "attribution": "AmirMushich（https://x.com/AmirMushich/status/2043027627640799569），经 jau123/nanobanana-trending-prompts 整理，CC BY 4.0"
+}

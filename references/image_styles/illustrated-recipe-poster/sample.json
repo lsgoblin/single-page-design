@@ -1,0 +1,18 @@
+{
+  "template_id": "illustrated-recipe-poster",
+  "mode": "image-transform",
+  "template": "templates/image_styles/illustrated-recipe-poster/template.json",
+  "preview": "preview.jpg",
+  "preview_kind": "style-reference",
+  "note": "步骤数量变化时优先删步骤，不压缩字号。",
+  "source": {
+    "platform": "X",
+    "post_type": "文生图",
+    "author": "Ai Girllie",
+    "url": "https://t.co/S9ch8JM6Vk",
+    "published": "2026-04-22",
+    "collected": "2026-11-25"
+  },
+  "license": "CC BY 4.0",
+  "attribution": "Ai Girllie（https://t.co/S9ch8JM6Vk），经 ToseaAI/awesome-gpt-image-2-prompts 整理，CC BY 4.0"
+}

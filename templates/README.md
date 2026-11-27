@@ -17,13 +17,13 @@
 
 索引保留原 `layout_scope: page`、画布与页面类型等字段，增加 `mode: ppt-layout`、模板根目录与样张入口。新增样张只用于浏览，不作为导出内容。
 
-当前登记 5 个单页 layout：`image_fade_profile`、`torn_paper_diagonal`、`type_foreground_cover`、`arc_perspective_cards`、`city_wheel`。后两者的样张分别保留原生三维成品与四页动画状态，模板本身仍各为一个单页版式。
+当前登记 27 个单页版式：封面、目录、章节、金句、数据、对比、流程、图文、人物团队各 3 个。索引用 `category` 区分这九类；`page_types` 沿用 SVG 的文件名约定。部分历史样张保留原生三维或四页动画状态，对应模板仍各自只导出一页。
 
-模板选择仍是原 PPT 生成流程的输入；本资源目录不另行定义精简生成路线。
+通过 [单页工作流](../workflows/single-page.md) 将现成模板复制到包外，再制作新页。
 
 ## 图片改造
 
-当前登记 16 个图片改造风格，入口为 `image_styles/image_styles_index.json`。图片改造以用户当前参考图和描述为依据；以下为新增风格时的资源合约。
+当前登记 36 个图片改造风格，入口为 `image_styles/image_styles_index.json`。图片改造以用户当前参考图和描述为依据；以下为新增风格时的资源合约。
 
 每个 `template.json` 保存一种可以应用到用户图片的规则，包括适用用途、构图、材质、主体保留要求、文字处理和常见误差。
 

@@ -1,0 +1,33 @@
+{
+  "id": "new-wave-photomontage",
+  "name": "新浪潮拼贴海报",
+  "use_when": "影展、戏剧、独立活动、复古编辑海报",
+  "composition": "竖幅；撕纸拼贴拼出主体，构图不对称，标题压底、副标压顶、页脚一行小字。",
+  "material": "撕纸边、错版油墨、半调网点、平涂色块，手工拼贴感。",
+  "identity": "主体可换人/物，保留拼贴块面关系与手工错位。",
+  "text": "仅保留指定英文短句，标题/副标/页脚三层。",
+  "avoid": "干净矢量、3D 渲染、渐变、写实照片。",
+  "aspect": "2:3",
+  "slots": [
+    "主体",
+    "主标题",
+    "副标题"
+  ],
+  "tags": [
+    "拼贴",
+    "复古",
+    "海报",
+    "黑白"
+  ],
+  "prompt_language": "en",
+  "prompt_assembly": "源提示词为英文；把主体换成用户图片里的对象，标题三层文字按任务改写，保留撕纸与错版质感。",
+  "source_prompt": "1960s French New Wave theatrical poster, bold photomontage composition, torn-paper collage sensibility, pop-art color bursts, high-contrast black-and-white imagery with selective red blue and yellow accents, hand-made offset-print texture, slightly off-register ink, expressive asymmetry, art-house poster cool, graphic spontaneity, street-poster energy, adventurous typography-led design. Poster text: - Large title at the bottom: \"GPT Image 2.0\" - Smaller headline at the top: \"Image generation with a point of view\" - Small footer text: \"Coming soon\" Keep all visible text in English. Use a theatrical poster composition.",
+  "origin": "X @宝玉 · 2026-04-22 · https://t.co/chr7nNcHNS",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "poster-layout",
+  "reference": "references/image_styles/new-wave-photomontage/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "license": "CC BY 4.0",
+  "attribution": "宝玉（https://t.co/chr7nNcHNS），经 ToseaAI/awesome-gpt-image-2-prompts 整理，CC BY 4.0"
+}

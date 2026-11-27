@@ -1,0 +1,33 @@
+{
+  "id": "technical-cutaway",
+  "name": "技术剖视图",
+  "use_when": "产品说明、科普、工业设计展示",
+  "composition": "横幅 3:2；主体居中剖开，标注引线向外发散，背景纯白。",
+  "material": "黑色技术线稿 + 写实渲染结合，细标注框与刻度。",
+  "identity": "对象可换（飞机、设备、建筑），保留剖切逻辑与标注体系。",
+  "text": "部件标签与尺寸标注，英文为主。",
+  "avoid": "卡通、渐变、照片直出、无标注。",
+  "aspect": "3:2",
+  "slots": [
+    "对象",
+    "部件标签",
+    "尺寸标注"
+  ],
+  "tags": [
+    "剖视",
+    "工程",
+    "标注",
+    "科普"
+  ],
+  "prompt_language": "en",
+  "prompt_assembly": "源提示词为英文；把对象换成用户图片中的设备，保留剖切逻辑、线稿与标注。",
+  "source_prompt": "A detailed cutaway drawing of a Boeing 747",
+  "origin": "X @bing howenstein · 2026-04-22 · https://t.co/uyMZ3DPIoP",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "image-restyle",
+  "reference": "references/image_styles/technical-cutaway/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "license": "CC BY 4.0",
+  "attribution": "bing howenstein（https://t.co/uyMZ3DPIoP），经 ToseaAI/awesome-gpt-image-2-prompts 整理，CC BY 4.0"
+}

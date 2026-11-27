@@ -1,0 +1,18 @@
+{
+  "template_id": "studio-fashion-portrait",
+  "mode": "image-transform",
+  "template": "templates/image_styles/studio-fashion-portrait/template.json",
+  "preview": "preview.jpg",
+  "preview_kind": "style-reference",
+  "note": "人物是当前模特；换人时保留光线与服装质感。",
+  "source": {
+    "platform": "X",
+    "post_type": "文生图",
+    "author": "BubbleBrain",
+    "url": "https://t.co/JfSKdoNAMo",
+    "published": "2026-04-22",
+    "collected": "2026-11-25"
+  },
+  "license": "CC BY 4.0",
+  "attribution": "BubbleBrain（https://t.co/JfSKdoNAMo），经 ToseaAI/awesome-gpt-image-2-prompts 整理，CC BY 4.0"
+}

@@ -1,0 +1,18 @@
+{
+  "template_id": "ruin-luxury-brochure",
+  "mode": "image-transform",
+  "template": "templates/image_styles/ruin-luxury-brochure/template.json",
+  "preview": "preview.jpg",
+  "preview_kind": "style-reference",
+  "note": "核心是「地产画册」的排版语气，不是废墟本身。",
+  "source": {
+    "platform": "X",
+    "post_type": "文生图",
+    "author": "Kazım Taşkın",
+    "url": "https://t.co/Xtri6P1U7b",
+    "published": "2026-04-22",
+    "collected": "2026-11-25"
+  },
+  "license": "CC BY 4.0",
+  "attribution": "Kazım Taşkın（https://t.co/Xtri6P1U7b），经 ToseaAI/awesome-gpt-image-2-prompts 整理，CC BY 4.0"
+}

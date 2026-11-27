@@ -1,0 +1,34 @@
+{
+  "id": "spring-city-poster",
+  "name": "春季城市海报",
+  "use_when": "城市宣传、文旅活动、节庆主视觉",
+  "composition": "竖幅 2:3；米白纹理底大面积留白，右下角一个点景装置（船/车/人），其尾迹向上扩成河流形，地标与街区填在河流轮廓内；左下角排主标题与竖排口号。",
+  "material": "干净米白纸纹、手绘水彩全景、柔和晨雾与金色春日光，边缘细颗粒。",
+  "identity": "城市地标与点景装置都可换，保留「尾迹成河」的构图装置。",
+  "text": "左下角主标题 + 竖排口号，英文为主，文字清晰可读。",
+  "avoid": "照片写实、密集信息图、暗调夜景、彩虹配色。",
+  "aspect": "2:3",
+  "slots": [
+    "城市",
+    "点景装置",
+    "主标题",
+    "竖排口号"
+  ],
+  "tags": [
+    "城市海报",
+    "留白",
+    "手绘",
+    "文旅"
+  ],
+  "prompt_language": "en",
+  "prompt_assembly": "源提示词为英文；把城市、地标与点景装置换成用户图片里的内容，保留米白底、尾迹成河与左下排字。",
+  "source_prompt": "A striking Spring 2026 city poster for Boston with an elegant celebratory mood and a bold contemporary design. On a clean off-white textured background with large areas of negative space, a miniature single sculler rows across the lower right corner of the image on a narrow ribbon of reflective water. The wake from the oar sweeps upward in a dynamic calligraphic curve, gradually transforming into the Charles River and then into a dreamlike hand-painted panorama of Boston. Inside this flowing river-shaped composition are iconic Boston elements: the Back Bay skyline, Beacon Hill brownstones, Acorn Street, Boston Public Garden, Swan Boats, Zakim Bridge, Fenway-inspired details, historic brick architecture, harbor ferries, and the city’s waterfront atmosphere. Soft morning fog, golden spring light, subtle festive accents in crimson and gold, rich detail, layered depth, sophisticated city-poster aesthetics, fresh and refined, visually powerful but not overcrowded. Elegant typography in the lower left reads “SPRING 2026” with a vertical slogan “BOSTON, A CITY OF RIVER, MEMORY, AND INVENTION”, text clear and beautifully composed, premium graphic design, 9:16",
+  "origin": "X @BubbleBrain · 2026-04-22 · https://t.co/ZCjJjikIeT",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "poster-layout",
+  "reference": "references/image_styles/spring-city-poster/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "license": "CC BY 4.0",
+  "attribution": "BubbleBrain（https://t.co/ZCjJjikIeT），经 ToseaAI/awesome-gpt-image-2-prompts 整理，CC BY 4.0"
+}

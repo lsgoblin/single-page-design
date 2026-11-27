@@ -1,0 +1,33 @@
+{
+  "id": "food-ad-floating-stack",
+  "name": "白底悬浮美食广告",
+  "use_when": "食品/饮品广告、电商主图、菜单封面",
+  "composition": "方形 1:1；主体悬浮在画面中央，配料碎片散落，底部柔和投影。",
+  "material": "高调棚拍、纯白无缝背景、微距细节、f/8 全清晰。",
+  "identity": "产品可换，保留悬浮堆叠与配料关系。",
+  "text": "默认无字；需要时只加品牌小字。",
+  "avoid": "深色背景、杂乱道具、过度后期光晕。",
+  "aspect": "1:1",
+  "slots": [
+    "产品",
+    "配料",
+    "品牌名（可空）"
+  ],
+  "tags": [
+    "美食广告",
+    "悬浮",
+    "白底",
+    "商业摄影"
+  ],
+  "prompt_language": "en",
+  "prompt_assembly": "源提示词为英文；把 [subject] 与 [ingredient_bits] 换成用户图片中的食物与配料，保留白底与悬浮。",
+  "source_prompt": "[subject], premium food advertising, white seamless background, high key studio lighting, floating stacked composition, levitating pieces, [ingredient_bits] scattered, clean minimal layout, crisp soft shadow on surface, ultra realistic, macro product photography, 100mm lens look, f/8 sharp focus, subtle texture detail, editorial commercial, 8k",
+  "origin": "X @azed_ai · 2026-01-09 · https://x.com/azed_ai/status/2009625733933736157",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "poster-layout",
+  "reference": "references/image_styles/food-ad-floating-stack/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "license": "CC BY 4.0",
+  "attribution": "azed_ai（https://x.com/azed_ai/status/2009625733933736157），经 jau123/nanobanana-trending-prompts 整理，CC BY 4.0"
+}
