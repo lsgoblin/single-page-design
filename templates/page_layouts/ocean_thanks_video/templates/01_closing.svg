@@ -10,7 +10,7 @@
   <rect x="0" y="0" width="1280" height="720" id="background" fill="#101C2D" data-pptx-layer="master" data-pptx-editable="false" />
   <image id="scene" x="0" y="0" width="1280" height="720" href="../images/surf-01.jpg" preserveAspectRatio="xMidYMid slice" />
   <rect x="0" y="0" width="1280" height="720" fill="url(#surf-shade)" />
-  <text id="title-shadow" x="644" y="468" font-size="208" font-family="Arial" font-weight="700" fill="#163D40" text-anchor="middle" fill-opacity="0.58" data-pptx-bounds="129 260 1030 262.08">{{TITLE}}</text>
-  <text id="title" x="635" y="456" font-size="208" font-family="Arial" font-weight="700" fill="#F8F5E6" text-anchor="middle" data-pptx-bounds="120 248 1030 262.08" data-text-level="title">{{TITLE}}</text>
+  <text id="title-shadow" x="644" y="468" font-size="208" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#163D40" text-anchor="middle" fill-opacity="0.58" data-pptx-bounds="129 260 1030 262.08">{{TITLE}}</text>
+  <text id="title" x="635" y="456" font-size="208" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#F8F5E6" text-anchor="middle" data-pptx-bounds="120 248 1030 262.08" data-text-level="title">{{TITLE}}</text>
   <line x1="242" y1="501" x2="1037" y2="501" stroke="#D1E4DA" stroke-width="2" id="paint-2" />
 </svg>
