@@ -234,7 +234,7 @@ def main(argv=None):
     export.add_argument('workspace', type=Path)
     export.add_argument('-o', '--output', type=Path, required=True)
     export.add_argument('--force', action='store_true')
-    compose = commands.add_parser('compose', help='Apply one design request and publish a complete editable page.')
+    compose = commands.add_parser('compose', help='Fill a registered layout from a JSON request and export one editable page.')
     compose.add_argument('request', type=Path)
     compose.add_argument('output_dir', type=Path)
     args = parser.parse_args(argv)

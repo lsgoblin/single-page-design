@@ -1,0 +1,25 @@
+{
+  "template_id": "scenic_ring_carousel",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/scenic_ring_carousel",
+  "preview": "preview.png",
+  "preview_kind": "svg-render",
+  "note": "原稿第 4 页，左环约 59.6° 的草原详情。 小环展开、换景、陀螺旋、跨页平滑与开场音乐留在原稿时间轴。",
+  "copy": {
+    "TITLE": "内蒙古草原",
+    "BODY_1": "长风掠过起伏的缓坡，",
+    "BODY_2": "河水在草地之间舒展。",
+    "BODY_3": "盛夏牧群沿河散开，",
+    "BODY_4": "远处的地平线随光色",
+    "BODY_5": "从青绿渐渐转向金黄。"
+  },
+  "picture_slots": {
+    "scene": "全幅场景"
+  },
+  "source": {
+    "type": "user-provided layout specifications",
+    "specification": "Distillation/02_scenic_ring_carousel/README.md",
+    "comparison_preview": "Distillation/02_scenic_ring_carousel/preview.png",
+    "original_pptx_name": "02_PPT轮播平滑切换《美丽中国大好河山》.pptx"
+  }
+}

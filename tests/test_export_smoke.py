@@ -17,7 +17,7 @@ import pytest
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 SINGLE_PAGE = REPO_ROOT / 'scripts' / 'single_page.py'
-LAYOUT = 'type_foreground_cover'
+LAYOUT = 'ocean_thanks_video'
 MARKER = re.compile(r'\{\{([A-Z][A-Z0-9_]*)\}\}')
 
 
@@ -113,9 +113,9 @@ def test_export_rejects_unresolved_placeholders(tmp_path):
 @pytest.mark.parametrize(
     ('old', 'new', 'error'),
     [
-        ('../images/sample-background.png', '../../outside.png', 'Image must exist inside the workspace'),
-        ('id="background-carrier"', 'id="background-carrier" transform="translate(-5 0)"', 'Image extends outside the slide canvas'),
-        ('id="background-carrier"', 'id="background-carrier" clip-path="url(#missing)" transform="translate(-5 0)"', 'Image extends outside the slide canvas'),
+        ('../images/surf-01.jpg', '../../outside.png', 'Image must exist inside the workspace'),
+        ('id="scene"', 'id="scene" transform="translate(-5 0)"', 'Image extends outside the slide canvas'),
+        ('id="scene"', 'id="scene" clip-path="url(#missing)" transform="translate(-5 0)"', 'Image extends outside the slide canvas'),
     ],
 )
 def test_export_rejects_out_of_bounds_image(tmp_path, old, new, error):
@@ -124,7 +124,7 @@ def test_export_rejects_out_of_bounds_image(tmp_path, old, new, error):
     svg = source.read_text(encoding='utf-8')
     assert old in svg
     source.write_text(svg.replace(old, new, 1), encoding='utf-8')
-    (tmp_path / 'outside.png').write_bytes((workspace / 'images/sample-background.png').read_bytes())
+    (tmp_path / 'outside.png').write_bytes((workspace / 'images/surf-01.jpg').read_bytes())
     output = tmp_path / 'out.pptx'
     result = run_single_page('export', str(workspace), '-o', str(output))
     assert result.returncode == 1 and error in result.stderr, result.stderr
@@ -138,7 +138,7 @@ def test_export_reports_missing_renderer(tmp_path, monkeypatch, capsys):
     from single_page import main
 
     monkeypatch.setattr(render_check, 'renderer_status', lambda: (False, None, 'test renderer unavailable'))
-    workspace = init_workspace(tmp_path, 'single_big_number')
+    workspace = init_workspace(tmp_path, 'assembling_name_cloud')
     replace_markers(workspace)
     output = tmp_path / 'out.pptx'
     assert main(['export', str(workspace), '-o', str(output)]) == 1
@@ -165,7 +165,7 @@ def test_pptx_failure_does_not_publish_preview(tmp_path, monkeypatch, capsys, ex
     monkeypatch.setattr(render_check, 'renderer_status', lambda: (True, 'test', ''))
     monkeypatch.setattr(media, 'convert_svg_to_png', render)
     monkeypatch.setattr(builder, 'create_pptx_with_native_svg', fail)
-    workspace = init_workspace(tmp_path, 'single_big_number')
+    workspace = init_workspace(tmp_path, 'assembling_name_cloud')
     replace_markers(workspace)
     output = tmp_path / 'out.pptx'
     png = output.with_suffix('.png')
@@ -216,9 +216,9 @@ def test_publish_restores_preview_when_pptx_replace_fails(tmp_path, monkeypatch)
     reason='没有可用的 PNG 渲染器（cairosvg 与 svglib 都不可用），导出需要它生成预览图',
 )
 @pytest.mark.parametrize(('layout', 'expected_text'), [
-    (LAYOUT, {'Title', 'Subtitle'}),
-    ('single_big_number', {'Metric', 'Caption'}),
-    ('arc_perspective_cards', {'Title', 'Subtitle', 'Section Name', 'Key Message', 'Content Area'}),
+    (LAYOUT, {'Title'}),
+    ('assembling_name_cloud', {f'Name {i:02}' for i in range(1, 19)}),
+    ('artifact_showcase', {'Title', *(f'Body {i}' for i in range(1, 6))}),
 ])
 def test_export_produces_single_slide_pptx(tmp_path, layout, expected_text):
     """替换占位符后能导出可打开、恰好一页的 pptx。"""

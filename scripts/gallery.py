@@ -13,9 +13,7 @@ import base64
 import html
 import json
 import mimetypes
-import re
 import secrets
-import shutil
 import sys
 import threading
 import uuid
@@ -25,7 +23,7 @@ from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlsplit
 from xml.etree import ElementTree as ET
 
-from single_page import SKILL, LIBRARY, catalog, image_styles, outside_skill, slide_source
+from single_page import MARKER, SKILL, _copy_layout, catalog, image_styles, outside_skill, slide_source
 
 UI = SKILL / 'gallery'
 
@@ -57,13 +55,6 @@ def palette_library():
             'note': sample.get('note', ''),
         })
     return items
-
-
-DEFAULTS = dict(TITLE='看见留白', SUBTITLE='A quieter way to see', SECTION_NAME='FIELD NOTES',
-                KEY_MESSAGE='少一点，更清楚。', TAGLINE='Less, with intention.',
-                CONTENT_AREA='让画面聚焦，让每一处留白都有意义。', SOURCE='预览使用包内演示素材')
-for i, label in enumerate(['焦点', '光线', '空间', '节奏'], 1):
-    DEFAULTS.update({f'LABEL_{i}': label, f'VALUE_{i}': f'0{i}', f'NOTE_{i}': '从细节开始'})
 
 
 def read_json(path):
@@ -140,23 +131,22 @@ class Gallery:
                     selected=self.state['selected'])
 
     def create(self, layout):
-        if layout not in catalog():
+        entry = next((item for item in self.layouts if item['id'] == layout), None)
+        if entry is None:
             raise ValueError('未找到这个单页模板。')
+        copy = read_json(SKILL / entry['reference'])['copy']
         key = uuid.uuid4().hex[:12]
         workspace = self.session / 'workspaces' / key
-        shutil.copytree(LIBRARY / layout, workspace,
-                        ignore=shutil.ignore_patterns('preview.png', '__pycache__'))
+        _copy_layout(layout, workspace)
         source = next((workspace / 'templates').glob('*.svg'))
         tree = ET.parse(source)
         for node in text_nodes(tree.getroot()):
             if node.text:
-                node.text = re.sub(r'\{\{([A-Z][A-Z0-9_]*)\}\}', lambda m: DEFAULTS.get(m[1], m[1]), node.text)
-                if layout == 'type_foreground_cover' and node.get('id') == 'hero-title-carrier':
-                    node.text = 'FLOW'
+                node.text = MARKER.sub(lambda match: copy[match[0][2:-2]], node.text)
         ET.register_namespace('', 'http://www.w3.org/2000/svg')
         tree.write(source, encoding='utf-8', xml_declaration=True)
         project = dict(id=key, layout=layout, path=str(workspace),
-                       name=next((item['name'] for item in self.layouts if item['id'] == layout), layout))
+                       name=entry['name'])
         self.state['projects'].append(project)
         self.state['selected'] = dict(kind='ppt-layout', id=layout, name=project['name'], project=key)
         self.save()

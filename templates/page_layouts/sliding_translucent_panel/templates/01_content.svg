@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-master="sliding_translucent_panel_master" data-pptx-master-name="半透明矩形左右抽拉" data-pptx-layout="sliding_translucent_panel_main" data-pptx-layout-name="半透明矩形左右抽拉">
+  <rect x="0" y="0" width="1280" height="720" id="background" fill="#101C2D" data-pptx-layer="master" data-pptx-editable="false" />
+  <image id="scene" x="0" y="0" width="1280" height="720" href="../images/desert-00.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="0" y="0" width="47.98" height="720" fill="#141311" fill-opacity="0.99" />
+  <rect x="47.73" y="0" width="60.98" height="720" fill="#141311" fill-opacity="0.95" />
+  <rect x="108.46" y="0" width="60.98" height="720" fill="#141311" fill-opacity="0.9" />
+  <rect x="169.19" y="0" width="60.98" height="720" fill="#141311" fill-opacity="0.85" />
+  <rect x="229.92" y="0" width="60.98" height="720" fill="#141311" fill-opacity="0.8" />
+  <rect x="290.65" y="0" width="60.98" height="720" fill="#141311" fill-opacity="0.75" />
+  <rect x="351.38" y="0" width="60.98" height="720" fill="#141311" fill-opacity="0.7" />
+  <rect x="412.11" y="0" width="60.98" height="720" fill="#141311" fill-opacity="0.65" />
+  <rect x="472.84" y="0" width="60.98" height="720" fill="#141311" fill-opacity="0.6" />
+  <rect x="533.57" y="0" width="60.98" height="720" fill="#141311" fill-opacity="0.55" />
+  <rect x="594.3" y="0" width="60.98" height="720" fill="#141311" fill-opacity="0.5" />
+  <rect x="655.03" y="0" width="60.98" height="720" fill="#141311" fill-opacity="0.4" />
+  <rect x="715.76" y="0" width="60.98" height="720" fill="#141311" fill-opacity="0.3" />
+  <rect x="776.49" y="0" width="60.98" height="720" fill="#141311" fill-opacity="0.2" id="paint-2" />
+  <rect x="837.22" y="0" width="60.98" height="720" fill="#141311" fill-opacity="0.1" />
+  <text id="title" x="23" y="110" font-size="39" font-family="Microsoft YaHei" font-weight="700" fill="#F4C594" text-anchor="start" data-pptx-bounds="23 71 792 49.14" data-text-level="title">{{TITLE}}</text>
+  <text id="subtitle" x="23" y="149" font-size="29" font-family="Arial" font-weight="400" fill="#F4C594" text-anchor="start" data-pptx-bounds="23 120 772 36.54" data-text-level="label">{{SUBTITLE}}</text>
+  <text id="section-1" x="23" y="267" font-size="31" font-family="Microsoft YaHei" font-weight="700" fill="#F4C594" text-anchor="start" data-pptx-bounds="23 236 522 39.06">{{SECTION_1}}</text>
+  <text id="body-a-1" x="23" y="330" font-size="24" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="23 306 655 30.24">{{BODY_A_1}}</text>
+  <text id="body-a-2" x="23" y="363" font-size="24" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="23 339 655 30.24">{{BODY_A_2}}</text>
+  <text id="section-2" x="23" y="485" font-size="31" font-family="Microsoft YaHei" font-weight="700" fill="#F4C594" text-anchor="start" data-pptx-bounds="23 454 522 39.06">{{SECTION_2}}</text>
+  <text id="body-b-1" x="23" y="548" font-size="24" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="23 524 655 30.24">{{BODY_B_1}}</text>
+  <text id="body-b-2" x="23" y="581" font-size="24" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="23 557 655 30.24">{{BODY_B_2}}</text>
+</svg>

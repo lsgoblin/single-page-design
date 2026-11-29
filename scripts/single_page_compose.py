@@ -30,7 +30,7 @@ def _source(workspace):
     return sources[0]
 
 
-def _slots(root, binding):
+def _slots(root):
     slots = {}
     for element in root.iter(SVG + "text"):
         text = element.text or ""
@@ -38,9 +38,6 @@ def _slots(root, binding):
             slots.setdefault(match.group(1), []).append(element)
         elif MARKER.search("".join(element.itertext())):
             raise ValueError("Automatic slots must use standalone SVG text markers.")
-    if arc_ids := binding.get("arc_slot"):
-        ids = {element.get("id"): element for element in root.iter(SVG + "text")}
-        slots["ARC_TITLE"] = [ids[name] for name in arc_ids]
     return slots
 
 
@@ -54,10 +51,14 @@ def _choose_layout(request, copy, catalog, library, bindings):
         return requested, "explicit template supplies the registered page structure"
     if request.get("allow_template_selection") is not True:
         raise ValueError("Specify a registered template or explicitly allow template selection.")
-    for layout_id in sorted(set(catalog) & bindings.keys()):
-        root = ET.parse(_source(library / layout_id)).getroot()
-        if set(copy) == _slots(root, bindings[layout_id]).keys():
-            return layout_id, "authorized selection matched the exact supplied copy slots"
+    matches = [
+        layout_id for layout_id in catalog if layout_id in bindings
+        and copy.keys() == _slots(ET.parse(_source(library / layout_id)).getroot()).keys()
+    ]
+    if len(matches) == 1:
+        return matches[0], "authorized selection matched the exact supplied copy slots"
+    if matches:
+        raise ValueError("Multiple templates match the supplied copy slots; choose: " + ", ".join(matches))
     raise ValueError("No enabled template matches the provided copy slots; choose a template and supply its copy.")
 
 
@@ -65,8 +66,10 @@ def _validate_request(request):
     permitted = {"template", "allow_template_selection", "description", "image", "copy", "pictures", "explicit"}
     if not isinstance(request, dict) or request.keys() - permitted:
         raise ValueError("Invalid page request fields.")
-    copy, pictures, explicit = (request.get(key, {}) for key in ("copy", "pictures", "explicit"))
-    if not isinstance(copy, dict) or not copy or any(
+    copy = request.get("copy")
+    pictures = request.get("pictures", {})
+    explicit = request.get("explicit", {})
+    if not isinstance(copy, dict) or any(
         not isinstance(value, str) or not value.strip() or MARKER.search(value)
         or any(ord(ch) < 32 for ch in value) for value in copy.values()
     ):
@@ -97,8 +100,6 @@ def _replace_pictures(root, pictures, source, request_dir, binding):
     elements = {element.get("id"): element for element in root.iter(SVG + "image")}
     if pictures.keys() - elements.keys():
         raise ValueError("Unknown picture slots: " + ", ".join(sorted(pictures.keys() - elements.keys())))
-    if pictures.keys() & set(binding.get("fixed_images", [])):
-        raise ValueError("This template's structural picture overlays cannot be replaced automatically.")
     missing = elements.keys() - pictures.keys()
     if binding.get("requires_user_pictures") and missing:
         raise ValueError("Supply user images for these picture slots: " + ", ".join(sorted(missing)))
@@ -136,7 +137,7 @@ def _title_only_override(choice):
     return choice
 
 
-def _font_and_bounds(root, slot, element, fonts, request, explicit_font, reference, *, arc):
+def _font_and_bounds(root, slot, element, fonts, request, explicit_font, reference):
     from font_match import match_fonts, render_runs
     from svg_to_pptx.drawingml.context import IDENTITY_MATRIX
     from svg_to_pptx.drawingml.utils import matrix_multiply, parse_transform_matrix, transform_point
@@ -144,8 +145,7 @@ def _font_and_bounds(root, slot, element, fonts, request, explicit_font, referen
     parents, inventory = fonts
     level = {"title": "title", "subtitle": "label", "footer": "footnote"}.get(
         _inherited(element, parents, "data-pptx-placeholder"), "body")
-    if arc:
-        level = "title"
+    level = _inherited(element, parents, "data-text-level", level)
     family = _inherited(element, parents, "font-family")
     size = float(_inherited(element, parents, "font-size", "18"))
     result = match_fonts(
@@ -186,7 +186,7 @@ def _font_and_bounds(root, slot, element, fonts, request, explicit_font, referen
     x -= advance * {"start": 0, "middle": 0.5, "end": 1}[anchor]
     left, top = x + min(box[0] for box in boxes), y + min(box[1] for box in boxes)
     right, bottom = x + max(box[2] for box in boxes), y + max(box[3] for box in boxes)
-    if not arc and (frame := _inherited(element, parents, "data-pptx-bounds")):
+    if frame := _inherited(element, parents, "data-pptx-bounds"):
         fx, fy, width, height = map(float, frame.split())
         if left < fx - 1 or right > fx + width + 1 or top < fy - 1 or bottom > fy + height + 1:
             raise ValueError(f"Copy overflows the fixed template slot {slot}; shorten the supplied text.")
@@ -216,7 +216,7 @@ def _font_and_bounds(root, slot, element, fonts, request, explicit_font, referen
 
 
 def _check_photo_ink(source, root, text_boxes):
-    """Check recolored solid text on the real bitmap-paper backdrop."""
+    """Check recolored text against the authored image and overlays."""
     from single_page import inline_preview_pictures
     from svg_to_pptx.pptx_package.media import convert_svg_to_png
 
@@ -229,7 +229,7 @@ def _check_photo_ink(source, root, text_boxes):
         svg, png = subtree / "backdrop.svg", subtree / "backdrop.png"
         ET.ElementTree(backdrop).write(svg, encoding="utf-8")
         if not convert_svg_to_png(svg, png, width=1280, height=720):
-            raise RuntimeError("Could not verify contrast against the template's bitmap paper backdrop.")
+            raise RuntimeError("Could not verify contrast against the rendered template backdrop.")
         with Image.open(png) as background:
             surface = background.convert("RGB")
             for slot, fill, size, bounds in text_boxes:
@@ -289,28 +289,24 @@ def compose_page(request_path, output_dir, *, catalog, library, initialize, expo
         source = _source(workspace)
         original = source.read_bytes()
         root = ET.fromstring(original)
-        slots = _slots(root, binding)
+        slots = _slots(root)
         if slots.keys() != copy.keys():
             raise ValueError(f"Copy slots mismatch; missing={sorted(slots.keys() - copy.keys())}; "
                              f"unexpected={sorted(copy.keys() - slots.keys())}.")
-        if "ARC_TITLE" in slots and not re.fullmatch(r"[A-Z]{6}", copy["ARC_TITLE"]):
-            raise ValueError("ARC_TITLE must be six uppercase Latin letters to keep the original curved frames.")
         paint = _paint_bindings(root, binding) if palette else {}
         if palette:
             root = ET.fromstring(recolor_svg(original, palette["roles"], paint))
-            slots = _slots(root, binding)
+            slots = _slots(root)
 
         from font_match import scan_fonts
         fonts = ({child: parent for parent in root.iter() for child in parent}, scan_fonts())
         font_override = _title_only_override(explicit.get("font"))
         resolutions, text_boxes = {}, []
         for slot, elements in slots.items():
-            arc = slot == "ARC_TITLE"
-            values = list(copy[slot]) if arc else [copy[slot]] * len(elements)
-            for occurrence, (element, text) in enumerate(zip(elements, values, strict=True), 1):
-                element.text = text
+            for occurrence, element in enumerate(elements, 1):
+                element.text = copy[slot]
                 resolved, bounds = _font_and_bounds(root, slot, element, fonts, request, font_override,
-                                                    reference, arc=arc)
+                                                    reference)
                 key = element.get("id") or f"slot:{slot}:{occurrence}"
                 resolutions[key] = dict(resolved, slot=slot)
                 if palette and binding.get("photo_ink_check"):
@@ -334,8 +330,8 @@ def compose_page(request_path, output_dir, *, catalog, library, initialize, expo
                 "Font runs record the local resolved families; on another machine PowerPoint may substitute fonts.",
             ],
         }
-        if binding.get("preserve_photo_ink"):
-            decision["notes"].append("Original ink over photos or gradients is preserved; assigned color contrast is not a measurement of those original pixels.")
+        if palette and any(element.get("id") not in paint for elements in slots.values() for element in elements):
+            decision["notes"].append("Text outside the paint bindings keeps its template ink.")
         (delivery / "decision.json").write_bytes(canonical_json(decision).encode("utf-8") + b"\n")
         if output_dir.exists():
             raise ValueError("Page bundle already exists; no files were replaced.")

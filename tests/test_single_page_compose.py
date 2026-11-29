@@ -10,25 +10,21 @@ from test_export_smoke import REPO_ROOT, RENDERER_AVAILABLE, run_single_page
 
 REFERENCE = REPO_ROOT / "references/page_layouts/auto_paint.json"
 LIBRARY = REPO_ROOT / "templates/page_layouts"
-BASELINE = {"type_foreground_cover", "arc_perspective_cards", "city_wheel",
-            "image_fade_profile", "torn_paper_diagonal"}
-USER_PICTURE_LAYOUTS = {"arc_perspective_cards", "city_wheel"}
+USER_PICTURE_LAYOUTS = {"artifact_showcase", "cuisine_ring_carousel"}
+SCENARIOS = {
+    "ocean_thanks_video": "image",
+    "assembling_name_cloud": "text",
+    "artifact_showcase": "explicit",
+    "cuisine_ring_carousel": "explicit",
+    "sliding_translucent_panel": "conflict",
+    "floating_myth_panels": "explicit",
+    "converging_photo_field": "explicit",
+}
 CASES = {
-    "type_foreground_cover": ("image", {"TITLE": "Go", "SUBTITLE": "Study"}),
-    "single_big_number": ("text", {"METRIC": "28", "CAPTION": "Reported total"}),
-    "city_wheel": ("explicit", {"ARC_TITLE": "CITIES", "PAGE_NUMBER": "1", "TOTAL": "3",
-                                "SECTION_NAME": "Set", "TITLE": "City", "TAGLINE": "N",
-                                "SUBTITLE": "Profile", "VALUE_1": "2", "NOTE_1": "Count",
-                                "VALUE_2": "3", "NOTE_2": "Area", "SOURCE": "Archive"}),
-    "image_fade_profile": ("conflict", {
-        "SECTION_NAME": "Profile", "TITLE": "City", "SUBTITLE": "S",
-        **{f"{key}_{index}": value for index in range(1, 5)
-           for key, value in (("LABEL", "Set"), ("VALUE", "2"), ("NOTE", "Notes"))},
-        "KEY_MESSAGE": "City", "TAGLINE": "N", "CONTENT_AREA": "Study", "SOURCE": "Archive",
-    }),
-    "arc_perspective_cards": ("explicit", {"TITLE": "City", "SECTION_NAME": "Set", "SUBTITLE": "N",
-                                           "KEY_MESSAGE": "Notes", "CONTENT_AREA": "Study"}),
-    "torn_paper_diagonal": ("explicit", {"TITLE": "City", "SUBTITLE": "Set", "CONTENT_AREA": "Study"}),
+    key: (scenario, json.loads(
+        (REFERENCE.parent / key / "sample.json").read_bytes()
+    )["copy"])
+    for key, scenario in SCENARIOS.items()
 }
 
 
@@ -56,8 +52,8 @@ def test_reviewed_color_bindings_cover_baseline_and_do_not_modify_template_struc
     from single_page_compose import _paint_bindings
 
     bindings = json.loads(REFERENCE.read_bytes())
-    assert BASELINE <= bindings.keys()
-    assert set(bindings) == set(CASES)
+    catalog = json.loads((LIBRARY / "page_layouts_index.json").read_bytes())
+    assert bindings.keys() == catalog.keys()
     roles = {role: {"hex": color} for role, color in [
         ("background", "#EEEEFF"), ("accent", "#331144"), ("divider", "#123456"), ("body_text", "#111111"),
     ]}
@@ -96,7 +92,7 @@ def test_compose_registered_layout_with_real_native_export(layout, tmp_path, mon
     if scenario == "conflict":
         payload["explicit"]["font"] = {"title": "Single Page Missing Fixture Font", "body": "Arial"}
         Image.new("RGB", (900, 720), "#B8BCA9").save(tmp_path / "user-photo.png")
-        payload["pictures"] = {"main-picture-carrier": "user-photo.png"}
+        payload["pictures"] = {"scene": "user-photo.png"}
     if scenario == "text":
         del payload["template"]
         payload["allow_template_selection"] = True
@@ -116,7 +112,7 @@ def test_compose_registered_layout_with_real_native_export(layout, tmp_path, mon
     assert decision["palette"]["trigger"] == ("explicit" if scenario == "conflict" else scenario)
     if scenario in {"image", "explicit", "conflict"}:
         assert decision["palette"]["palette"]["id"] == ("P09" if scenario == "conflict" else "P07")
-    assert decision["fonts"] and not any(slot["missing"] for slot in decision["fonts"].values())
+    assert bool(decision["fonts"]) == bool(copy) and not any(slot["missing"] for slot in decision["fonts"].values())
     assert decision["paint_bindings"]
     if layout in USER_PICTURE_LAYOUTS:
         assert not (output / "source/images").exists()
@@ -124,8 +120,8 @@ def test_compose_registered_layout_with_real_native_export(layout, tmp_path, mon
             "replaced": sorted(payload["pictures"]), "retained_template_pictures": [],
         }
     if scenario == "conflict":
-        assert decision["pictures"]["replaced"] == ["main-picture-carrier"]
-        title_font = decision["fonts"]["main-title-carrier"]
+        assert decision["pictures"]["replaced"] == ["scene"]
+        title_font = decision["fonts"]["title"]
         assert title_font["font_source"] == "explicit"
         assert title_font["requested_family"] == "Single Page Missing Fixture Font"
         assert title_font["family"] != title_font["requested_family"]
@@ -151,13 +147,13 @@ def test_compose_registered_layout_with_real_native_export(layout, tmp_path, mon
             k: v for k, v in after.attrib.items() if k not in allowed}
     copy_text = "".join(authored.itertext())
     assert "{{" not in copy_text and "SAMPLE" not in copy_text
-    assert all(value in copy_text for key, value in copy.items() if key != "ARC_TITLE")
+    assert all(value in copy_text for value in copy.values())
 
     pptx = Presentation(output / "page.pptx")
     assert len(pptx.slides) == 1
     slide_xml = pptx.slides[0]._element
     text = {"".join(shape.xpath(".//a:t/text()")) for shape in slide_xml.xpath(".//p:sp[p:txBody//a:t]")}
-    assert set(value for key, value in copy.items() if key != "ARC_TITLE") <= text
+    assert set(copy.values()) <= text
     if scenario == "conflict":
         assert title_font["family"] in slide_xml.xpath(".//a:latin/@typeface | .//a:ea/@typeface")
     slide = pptx.slides[0]
@@ -196,15 +192,18 @@ def test_compose_registered_layout_with_real_native_export(layout, tmp_path, mon
 
 @pytest.mark.parametrize(("payload", "message"), [
     ({"description": "only a topic"}, "Copy must provide"),
-    ({"copy": {"TITLE": "Real"}, "template": "cover_serif_frame"}, "no automatic bindings"),
-    ({"copy": {"TITLE": "Real"}, "template": "type_foreground_cover"}, "Copy slots mismatch"),
+    ({"copy": {"TITLE": "Real"}, "template": "unknown-layout"}, "Unknown template"),
+    ({"copy": {"TITLE": "Real"}, "template": "artifact_showcase"}, "Copy slots mismatch"),
+    ({"copy": CASES["artifact_showcase"][1], "allow_template_selection": True}, "Multiple templates"),
+    ({"copy": CASES["ocean_thanks_video"][1], "template": "ocean_thanks_video",
+      "pictures": {"unknown": "photo.png"}}, "Unknown picture slots"),
     *[({"copy": CASES[layout][1], "template": layout}, "Supply user images for these picture slots")
       for layout in sorted(USER_PICTURE_LAYOUTS)],
-    ({"copy": {"METRIC": "28", "CAPTION": "Report"}, "template": "single_big_number",
+    ({"copy": CASES["assembling_name_cloud"][1], "template": "assembling_name_cloud",
       "explicit": {"palette": "P01"}}, "No compliant palette"),
-    ({"copy": {"METRIC": "28", "CAPTION": "ABCDEFGHIJ" * 25}, "template": "single_big_number"},
-     "overflows the fixed template slot"),
-    pytest.param({"copy": CASES["torn_paper_diagonal"][1], "template": "torn_paper_diagonal",
+    ({"copy": {**CASES["assembling_name_cloud"][1], "NAME_01": "ABCDEFGHIJ" * 25},
+      "template": "assembling_name_cloud"}, "overflows the fixed template slot"),
+    pytest.param({"copy": CASES["floating_myth_panels"][1], "template": "floating_myth_panels",
                   "explicit": {"palette": "P09"}}, "cannot meet contrast",
                  marks=pytest.mark.skipif(not RENDERER_AVAILABLE, reason="Actual backdrop PNG is required.")),
 ])

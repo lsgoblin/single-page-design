@@ -82,16 +82,16 @@ def gallery_server(tmp_path_factory):
     """启动一次真实展厅服务，返回 (base_url, token, session 目录)。"""
     session = tmp_path_factory.mktemp('gallery-session')
     workspace = session / 'example'
-    shutil.copytree(REPO_ROOT / 'templates/page_layouts/single_big_number', workspace)
-    slide = workspace / 'templates/01_data.svg'
+    shutil.copytree(REPO_ROOT / 'templates/page_layouts/ocean_thanks_video', workspace)
+    slide = workspace / 'templates/01_closing.svg'
     source = slide.read_text(encoding='utf-8')
-    slide.write_text(source.replace('{{METRIC}}', '128,640').replace('{{CAPTION}}', 'Archive visits'), encoding='utf-8')
+    slide.write_text(source.replace('{{TITLE}}', '128,640'), encoding='utf-8')
     previous = workspace / 'exports/old.pptx'
     previous.parent.mkdir()
     previous.write_bytes(b'prior export fixture')
     (session / 'gallery_state.json').write_text(json.dumps({
         'selected': None,
-        'projects': [{'id': 'example', 'layout': 'single_big_number', 'name': 'Example',
+        'projects': [{'id': 'example', 'layout': 'ocean_thanks_video', 'name': 'Example',
                       'path': str(workspace), 'latest_export': previous.name}],
     }), encoding='utf-8')
     port = free_port()
@@ -141,6 +141,13 @@ def test_catalog_returns_all_resources(gallery_server):
         with request(base_url + '/resource/' + layout['preview']) as response:
             assert response.headers.get_content_type() == 'image/png', layout['id']
             assert response.read(8) == b'\x89PNG\r\n\x1a\n', layout['id']
+        sample = json.loads((REPO_ROOT / layout['reference']).read_bytes())
+        with request(base_url + '/api/create', token=token, payload={'layout': layout['id']}) as response:
+            project = json.load(response)
+        assert {field['value'] for field in project['fields']} == set(sample['copy'].values())
+        with request(base_url + '/api/preview?id=' + project['id'], token=token) as response:
+            assert response.headers.get_content_type() == 'image/svg+xml'
+            assert b'{{' not in response.read()
     original_guides = [style for style in catalog['styles'] if style['preview_kind'] == 'illustrated-style-guide']
     assert len(original_guides) == 20
     for style in original_guides:

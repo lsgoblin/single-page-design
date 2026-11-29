@@ -1,0 +1,27 @@
+{
+  "template_id": "quarter_circle_roller",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/quarter_circle_roller",
+  "preview": "preview.png",
+  "preview_kind": "svg-render",
+  "note": "原稿第 3 页，合圆放大并转 90° 后，画面露出右侧亮窗。 四角拼合、瞬时对象交接、轮转和新文入场均需多页。",
+  "copy": {
+    "KICKER": "恢弘壮丽",
+    "TITLE": "故宫博物院",
+    "SUBTITLE": "Imperial Palace Museum",
+    "BODY_1": "宫墙与屋脊构成层叠的水平线。",
+    "BODY_2": "漫步中轴时，开间、门洞与院落",
+    "BODY_3": "按不同距离依次打开视野。",
+    "TAG": "MUSEUM"
+  },
+  "picture_slots": {
+    "scene": "全幅场景",
+    "quarter-window": "透景，使用与底景相同画幅可保持对位"
+  },
+  "source": {
+    "type": "user-provided layout specifications",
+    "specification": "Distillation/17_quarter_circle_roller/README.md",
+    "comparison_preview": "Distillation/17_quarter_circle_roller/preview.png",
+    "original_pptx_name": "17_四分之一圆滚动展示图片文字.pptx"
+  }
+}

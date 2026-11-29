@@ -1,0 +1,20 @@
+{
+  "template_id": "ocean_thanks_video",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/ocean_thanks_video",
+  "preview": "preview.png",
+  "preview_kind": "svg-render",
+  "note": "原稿第 1 页视频封面帧。 两份同步的视频、字形视频填充和浪声音轨以静态海岸图与原生字近似。",
+  "copy": {
+    "TITLE": "THANKS"
+  },
+  "picture_slots": {
+    "scene": "全幅场景"
+  },
+  "source": {
+    "type": "user-provided layout specifications",
+    "specification": "Distillation/09_ocean_thanks_video/README.md",
+    "comparison_preview": "Distillation/09_ocean_thanks_video/preview.png",
+    "original_pptx_name": "09_海浪结尾ppt《thanks》.pptx"
+  }
+}

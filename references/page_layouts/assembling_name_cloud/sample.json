@@ -1,0 +1,35 @@
+{
+  "template_id": "assembling_name_cloud",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/assembling_name_cloud",
+  "preview": "preview.png",
+  "preview_kind": "svg-render",
+  "note": "原稿第 1 页，18 个姓名都已汇集的画面。 三套入场、逐个延时和自动换片未写入单页。因源字体未提供，采用系统字体。",
+  "copy": {
+    "NAME_01": "李白",
+    "NAME_02": "杜甫",
+    "NAME_03": "苏轼",
+    "NAME_04": "辛弃疾",
+    "NAME_05": "白居易",
+    "NAME_06": "李清照",
+    "NAME_07": "屈原",
+    "NAME_08": "李商隐",
+    "NAME_09": "贺知章",
+    "NAME_10": "王昌龄",
+    "NAME_11": "王勃",
+    "NAME_12": "孟郊",
+    "NAME_13": "孟浩然",
+    "NAME_14": "王维",
+    "NAME_15": "杜牧",
+    "NAME_16": "刘禹锡",
+    "NAME_17": "陆游",
+    "NAME_18": "陈子昂"
+  },
+  "picture_slots": {},
+  "source": {
+    "type": "user-provided layout specifications",
+    "specification": "Distillation/27_assembling_name_cloud/README.md",
+    "comparison_preview": "Distillation/27_assembling_name_cloud/preview.png",
+    "original_pptx_name": "27_名人姓名汇集效果（18个人名）.pptx"
+  }
+}

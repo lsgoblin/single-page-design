@@ -1,0 +1,37 @@
+{
+  "template_id": "arc_schedule",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/arc_schedule",
+  "preview": "preview.png",
+  "preview_kind": "svg-render",
+  "note": "原稿第 4 页，以 6 月为活动焦点。 背景平移、月份轮换与跨页移动需多页；反射以低对比独立字近似。",
+  "copy": {
+    "MONTH_1": "4月",
+    "MONTH_2": "5月",
+    "MONTH_3": "6月",
+    "MONTH_4": "7月",
+    "MONTH_5": "8月",
+    "DISK_LABEL": "OBSERVATIONS",
+    "DISK_TITLE_1": "探索宇宙",
+    "DISK_TITLE_2": "工作计划",
+    "REFLECTION": "工作计划",
+    "WATERMARK": "Milky Way",
+    "KICKER": "银河系",
+    "TITLE": "恒星的巨大岛屿",
+    "SUBTITLE": "A Vast Island of Stars",
+    "BODY_1": "银河系从中心向外展开，",
+    "BODY_2": "旋臂散布着星云和年轻恒星。",
+    "BODY_3": "太阳的位置远离中心，",
+    "BODY_4": "我们从一条旋臂的边缘观测。",
+    "TAG": "PLANETS"
+  },
+  "picture_slots": {
+    "scene": "全幅场景"
+  },
+  "source": {
+    "type": "user-provided layout specifications",
+    "specification": "Distillation/12_arc_schedule/README.md",
+    "comparison_preview": "Distillation/12_arc_schedule/preview.png",
+    "original_pptx_name": "12_线条目录.pptx"
+  }
+}

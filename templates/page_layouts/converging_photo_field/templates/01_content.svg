@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-master="converging_photo_field_master" data-pptx-master-name="十六张图片向中心汇聚" data-pptx-layout="converging_photo_field_main" data-pptx-layout-name="十六张图片向中心汇聚">
+  <rect x="0" y="0" width="1280" height="720" id="background" fill="#101C2D" data-pptx-layer="master" data-pptx-editable="false" />
+  <image id="scene" x="0" y="0" width="1280" height="720" href="../images/starfield-04.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="0" y="0" width="1280" height="720" fill="#0B1230" fill-opacity="0.29" />
+  <image id="photo-01" x="186" y="35" width="259" height="143" href="../images/surf-01.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="187" y="36" width="257" height="141" fill="none" stroke="#A8C5DC" stroke-width="1.5" stroke-opacity="0.68" id="paint-2" />
+  <image id="photo-02" x="912" y="42" width="241" height="138" href="../images/desert-02.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="913" y="43" width="239" height="136" fill="none" stroke="#A8C5DC" stroke-width="1.5" stroke-opacity="0.68" id="paint-3" />
+  <image id="photo-03" x="928" y="524" width="240" height="131" href="../images/palace-03.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="929" y="525" width="238" height="129" fill="none" stroke="#A8C5DC" stroke-width="1.5" stroke-opacity="0.68" id="paint-4" />
+  <image id="photo-04" x="136" y="536" width="239" height="128" href="../images/grass-04.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="137" y="537" width="237" height="126" fill="none" stroke="#A8C5DC" stroke-width="1.5" stroke-opacity="0.68" id="paint-5" />
+  <image id="photo-05" x="45" y="255" width="221" height="123" href="../images/wall-05.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="46" y="256" width="219" height="121" fill="none" stroke="#A8C5DC" stroke-width="1.5" stroke-opacity="0.68" id="paint-6" />
+  <image id="photo-06" x="1010" y="271" width="219" height="123" href="../images/flower-06.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="1011" y="272" width="217" height="121" fill="none" stroke="#A8C5DC" stroke-width="1.5" stroke-opacity="0.68" id="paint-7" />
+  <image id="photo-07" x="752" y="563" width="198" height="116" href="../images/myth-07.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="753" y="564" width="196" height="114" fill="none" stroke="#A8C5DC" stroke-width="1.5" stroke-opacity="0.68" id="paint-8" />
+  <image id="photo-08" x="439" y="40" width="219" height="113" href="../images/sunset-08.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="440" y="41" width="217" height="111" fill="none" stroke="#A8C5DC" stroke-width="1.5" stroke-opacity="0.68" id="paint-9" />
+  <image id="photo-09" x="256" y="222" width="178" height="103" href="../images/machine-09.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="257" y="223" width="176" height="101" fill="none" stroke="#A8C5DC" stroke-width="1.5" stroke-opacity="0.68" id="paint-10" />
+  <image id="photo-10" x="819" y="195" width="169" height="104" href="../images/aurora-10.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="820" y="196" width="167" height="102" fill="none" stroke="#A8C5DC" stroke-width="1.5" stroke-opacity="0.68" id="paint-11" />
+  <image id="photo-11" x="801" y="450" width="174" height="101" href="../images/portrait-11.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="802" y="451" width="172" height="99" fill="none" stroke="#A8C5DC" stroke-width="1.5" stroke-opacity="0.68" id="paint-12" />
+  <image id="photo-12" x="353" y="457" width="175" height="103" href="../images/surf-12.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="354" y="458" width="173" height="101" fill="none" stroke="#A8C5DC" stroke-width="1.5" stroke-opacity="0.68" id="paint-13" />
+  <image id="photo-13" x="488" y="197" width="126" height="74" href="../images/desert-13.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="489" y="198" width="124" height="72" fill="none" stroke="#A8C5DC" stroke-width="1.5" stroke-opacity="0.68" id="paint-14" />
+  <image id="photo-14" x="697" y="266" width="133" height="79" href="../images/space-14.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="698" y="267" width="131" height="77" fill="none" stroke="#A8C5DC" stroke-width="1.5" stroke-opacity="0.68" id="paint-15" />
+  <image id="photo-15" x="658" y="431" width="128" height="73" href="../images/palace-15.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="659" y="432" width="126" height="71" fill="none" stroke="#A8C5DC" stroke-width="1.5" stroke-opacity="0.68" id="paint-16" />
+  <image id="photo-16" x="455" y="341" width="129" height="75" href="../images/grass-16.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="456" y="342" width="127" height="73" fill="none" stroke="#A8C5DC" stroke-width="1.5" stroke-opacity="0.68" id="paint-17" />
+</svg>

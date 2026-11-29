@@ -1,0 +1,28 @@
+{
+  "template_id": "irregular_unfolding_cover",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/irregular_unfolding_cover",
+  "preview": "preview.png",
+  "preview_kind": "svg-render",
+  "note": "原稿第 1 页选取标题已现、折面外移的代表构图。 六片分别错峰展开的路径、放映中的连续位移及源书法字体未带入。",
+  "copy": {
+    "TITLE_1_1": "披",
+    "TITLE_1_2": "荆",
+    "TITLE_1_3": "斩",
+    "TITLE_1_4": "棘",
+    "TITLE_2_1": "破",
+    "TITLE_2_2": "茧",
+    "TITLE_2_3": "成",
+    "TITLE_2_4": "蝶",
+    "SUBTITLE": "年度个人工作总结报告"
+  },
+  "picture_slots": {
+    "scene": "全幅场景"
+  },
+  "source": {
+    "type": "user-provided layout specifications",
+    "specification": "Distillation/15_irregular_unfolding_cover/README.md",
+    "comparison_preview": "Distillation/15_irregular_unfolding_cover/preview.png",
+    "original_pptx_name": "15_不规则图形展开动画封面.pptx"
+  }
+}

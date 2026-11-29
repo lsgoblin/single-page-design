@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-master="artifact_showcase_master" data-pptx-master-name="国宝次第展示" data-pptx-layout="artifact_showcase_main" data-pptx-layout-name="国宝次第展示">
+  <defs>
+    <clipPath id="clip-main-artifact" clipPathUnits="userSpaceOnUse">
+      <rect x="480" y="140" width="311" height="389" rx="42" />
+    </clipPath>
+    <clipPath id="clip-next-artifact" clipPathUnits="userSpaceOnUse">
+      <rect x="868" y="223" width="198" height="247" rx="32" />
+    </clipPath>
+    <clipPath id="clip-edge-artifact" clipPathUnits="userSpaceOnUse">
+      <path d="M 1160 223 H 1280 V 470 H 1160 Q 1127 470 1127 437 V 256 Q 1127 223 1160 223 Z" />
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="1280" height="720" id="background" fill="#101C2D" data-pptx-layer="master" data-pptx-editable="false" />
+  <image id="scene" x="0" y="0" width="1280" height="720" href="../images/artifact-00.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="0" y="0" width="1280" height="720" fill="#000000" fill-opacity="0.61" />
+  <line x1="103" y1="58" x2="103" y2="662" stroke="#FFFFFF" stroke-width="2" id="paint-2" />
+  <circle cx="103" cy="58" r="37" fill="#FFFFFF" fill-opacity="0.38" id="paint-3" />
+  <circle cx="103" cy="58" r="24.5" fill="#FFFFFF" />
+  <circle cx="103" cy="208" r="24.5" fill="#FFFFFF" />
+  <circle cx="103" cy="359" r="24.5" fill="#FFFFFF" />
+  <circle cx="103" cy="509" r="24.5" fill="#FFFFFF" />
+  <circle cx="103" cy="662" r="24.5" fill="#FFFFFF" />
+  <text id="title" x="297" y="231" font-size="41" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="158 190 278 51.66" data-text-level="title">{{TITLE}}</text>
+  <text id="body-1" x="151" y="293" font-size="24" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="151 269 300 30.24">{{BODY_1}}</text>
+  <text id="body-2" x="151" y="329" font-size="24" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="151 305 300 30.24">{{BODY_2}}</text>
+  <text id="body-3" x="151" y="365" font-size="24" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="151 341 300 30.24">{{BODY_3}}</text>
+  <text id="body-4" x="151" y="401" font-size="24" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="151 377 300 30.24">{{BODY_4}}</text>
+  <text id="body-5" x="151" y="437" font-size="24" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="151 413 300 30.24">{{BODY_5}}</text>
+  <rect x="483" y="146" width="308" height="383" rx="42" fill="#000000" fill-opacity="0.23" />
+  <image id="main-artifact" x="480" y="140" width="311" height="389" href="../images/artifact-00.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-main-artifact)" />
+  <rect x="480.5" y="140.5" width="310" height="388" rx="42" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.39" fill="none" />
+  <rect x="871" y="229" width="195" height="241" rx="32" fill="#000000" fill-opacity="0.23" />
+  <image id="next-artifact" x="868" y="223" width="198" height="247" href="../images/palace-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-next-artifact)" />
+  <rect x="868.5" y="223.5" width="197" height="246" rx="32" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.39" fill="none" />
+  <image id="edge-artifact" x="1127" y="223" width="153" height="247" href="../images/artifact-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-edge-artifact)" />
+</svg>

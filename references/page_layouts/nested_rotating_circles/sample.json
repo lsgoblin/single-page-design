@@ -1,0 +1,30 @@
+{
+  "template_id": "nested_rotating_circles",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/nested_rotating_circles",
+  "preview": "preview.png",
+  "preview_kind": "svg-render",
+  "note": "原稿第 1 页，三圈在右，同心直径约 392、276、161。 以三个裁切图片和圆边保留分层；不同角速度、左右换位与平滑转场需多页。",
+  "copy": {
+    "KICKER": "恢弘壮丽",
+    "TITLE": "故宫博物院",
+    "SUBTITLE": "Imperial Palace Museum",
+    "BODY_1": "宫殿依中轴铺展，院落层层相接。",
+    "BODY_2": "殿顶的釉瓦与深红宫墙共同",
+    "BODY_3": "界定了明暗与色彩的秩序。",
+    "BODY_4": "从屋脊向远处可辨宫城的尺度。",
+    "TAG": "FIELD NOTES"
+  },
+  "picture_slots": {
+    "scene": "全幅场景",
+    "circle-1": "透景，使用与底景相同画幅可保持对位",
+    "circle-2": "透景，使用与底景相同画幅可保持对位",
+    "circle-3": "透景，使用与底景相同画幅可保持对位"
+  },
+  "source": {
+    "type": "user-provided layout specifications",
+    "specification": "Distillation/14_nested_rotating_circles/README.md",
+    "comparison_preview": "Distillation/14_nested_rotating_circles/preview.png",
+    "original_pptx_name": "14_叠加圆圈旋转切换创意效果.pptx"
+  }
+}

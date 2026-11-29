@@ -1,0 +1,31 @@
+{
+  "template_id": "rotating_teardrops",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/rotating_teardrops",
+  "preview": "preview.png",
+  "preview_kind": "svg-render",
+  "note": "原稿第 3 页，泪滴组合转至约 180°，以长城为当前景点。 只保留画内三瓣可见部分；相向旋转、放大和短文换位依赖时间轴。",
+  "copy": {
+    "WATERMARK": "GREAT WALL",
+    "KICKER": "雄伟磅礴",
+    "TITLE": "八达岭长城",
+    "SUBTITLE": "Grand and Majestic",
+    "BODY_1": "城墙沿山脊起伏而上，",
+    "BODY_2": "烽火台一座接一座。",
+    "BODY_3": "线形、坡面与砖石的变化",
+    "BODY_4": "仍能看见山势的走向。",
+    "TAG": "FIELD NOTES"
+  },
+  "picture_slots": {
+    "scene": "全幅场景",
+    "drop-1": "透景，使用与底景相同画幅可保持对位",
+    "drop-2": "透景，使用与底景相同画幅可保持对位",
+    "drop-3": "透景，使用与底景相同画幅可保持对位"
+  },
+  "source": {
+    "type": "user-provided layout specifications",
+    "specification": "Distillation/13_rotating_teardrops/README.md",
+    "comparison_preview": "Distillation/13_rotating_teardrops/preview.png",
+    "original_pptx_name": "13_水滴图形旋转6张大图+文字展示.pptx"
+  }
+}

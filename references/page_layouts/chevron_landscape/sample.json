@@ -1,0 +1,24 @@
+{
+  "template_id": "chevron_landscape",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/chevron_landscape",
+  "preview": "preview.png",
+  "preview_kind": "svg-render",
+  "note": "原稿第 2 页，右侧箭头与左文的镜像组合。 四道箭头的入场、内阴影和连续换向以静态半透明自由形状近似。",
+  "copy": {
+    "TITLE": "火烧云漫舞",
+    "BODY_1": "夕照沿云层边缘燃起，",
+    "BODY_2": "像天际被轻轻掀开的幕布。",
+    "BODY_3": "风穿过山口与平静的浅滩，",
+    "BODY_4": "把金红色带向更深的暮色。"
+  },
+  "picture_slots": {
+    "scene": "全幅场景"
+  },
+  "source": {
+    "type": "user-provided layout specifications",
+    "specification": "Distillation/05_chevron_landscape/README.md",
+    "comparison_preview": "Distillation/05_chevron_landscape/preview.png",
+    "original_pptx_name": "05_PPT中间介绍页 大7形状.pptx"
+  }
+}

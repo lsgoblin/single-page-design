@@ -1,0 +1,34 @@
+{
+  "template_id": "converging_photo_field",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/converging_photo_field",
+  "preview": "preview.png",
+  "preview_kind": "svg-render",
+  "note": "根据第 1 页路径重建一帧中段，照片已进入视野，中心暂留空。原始静态截帧仅见星空。 16 个对象的画外起点、独立延时、缩小至零和无限汇聚循环需时间轴。",
+  "copy": {},
+  "picture_slots": {
+    "scene": "全幅场景",
+    "photo-01": "按画面位置替换",
+    "photo-02": "按画面位置替换",
+    "photo-03": "按画面位置替换",
+    "photo-04": "按画面位置替换",
+    "photo-05": "按画面位置替换",
+    "photo-06": "按画面位置替换",
+    "photo-07": "按画面位置替换",
+    "photo-08": "按画面位置替换",
+    "photo-09": "按画面位置替换",
+    "photo-10": "按画面位置替换",
+    "photo-11": "按画面位置替换",
+    "photo-12": "按画面位置替换",
+    "photo-13": "按画面位置替换",
+    "photo-14": "按画面位置替换",
+    "photo-15": "按画面位置替换",
+    "photo-16": "按画面位置替换"
+  },
+  "source": {
+    "type": "user-provided layout specifications",
+    "specification": "Distillation/24_converging_photo_field/README.md",
+    "comparison_preview": "Distillation/24_converging_photo_field/preview.png",
+    "original_pptx_name": "24_16张图片向幻灯品中心汇聚.pptx"
+  }
+}

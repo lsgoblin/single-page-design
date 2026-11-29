@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-master="industrial_gear_rotation_master" data-pptx-master-name="齿轮转动与工业革命详情" data-pptx-layout="industrial_gear_rotation_main" data-pptx-layout-name="齿轮转动与工业革命详情">
+  <defs>
+    <linearGradient id="machine-shade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#081629" stop-opacity="0.43" />
+      <stop offset="44%" stop-color="#172132" stop-opacity="0.61" />
+      <stop offset="100%" stop-color="#131927" stop-opacity="0.82" />
+    </linearGradient>
+    <clipPath id="clip-wheel" clipPathUnits="userSpaceOnUse">
+      <polygon points="0,664 -0,53 55.95,24.44 111.48,31.75 158.14,73.82 208.97,89.85 271.32,82.15 321,108.01 350.46,163.5 392.74,195.95 453.96,210.04 491.8,251.33 500.5,313.54 529.14,358.5 581.85,392.68 603.28,444.42 590.18,505.86 601.72,557.9 639.56,608.05 642,664 608.67,717.25 0,720" />
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="1280" height="720" id="background" fill="#101C2D" data-pptx-layer="master" data-pptx-editable="false" />
+  <image id="scene" x="0" y="0" width="1280" height="720" href="../images/machine-00.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="0" y="0" width="1280" height="720" fill="url(#machine-shade)" />
+  <image id="wheel" x="0" y="0" width="1280" height="720" href="../images/machine-00.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-wheel)" />
+  <polygon points="0,664 -0,53 55.95,24.44 111.48,31.75 158.14,73.82 208.97,89.85 271.32,82.15 321,108.01 350.46,163.5 392.74,195.95 453.96,210.04 491.8,251.33 500.5,313.54 529.14,358.5 581.85,392.68 603.28,444.42 590.18,505.86 601.72,557.9 639.56,608.05 642,664 608.67,717.25 0,720" fill="none" stroke="#201D29" stroke-width="7" stroke-opacity="0.88" />
+  <circle cx="0" cy="664" r="466" fill="none" stroke="#172130" stroke-width="8" stroke-opacity="0.74" />
+  <text id="watermark" x="601" y="240" font-size="175" font-family="Arial" font-weight="700" fill="#FFFFFF" text-anchor="start" fill-opacity="0.22" data-pptx-bounds="601 65 590 220.5">{{WATERMARK}}</text>
+  <rect x="612" y="262" width="211" height="45" rx="19.8" fill="#157CB9" id="paint-2" />
+  <text id="kicker" x="717.5" y="293.5" font-size="20" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="619 273.5 197 25.2">{{KICKER}}</text>
+  <text id="title" x="612" y="415" font-size="64" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="612 351 568 80.64" data-text-level="title">{{TITLE}}</text>
+  <text id="body-1" x="612" y="474" font-size="25" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="612 449 594 31.5">{{BODY_1}}</text>
+  <text id="body-2" x="612" y="515" font-size="25" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="612 490 594 31.5">{{BODY_2}}</text>
+  <text id="body-3" x="612" y="556" font-size="25" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="612 531 594 31.5">{{BODY_3}}</text>
+</svg>

@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-master="arc_schedule_master" data-pptx-master-name="弧线月份目录" data-pptx-layout="arc_schedule_main" data-pptx-layout-name="弧线月份目录">
+  <rect x="0" y="0" width="1280" height="720" id="background" fill="#101C2D" data-pptx-layer="master" data-pptx-editable="false" />
+  <image id="scene" x="0" y="0" width="1280" height="720" href="../images/cloud-00.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="0" y="0" width="1280" height="720" fill="#1C365B" fill-opacity="0.44" />
+  <circle cx="181" cy="360" r="427" fill="none" stroke="#D9EBF7" stroke-width="3" stroke-opacity="0.92" />
+  <circle cx="469" cy="42" r="11" fill="#F8FCFF" />
+  <text id="month-1" x="447" y="51" font-size="27" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="end" data-pptx-bounds="365 24 82 34.02">{{MONTH_1}}</text>
+  <circle cx="564" cy="166" r="11" fill="#F8FCFF" />
+  <text id="month-2" x="542" y="175" font-size="27" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="end" data-pptx-bounds="460 148 82 34.02">{{MONTH_2}}</text>
+  <circle cx="606" cy="331" r="17" fill="#F8FCFF" id="paint-2" />
+  <text id="month-3" x="578" y="340" font-size="37" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="end" data-pptx-bounds="496 303 82 46.62">{{MONTH_3}}</text>
+  <circle cx="588" cy="492" r="11" fill="#F8FCFF" />
+  <text id="month-4" x="566" y="501" font-size="27" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="end" data-pptx-bounds="484 474 82 34.02">{{MONTH_4}}</text>
+  <circle cx="496" cy="645" r="11" fill="#F8FCFF" />
+  <text id="month-5" x="474" y="654" font-size="27" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="end" data-pptx-bounds="392 627 82 34.02">{{MONTH_5}}</text>
+  <circle cx="266" cy="357" r="188" fill="#829BB4" fill-opacity="0.53" stroke="#B3CFDF" stroke-width="2" stroke-opacity="0.44" />
+  <text id="disk-label" x="266" y="300" font-size="36" font-family="Arial" font-weight="700" fill="#FFFFFF" text-anchor="middle" fill-opacity="0.26" data-pptx-bounds="105.5 264 321 45.36">{{DISK_LABEL}}</text>
+  <text id="disk-title-1" x="266" y="348" font-size="58" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="91 290 350 73.08">{{DISK_TITLE_1}}</text>
+  <text id="disk-title-2" x="266" y="417" font-size="58" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="91 359 350 73.08">{{DISK_TITLE_2}}</text>
+  <text id="reflection" x="266" y="476" font-size="39" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" fill-opacity="0.18" data-pptx-bounds="112 437 308 49.14">{{REFLECTION}}</text>
+  <text id="watermark" x="815" y="169" font-size="63" font-family="Arial" font-weight="700" fill="#FFFFFF" text-anchor="start" fill-opacity="0.17" data-pptx-bounds="815 106 395 79.38">{{WATERMARK}}</text>
+  <text id="kicker" x="815" y="203" font-size="29" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="815 174 395 36.54" data-text-level="label">{{KICKER}}</text>
+  <text id="title" x="815" y="254" font-size="46" font-family="Microsoft YaHei" font-weight="700" fill="#72C8FF" text-anchor="start" data-pptx-bounds="815 208 395 57.96" data-text-level="title">{{TITLE}}</text>
+  <text id="subtitle" x="815" y="289" font-size="24" font-family="Arial" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="815 265 395 30.24" data-text-level="label">{{SUBTITLE}}</text>
+  <text id="body-1" x="815" y="345" font-size="22" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="815 323 395 27.72">{{BODY_1}}</text>
+  <text id="body-2" x="815" y="376" font-size="22" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="815 354 395 27.72">{{BODY_2}}</text>
+  <text id="body-3" x="815" y="407" font-size="22" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="815 385 395 27.72">{{BODY_3}}</text>
+  <text id="body-4" x="815" y="438" font-size="22" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="815 416 395 27.72">{{BODY_4}}</text>
+  <rect x="815" y="505" width="170" height="43" rx="18.92" fill="#157CB9" id="paint-3" />
+  <text id="tag" x="900" y="535.1" font-size="20" font-family="Arial" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="822 515.1 156 25.2">{{TAG}}</text>
+</svg>

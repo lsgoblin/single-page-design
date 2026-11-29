@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-master="rotating_pinwheel_agenda_master" data-pptx-master-name="风车旋转工作总结" data-pptx-layout="rotating_pinwheel_agenda_main" data-pptx-layout-name="风车旋转工作总结">
+  <defs>
+    <clipPath id="clip-blade-1" clipPathUnits="userSpaceOnUse">
+      <polygon points="626,58 626,345 913,346" />
+    </clipPath>
+    <clipPath id="clip-blade-2" clipPathUnits="userSpaceOnUse">
+      <polygon points="626,345 766,489 913,346" />
+    </clipPath>
+    <clipPath id="clip-blade-3" clipPathUnits="userSpaceOnUse">
+      <polygon points="913,58 1201,58 913,346" />
+    </clipPath>
+    <clipPath id="clip-blade-4" clipPathUnits="userSpaceOnUse">
+      <polygon points="913,58 766,203 913,346" />
+    </clipPath>
+    <clipPath id="clip-blade-5" clipPathUnits="userSpaceOnUse">
+      <polygon points="1201,346 1201,634 913,346" />
+    </clipPath>
+    <clipPath id="clip-blade-6" clipPathUnits="userSpaceOnUse">
+      <polygon points="1201,346 1056,202 913,346" />
+    </clipPath>
+    <clipPath id="clip-blade-7" clipPathUnits="userSpaceOnUse">
+      <polygon points="913,634 626,634 913,346" />
+    </clipPath>
+    <clipPath id="clip-blade-8" clipPathUnits="userSpaceOnUse">
+      <polygon points="913,634 1056,489 913,346" />
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="1280" height="720" id="background" fill="#101C2D" data-pptx-layer="master" data-pptx-editable="false" />
+  <image id="scene" x="0" y="0" width="1280" height="720" href="../images/sunset-02.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="0" y="0" width="1280" height="720" fill="#000000" fill-opacity="0.61" />
+  <line x1="103" y1="58" x2="103" y2="662" stroke="#FFFFFF" stroke-width="2" id="paint-2" />
+  <circle cx="103" cy="58" r="24.5" fill="#FFFFFF" />
+  <circle cx="103" cy="208" r="37" fill="#FFFFFF" fill-opacity="0.38" id="paint-3" />
+  <circle cx="103" cy="208" r="24.5" fill="#FFFFFF" />
+  <circle cx="103" cy="359" r="24.5" fill="#FFFFFF" />
+  <circle cx="103" cy="509" r="24.5" fill="#FFFFFF" />
+  <circle cx="103" cy="662" r="24.5" fill="#FFFFFF" />
+  <text id="title" x="194" y="233" font-size="41" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="194 192 410 51.66" data-text-level="title">{{TITLE}}</text>
+  <line x1="190" y1="308" x2="574" y2="308" stroke="#EBF2F8" stroke-width="3" stroke-opacity="0.9" id="paint-4" />
+  <text id="body-1" x="194" y="364" font-size="22" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="194 342 382 27.72">{{BODY_1}}</text>
+  <text id="body-2" x="194" y="396" font-size="22" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="194 374 382 27.72">{{BODY_2}}</text>
+  <text id="body-3" x="194" y="428" font-size="22" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="194 406 382 27.72">{{BODY_3}}</text>
+  <text id="body-4" x="194" y="460" font-size="22" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="194 438 382 27.72">{{BODY_4}}</text>
+  <image id="blade-1" x="0" y="0" width="1280" height="720" href="../images/sunset-02.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-blade-1)" />
+  <polygon points="626,58 626,345 913,346" fill="none" stroke="#F8F5FD" stroke-width="3.8" stroke-opacity="0.94" />
+  <image id="blade-2" x="0" y="0" width="1280" height="720" href="../images/sunset-02.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-blade-2)" />
+  <polygon points="626,345 766,489 913,346" fill="none" stroke="#F8F5FD" stroke-width="3.8" stroke-opacity="0.94" />
+  <image id="blade-3" x="0" y="0" width="1280" height="720" href="../images/sunset-02.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-blade-3)" />
+  <polygon points="913,58 1201,58 913,346" fill="none" stroke="#F8F5FD" stroke-width="3.8" stroke-opacity="0.94" />
+  <image id="blade-4" x="0" y="0" width="1280" height="720" href="../images/sunset-02.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-blade-4)" />
+  <polygon points="913,58 766,203 913,346" fill="none" stroke="#F8F5FD" stroke-width="3.8" stroke-opacity="0.94" />
+  <image id="blade-5" x="0" y="0" width="1280" height="720" href="../images/sunset-02.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-blade-5)" />
+  <polygon points="1201,346 1201,634 913,346" fill="none" stroke="#F8F5FD" stroke-width="3.8" stroke-opacity="0.94" />
+  <image id="blade-6" x="0" y="0" width="1280" height="720" href="../images/sunset-02.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-blade-6)" />
+  <polygon points="1201,346 1056,202 913,346" fill="none" stroke="#F8F5FD" stroke-width="3.8" stroke-opacity="0.94" />
+  <image id="blade-7" x="0" y="0" width="1280" height="720" href="../images/sunset-02.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-blade-7)" />
+  <polygon points="913,634 626,634 913,346" fill="none" stroke="#F8F5FD" stroke-width="3.8" stroke-opacity="0.94" />
+  <image id="blade-8" x="0" y="0" width="1280" height="720" href="../images/sunset-02.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-blade-8)" />
+  <polygon points="913,634 1056,489 913,346" fill="none" stroke="#F8F5FD" stroke-width="3.8" stroke-opacity="0.94" />
+  <circle cx="913" cy="346" r="47" fill="#FFFFFF" fill-opacity="0.49" />
+  <circle cx="913" cy="346" r="28" fill="#FFFFFF" />
+  <text id="page-number" x="913" y="361" font-size="29" font-family="Arial" font-weight="700" fill="#161A28" text-anchor="middle" data-pptx-bounds="885.5 332 55 36.54">{{PAGE_NUMBER}}</text>
+</svg>

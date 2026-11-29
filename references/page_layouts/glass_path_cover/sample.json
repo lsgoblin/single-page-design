@@ -1,0 +1,28 @@
+{
+  "template_id": "glass_path_cover",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/glass_path_cover",
+  "preview": "preview.png",
+  "preview_kind": "svg-render",
+  "note": "原稿第 2 页，玻璃片入场且标题可见。 往复路径、缩放、标题弹跳和背景轮换需要时间轴。",
+  "copy": {
+    "TITLE_1_1": "百",
+    "TITLE_1_2": "折",
+    "TITLE_1_3": "不",
+    "TITLE_1_4": "挠",
+    "TITLE_2_1": "一",
+    "TITLE_2_2": "往",
+    "TITLE_2_3": "无",
+    "TITLE_2_4": "前",
+    "SUBTITLE": "年度复盘暨新程动员会"
+  },
+  "picture_slots": {
+    "scene": "全幅场景"
+  },
+  "source": {
+    "type": "user-provided layout specifications",
+    "specification": "Distillation/07_glass_path_cover/README.md",
+    "comparison_preview": "Distillation/07_glass_path_cover/preview.png",
+    "original_pptx_name": "07_高级感路径动画PPT.pptx"
+  }
+}

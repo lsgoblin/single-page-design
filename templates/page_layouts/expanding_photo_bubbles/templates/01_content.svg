@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-master="expanding_photo_bubbles_master" data-pptx-master-name="五气泡逐次放大" data-pptx-layout="expanding_photo_bubbles_main" data-pptx-layout-name="五气泡逐次放大">
+  <defs>
+    <clipPath id="clip-bubble-1" clipPathUnits="userSpaceOnUse">
+      <circle cx="137.5" cy="631.5" r="71.5" />
+    </clipPath>
+    <clipPath id="clip-bubble-2" clipPathUnits="userSpaceOnUse">
+      <circle cx="354.5" cy="631.5" r="71.5" />
+    </clipPath>
+    <clipPath id="clip-bubble-3" clipPathUnits="userSpaceOnUse">
+      <circle cx="571.5" cy="631.5" r="71.5" />
+    </clipPath>
+    <clipPath id="clip-bubble-4" clipPathUnits="userSpaceOnUse">
+      <circle cx="788.5" cy="631.5" r="71.5" />
+    </clipPath>
+    <clipPath id="clip-bubble-5" clipPathUnits="userSpaceOnUse">
+      <circle cx="1078" cy="537" r="177" />
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="1280" height="720" id="background" fill="#101C2D" data-pptx-layer="master" data-pptx-editable="false" />
+  <image id="scene" x="0" y="0" width="1280" height="720" href="../images/wall-02.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="0" y="0" width="1280" height="720" fill="#000000" fill-opacity="0.72" />
+  <rect x="145" y="88" width="192" height="65" rx="28.6" fill="#157CB9" id="paint-2" />
+  <text id="kicker" x="241" y="133.5" font-size="20" font-family="Arial" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="152 113.5 178 25.2">{{KICKER}}</text>
+  <text id="title" x="145" y="233" font-size="55" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="145 178 435 69.3" data-text-level="title">{{TITLE}}</text>
+  <text id="subtitle" x="145" y="299" font-size="55" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="145 244 435 69.3" data-text-level="label">{{SUBTITLE}}</text>
+  <text id="foot-1" x="145" y="413" font-size="24" font-family="Arial" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="145 389 410 30.24">{{FOOT_1}}</text>
+  <text id="foot-2" x="145" y="453" font-size="24" font-family="Arial" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="145 429 410 30.24">{{FOOT_2}}</text>
+  <text id="foot-3" x="145" y="493" font-size="24" font-family="Arial" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="145 469 410 30.24">{{FOOT_3}}</text>
+  <text id="body-1" x="621" y="112" font-size="21" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="621 91 568 26.46">{{BODY_1}}</text>
+  <text id="body-2" x="621" y="145" font-size="21" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="621 124 568 26.46">{{BODY_2}}</text>
+  <text id="body-3" x="621" y="178" font-size="21" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="621 157 568 26.46">{{BODY_3}}</text>
+  <text id="body-4" x="621" y="211" font-size="21" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="621 190 568 26.46">{{BODY_4}}</text>
+  <text id="body-5" x="621" y="244" font-size="21" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="621 223 568 26.46">{{BODY_5}}</text>
+  <text id="body-b-1" x="621" y="446" font-size="21" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="621 425 263 26.46">{{BODY_B_1}}</text>
+  <text id="body-b-2" x="621" y="478" font-size="21" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="621 457 263 26.46">{{BODY_B_2}}</text>
+  <text id="body-b-3" x="621" y="510" font-size="21" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="621 489 263 26.46">{{BODY_B_3}}</text>
+  <image id="bubble-1" x="66" y="560" width="143" height="143" href="../images/grass-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-bubble-1)" />
+  <circle cx="137.5" cy="631.5" r="69.5" fill="none" stroke="#D3F2FA" stroke-width="3" stroke-opacity="0.87" />
+  <path d="M 85.31 598.61 Q 96.03 572.87 124.63 570.73" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-opacity="0.7" />
+  <image id="bubble-2" x="283" y="560" width="143" height="143" href="../images/space-02.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-bubble-2)" />
+  <circle cx="354.5" cy="631.5" r="69.5" fill="none" stroke="#D3F2FA" stroke-width="3" stroke-opacity="0.87" />
+  <path d="M 302.31 598.61 Q 313.03 572.87 341.63 570.73" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-opacity="0.7" />
+  <image id="bubble-3" x="500" y="560" width="143" height="143" href="../images/wall-03.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-bubble-3)" />
+  <circle cx="571.5" cy="631.5" r="69.5" fill="none" stroke="#D3F2FA" stroke-width="3" stroke-opacity="0.87" />
+  <path d="M 519.3 598.61 Q 530.03 572.87 558.63 570.73" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-opacity="0.7" />
+  <image id="bubble-4" x="717" y="560" width="143" height="143" href="../images/sunset-04.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-bubble-4)" />
+  <circle cx="788.5" cy="631.5" r="69.5" fill="none" stroke="#D3F2FA" stroke-width="3" stroke-opacity="0.87" />
+  <path d="M 736.3 598.61 Q 747.03 572.87 775.63 570.73" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-opacity="0.7" />
+  <image id="bubble-5" x="901" y="360" width="354" height="354" href="../images/surf-05.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-bubble-5)" />
+  <circle cx="1078" cy="537" r="175" fill="none" stroke="#D3F2FA" stroke-width="3" stroke-opacity="0.87" />
+  <path d="M 948.79 455.58 Q 975.34 391.86 1046.14 386.55" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-opacity="0.7" />
+</svg>

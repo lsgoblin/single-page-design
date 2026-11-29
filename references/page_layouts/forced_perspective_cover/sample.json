@@ -1,0 +1,26 @@
+{
+  "template_id": "forced_perspective_cover",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/forced_perspective_cover",
+  "preview": "preview.png",
+  "preview_kind": "svg-render",
+  "note": "原稿第 2 页，平台已经俯仰展开，角色站在前缘。 用可编辑梯形和原创透明剪影替代原界面截图及原角色。相机俯仰、跨页变形和原角标资源未带入。",
+  "copy": {
+    "TITLE": "携手",
+    "TITLE_RIGHT": "山野课堂",
+    "SUBTITLE": "开学第一课",
+    "KICKER": "一起出发",
+    "BADGE": "FIELD DAY"
+  },
+  "picture_slots": {
+    "scene": "全幅场景",
+    "platform-view": "按画面位置替换",
+    "foreground-team": "建议使用透明 PNG，人物脚部靠近平台边缘"
+  },
+  "source": {
+    "type": "user-provided layout specifications",
+    "specification": "Distillation/25_forced_perspective_cover/README.md",
+    "comparison_preview": "Distillation/25_forced_perspective_cover/preview.png",
+    "original_pptx_name": "25_裸眼3D封面效果《浪浪山开学第一课》.pptx"
+  }
+}

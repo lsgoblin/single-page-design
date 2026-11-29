@@ -1,0 +1,28 @@
+{
+  "template_id": "fan_portrait_pan",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/fan_portrait_pan",
+  "preview": "preview.png",
+  "preview_kind": "svg-render",
+  "note": "原稿第 1 页，约 20.72° 的团扇选中群像左侧。 团扇继续平移、变角和图文换位依赖跨页平滑。",
+  "copy": {
+    "KICKER": "风华绝代的秦淮群像",
+    "TITLE": "乱世中的别样芬芳",
+    "SUBTITLE": "Portraits of the Riverside",
+    "BODY_1": "画面把讲述视角交给人物本身。",
+    "BODY_2": "服饰、姿态与手中的团扇",
+    "BODY_3": "在暗色群像中形成细小的差别。",
+    "BODY_4": "目光经过扇面，再回到全景。",
+    "TAG": "PORTRAITS"
+  },
+  "picture_slots": {
+    "scene": "全幅场景",
+    "fan-window": "透景，使用与底景相同画幅可保持对位"
+  },
+  "source": {
+    "type": "user-provided layout specifications",
+    "specification": "Distillation/19_fan_portrait_pan/README.md",
+    "comparison_preview": "Distillation/19_fan_portrait_pan/preview.png",
+    "original_pptx_name": "19_扇子背景透视平移创意动画PPT.pptx"
+  }
+}

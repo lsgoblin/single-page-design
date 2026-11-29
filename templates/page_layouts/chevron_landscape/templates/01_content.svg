@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-master="chevron_landscape_master" data-pptx-master-name="全高 V 形纹路与图文介绍" data-pptx-layout="chevron_landscape_main" data-pptx-layout-name="全高 V 形纹路与图文介绍">
+  <defs>
+    <linearGradient id="left-shade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#100D17" stop-opacity="0.76" />
+      <stop offset="48%" stop-color="#120D17" stop-opacity="0.37" />
+      <stop offset="100%" stop-color="#120D17" stop-opacity="0.04" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1280" height="720" id="background" fill="#101C2D" data-pptx-layer="master" data-pptx-editable="false" />
+  <image id="scene" x="0" y="0" width="1280" height="720" href="../images/sunset-00.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="0" y="0" width="1280" height="720" fill="url(#left-shade)" />
+  <polygon points="770,0 822,0 682,360 822,720 770,720 634,360" fill="#150F17" fill-opacity="0.34" />
+  <polygon points="960,0 1012,0 872,360 1012,720 960,720 824,360" fill="#150F17" fill-opacity="0.34" id="paint-2" />
+  <polygon points="1145,0 1197,0 1057,360 1197,720 1145,720 1009,360" fill="#150F17" fill-opacity="0.34" />
+  <polygon points="1330,0 1382,0 1242,360 1382,720 1330,720 1194,360" fill="#150F17" fill-opacity="0.34" />
+  <text id="title" x="300" y="253" font-size="43" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="97.5 210 405 54.18" data-text-level="title">{{TITLE}}</text>
+  <text id="body-1" x="300" y="355" font-size="30" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="97.5 325 405 37.8">{{BODY_1}}</text>
+  <text id="body-2" x="300" y="397" font-size="30" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="97.5 367 405 37.8">{{BODY_2}}</text>
+  <text id="body-3" x="300" y="439" font-size="30" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="97.5 409 405 37.8">{{BODY_3}}</text>
+  <text id="body-4" x="300" y="481" font-size="30" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="97.5 451 405 37.8">{{BODY_4}}</text>
+</svg>

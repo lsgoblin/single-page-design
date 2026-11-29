@@ -5,7 +5,7 @@
   "extraction_date": "2026-11-11",
   "runtime_policy": "Only single-page export and gallery dependencies ship. Attribution and license checks remain active; source hashes below record the original extraction, including retired files. No external checkout required.",
   "adapted_files": {
-    "templates/page_layouts/page_layouts_index.json": "Added mode, template root, and skill-relative reference/sample paths.",
+    "templates/page_layouts/page_layouts_index.json": "Lists the Distillation reconstructions with skill-relative template and sample paths.",
     "scripts/config.py": "Relocated PPT runtime technical resources/rules; canonical page library and external projects supported.",
     "scripts/register_template.py": "Relocated PPT runtime technical resources/rules; canonical page library and external projects supported.",
     "scripts/visualization_catalog.py": "Relocated PPT runtime technical resources/rules; canonical page library and external projects supported.",
@@ -200,14 +200,14 @@
     "old_paths": "Twenty obsolete files removed after explicit user approval; canonical resources reside under templates/ and references/."
   },
   "page_layout_library": {
-    "date": "2026-11-13",
+    "date": "2026-11-29",
     "index": "templates/page_layouts/page_layouts_index.json",
-    "template_count": 5,
+    "template_count": 27,
     "source_records": "references/page_layouts/<id>/sample.json",
-    "origin": "Three templates migrated from the PPT Simplify / PPT Master v6.7.2 single-page library; arc_perspective_cards was built from user-provided local practice material marked internal study; city_wheel was imported from the user-provided 四城转盘-PPT动画手记No.05.pptx.",
-    "sample_assets": "Every sample keeps preview.png and sample.json; arc_perspective_cards and city_wheel also keep their native sample.pptx, and city_wheel adds four animation-state previews plus motion_reference.json.",
-    "runtime_policy": "Samples are for browsing and comparison only and never replace user input. Template images stay package-local; reuse must substitute the user's own images.",
-    "licensing": "arc_perspective_cards images are internal-study material and must not be redistributed; city_wheel sample images and city data were not independently licensed. Resolve both before public distribution."
+    "origin": "Reconstructed from 27 user-provided Distillation Markdown specifications and local comparison images. Original PPTX filenames and relative source paths are recorded per layout.",
+    "sample_assets": "Each preview.png is a 640×360 reduction of the normal CLI render of its authored SVG sample.",
+    "runtime_policy": "The SVGs are package-local static representative states. Each specification records the original dynamic effects, including transitions, paths, 3D camera effects or media as applicable.",
+    "licensing": "The package uses original illustrative placeholders and keeps no source screenshots, original media, original presentation, or original font files."
   },
   "ppt_workflow_migration": {
     "date": "2026-11-11",

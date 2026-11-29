@@ -1,0 +1,27 @@
+{
+  "template_id": "sliding_translucent_panel",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/sliding_translucent_panel",
+  "preview": "preview.png",
+  "preview_kind": "svg-render",
+  "note": "原稿第 2 页，面板滑入左侧后的状态。 用 15 个独立矩形保留明暗台阶；左右抽拉及自动换片需多页。",
+  "copy": {
+    "TITLE": "金字塔：古埃及的不朽丰碑",
+    "SUBTITLE": "The Pyramids: Monuments of Ancient Egypt",
+    "SECTION_1": "建筑奇迹的诞生",
+    "BODY_A_1": "石块沿坡道搬运，在日复一日的施工中叠高。",
+    "BODY_A_2": "整齐的方向和比例，凝聚了测量与组织的经验。",
+    "SECTION_2": "跨越千年的遗产",
+    "BODY_B_1": "四千多年后，金字塔仍立在沙漠边缘。",
+    "BODY_B_2": "它形塑了我们阅读古埃及建筑的方式。"
+  },
+  "picture_slots": {
+    "scene": "全幅场景"
+  },
+  "source": {
+    "type": "user-provided layout specifications",
+    "specification": "Distillation/04_sliding_translucent_panel/README.md",
+    "comparison_preview": "Distillation/04_sliding_translucent_panel/preview.png",
+    "original_pptx_name": "04_矩形半透明左右抽拉平滑切换《古代建筑奇迹介绍》.pptx"
+  }
+}
