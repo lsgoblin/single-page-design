@@ -1,0 +1,18 @@
+{
+  "template_id": "pov-ad-poster",
+  "mode": "image-transform",
+  "template": "templates/image_styles/pov-ad-poster/template.json",
+  "preview": "preview.png",
+  "preview_kind": "illustrated-style-guide",
+  "note": "本项目原创示意图，用于说明构图与视觉层次。来源字段记录风格参考出处。",
+  "source": {
+    "platform": "X",
+    "post_type": "文生图",
+    "author": "AmirMushich",
+    "url": "https://x.com/AmirMushich/status/2025261764795826531",
+    "published": "2026-02-21",
+    "collected": "2026-11-25",
+    "collection": "https://github.com/jau123/nanobanana-trending-prompts"
+  },
+  "attribution": "AmirMushich（https://x.com/AmirMushich/status/2025261764795826531）"
+}

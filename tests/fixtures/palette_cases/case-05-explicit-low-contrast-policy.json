@@ -1,0 +1,45 @@
+{
+  "id": "case-05-explicit-low-contrast-policy",
+  "description": "显式点名低对比 P11：色卡保留但无合规角色方案，明确失败；只允许派生中性灰文字/线条，强调色相保持原色。",
+  "input": {
+    "mode": "image-layout",
+    "image": null,
+    "description": null,
+    "copy": null,
+    "explicit": {
+      "palette": "P11",
+      "colors": [],
+      "font": null,
+      "layout": "auto"
+    }
+  },
+  "expect": {
+    "trigger": "explicit",
+    "palette_decision_allowed": true,
+    "keyword_text_contains": [],
+    "keyword_text_excludes": [],
+    "copy_excluded": true,
+    "description_used_as_supplement": false,
+    "palette_locked": "P11",
+    "reason": null,
+    "palette_tags": {
+      "contrast": "low"
+    },
+    "contrast_policy": {
+      "preserve_palette_id": true,
+      "accent_hue_locked": true,
+      "derived_roles_allowed": [
+        "body_text",
+        "secondary_text",
+        "divider"
+      ],
+      "derived_roles_forbidden": [
+        "background",
+        "accent",
+        "support"
+      ],
+      "failure_status": "no_compliant_solution",
+      "failure_exit_code": 1
+    }
+  }
+}

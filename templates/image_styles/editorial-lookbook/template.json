@@ -1,0 +1,32 @@
+{
+  "id": "editorial-lookbook",
+  "name": "时装画册跨页",
+  "use_when": "服装品牌、系列发布、lookbook",
+  "composition": "竖幅 4:5；整幅人物/服装图，文字只在边角，网格严格。",
+  "material": "时尚摄影质感、自然光或棚光、低饱和高级灰。",
+  "identity": "模特与服装可换，保留画册式留白与字距。",
+  "text": "系列名 + 页码/季节小字，克制。",
+  "avoid": "电商白底、促销标签、花哨字体。",
+  "aspect": "4:5",
+  "slots": [
+    "模特",
+    "服装",
+    "系列名"
+  ],
+  "tags": [
+    "lookbook",
+    "时装",
+    "画册",
+    "编辑"
+  ],
+  "prompt_language": "zh",
+  "prompt_assembly": "结合用户图片和当前用途改写风格说明，按需填充槽位，并遵守主体保留与文字要求。",
+  "source_prompt": "以用户照片中的人物和服装为中心，安排一幅主要姿态和一幅材料细节。用留白与低调的页边文字建立刊物节奏，保留人物和服饰的辨识度。",
+  "origin": "X @Justin Rands · 2026-04-22 · https://t.co/s9xIhjENm8",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "poster-layout",
+  "reference": "references/image_styles/editorial-lookbook/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "attribution": "Justin Rands（https://t.co/s9xIhjENm8）"
+}

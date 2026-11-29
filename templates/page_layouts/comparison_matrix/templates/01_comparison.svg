@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="en-US"
+ data-pptx-master="comparison_matrix_master" data-pptx-master-name="功能对比矩阵"
+ data-pptx-layout="comparison_matrix_main" data-pptx-layout-name="功能对比矩阵">
+<rect id="background" width="1280" height="720" fill="#E9F1F6" data-pptx-layer="master" data-pptx-editable="false"/>
+<text id="title" x="80" y="105" font-family="Arial" font-size="52" fill="#182A45" text-anchor="start" font-weight="700">{{TITLE}}</text>
+<line x1="80" y1="144" x2="1200" y2="144" stroke="#C8D7E7" stroke-width="2"/>
+<rect x="80" y="186" width="1120" height="90" fill="#182A45"/>
+<text id="col_0" x="223" y="242" font-family="Arial" font-size="22" fill="#FFFFFF" text-anchor="middle" font-weight="700">{{COL_0}}</text>
+<text id="col_1" x="505" y="242" font-family="Arial" font-size="22" fill="#FFFFFF" text-anchor="middle" font-weight="700">{{COL_1}}</text>
+<text id="col_2" x="783" y="242" font-family="Arial" font-size="22" fill="#FFFFFF" text-anchor="middle" font-weight="700">{{COL_2}}</text>
+<text id="col_3" x="1061" y="242" font-family="Arial" font-size="22" fill="#FFFFFF" text-anchor="middle" font-weight="700">{{COL_3}}</text>
+<rect x="80" y="276" width="1120" height="90" fill="#FFFFFF"/>
+<line x1="80" y1="366" x2="1200" y2="366" stroke="#C8D7E7" stroke-width="2"/>
+<text id="cell_0_0" x="104" y="330" font-family="Arial" font-size="22" fill="#182A45" text-anchor="start" font-weight="700">{{CELL_0_0}}</text>
+<text id="cell_0_1" x="505" y="330" font-family="Arial" font-size="22" fill="#182A45" text-anchor="middle">{{CELL_0_1}}</text>
+<text id="cell_0_2" x="783" y="330" font-family="Arial" font-size="22" fill="#182A45" text-anchor="middle">{{CELL_0_2}}</text>
+<text id="cell_0_3" x="1061" y="330" font-family="Arial" font-size="22" fill="#182A45" text-anchor="middle">{{CELL_0_3}}</text>
+<rect x="80" y="366" width="1120" height="90" fill="#E9F1F6"/>
+<line x1="80" y1="456" x2="1200" y2="456" stroke="#C8D7E7" stroke-width="2"/>
+<text id="cell_1_0" x="104" y="420" font-family="Arial" font-size="22" fill="#182A45" text-anchor="start" font-weight="700">{{CELL_1_0}}</text>
+<text id="cell_1_1" x="505" y="420" font-family="Arial" font-size="22" fill="#182A45" text-anchor="middle">{{CELL_1_1}}</text>
+<text id="cell_1_2" x="783" y="420" font-family="Arial" font-size="22" fill="#182A45" text-anchor="middle">{{CELL_1_2}}</text>
+<text id="cell_1_3" x="1061" y="420" font-family="Arial" font-size="22" fill="#182A45" text-anchor="middle">{{CELL_1_3}}</text>
+<rect x="80" y="456" width="1120" height="90" fill="#FFFFFF"/>
+<line x1="80" y1="546" x2="1200" y2="546" stroke="#C8D7E7" stroke-width="2"/>
+<text id="cell_2_0" x="104" y="510" font-family="Arial" font-size="22" fill="#182A45" text-anchor="start" font-weight="700">{{CELL_2_0}}</text>
+<text id="cell_2_1" x="505" y="510" font-family="Arial" font-size="22" fill="#182A45" text-anchor="middle">{{CELL_2_1}}</text>
+<text id="cell_2_2" x="783" y="510" font-family="Arial" font-size="22" fill="#182A45" text-anchor="middle">{{CELL_2_2}}</text>
+<text id="cell_2_3" x="1061" y="510" font-family="Arial" font-size="22" fill="#182A45" text-anchor="middle">{{CELL_2_3}}</text>
+<rect x="80" y="546" width="1120" height="90" fill="#E9F1F6"/>
+<line x1="80" y1="636" x2="1200" y2="636" stroke="#C8D7E7" stroke-width="2"/>
+<text id="cell_3_0" x="104" y="600" font-family="Arial" font-size="22" fill="#182A45" text-anchor="start" font-weight="700">{{CELL_3_0}}</text>
+<text id="cell_3_1" x="505" y="600" font-family="Arial" font-size="22" fill="#182A45" text-anchor="middle">{{CELL_3_1}}</text>
+<text id="cell_3_2" x="783" y="600" font-family="Arial" font-size="22" fill="#182A45" text-anchor="middle">{{CELL_3_2}}</text>
+<text id="cell_3_3" x="1061" y="600" font-family="Arial" font-size="22" fill="#182A45" text-anchor="middle">{{CELL_3_3}}</text>
+</svg>

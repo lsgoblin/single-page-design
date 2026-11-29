@@ -1,0 +1,8 @@
+{
+  "template_id": "single_big_number",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/single_big_number",
+  "preview": "preview.png",
+  "preview_kind": "powerpoint-render",
+  "note": "独立演示数据的 PowerPoint 实际渲染。参考图决定结构，FieldNotes 第 6 页提供视觉方向。"
+}

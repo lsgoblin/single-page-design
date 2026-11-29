@@ -1,0 +1,230 @@
+{
+  "kind": "palette-taxonomy",
+  "version": 1,
+  "updated": "2026-11-28",
+  "status": "review",
+  "review_note": "首版词表，供评审后冻结。评审只改本文件，不改匹配代码；冻结前不把标签当成不可变事实。",
+  "assignment": {
+    "mood": {
+      "min": 1,
+      "max": 3,
+      "multi": true,
+      "ordered": true
+    },
+    "scene": {
+      "min": 0,
+      "max": 2,
+      "multi": true,
+      "ordered": true
+    },
+    "lightness": {
+      "exactly": 1
+    },
+    "contrast": {
+      "exactly": 1
+    },
+    "temperature": {
+      "exactly": 1
+    },
+    "saturation": {
+      "exactly": 1
+    }
+  },
+  "dimensions": {
+    "mood": {
+      "label_zh": "情绪",
+      "description": "色卡整体给人的情绪印象。可多选，按主次排序。",
+      "values": {
+        "restrained": {
+          "label_zh": "克制",
+          "definition": "低饱和、低戏剧性，留白和秩序优先。"
+        },
+        "warm": {
+          "label_zh": "温暖",
+          "definition": "暖色相占主导，亲近、柔和、有生活感。"
+        },
+        "cool": {
+          "label_zh": "冷峻",
+          "definition": "冷色相占主导，距离感、精确、克制。"
+        },
+        "retro": {
+          "label_zh": "复古",
+          "definition": "做旧、印刷感、怀旧，色彩像被时间压过。"
+        },
+        "fresh": {
+          "label_zh": "清新",
+          "definition": "高明度、低负担，轻盈通透。"
+        },
+        "rich": {
+          "label_zh": "浓郁",
+          "definition": "高饱和或深色叠加，层次厚、戏剧性强。"
+        },
+        "playful": {
+          "label_zh": "活泼",
+          "definition": "明快、跳跃、有游戏感，允许高彩度并置。"
+        },
+        "grounded": {
+          "label_zh": "沉稳",
+          "definition": "深色或大地色打底，稳定、可靠、不轻浮。"
+        },
+        "premium": {
+          "label_zh": "高级",
+          "definition": "低彩度、强明暗对比或精致中性色，克制但有分量。"
+        },
+        "natural": {
+          "label_zh": "自然",
+          "definition": "植物、矿物、土壤等自然材料色，低人工感。"
+        },
+        "tech": {
+          "label_zh": "科技",
+          "definition": "蓝/青、冷光、数字感，精确且偏合成。"
+        },
+        "romantic": {
+          "label_zh": "浪漫",
+          "definition": "粉、玫瑰、薰衣草等柔和色相，温柔、梦幻。"
+        }
+      }
+    },
+    "scene": {
+      "label_zh": "场景",
+      "description": "色卡更适合的发布场景。可多选，按主次排序；允许为空。",
+      "values": {
+        "editorial": {
+          "label_zh": "编辑出版",
+          "definition": "杂志、期刊、长文、书籍与档案式版面。"
+        },
+        "business": {
+          "label_zh": "商务金融",
+          "definition": "企业汇报、金融、咨询、年报与正式提案。"
+        },
+        "tech": {
+          "label_zh": "科技产品",
+          "definition": "软件、AI、SaaS、硬件与产品发布。"
+        },
+        "food": {
+          "label_zh": "餐饮食品",
+          "definition": "餐厅、食谱、咖啡、烘焙与食品广告。"
+        },
+        "travel": {
+          "label_zh": "旅行人文",
+          "definition": "旅行、目的地、城市、文化与地方叙事。"
+        },
+        "fashion": {
+          "label_zh": "时尚美妆",
+          "definition": "时装、美妆、穿搭、秀场与 lookbook。"
+        },
+        "art": {
+          "label_zh": "艺术展览",
+          "definition": "艺术、画廊、展览、摄影与视觉文化。"
+        },
+        "education": {
+          "label_zh": "教育学术",
+          "definition": "课程、研究、论文、学术出版与知识科普。"
+        },
+        "nature": {
+          "label_zh": "自然环保",
+          "definition": "自然、户外、植物、环保与可持续议题。"
+        },
+        "festival": {
+          "label_zh": "节庆活动",
+          "definition": "节日、庆典、派对、活动主视觉。"
+        }
+      }
+    },
+    "lightness": {
+      "label_zh": "明暗",
+      "description": "按五色的平均 CIE L* 判定整体明度。",
+      "values": {
+        "light": {
+          "label_zh": "亮",
+          "definition": "平均 L* ≥ 68，高明度、纸感或空气感。"
+        },
+        "dark": {
+          "label_zh": "暗",
+          "definition": "平均 L* ≤ 42，低明度、夜间或强对比底。"
+        },
+        "mixed": {
+          "label_zh": "混合",
+          "definition": "平均 L* 介于 42 与 68 之间，含明显明暗跨度。"
+        }
+      }
+    },
+    "contrast": {
+      "label_zh": "对比度",
+      "description": "按五色任意两色的最大 WCAG 对比度判定。",
+      "values": {
+        "low": {
+          "label_zh": "低",
+          "definition": "最大对比度 < 4.5:1，偏柔和，正文需谨慎。"
+        },
+        "medium": {
+          "label_zh": "中",
+          "definition": "最大对比度 4.5:1–7:1，可承载正文。"
+        },
+        "high": {
+          "label_zh": "高",
+          "definition": "最大对比度 ≥ 7:1，文字/底色分离充分。"
+        }
+      }
+    },
+    "temperature": {
+      "label_zh": "冷暖",
+      "description": "按有彩色的色相分布与彩度加权判定。",
+      "values": {
+        "warm": {
+          "label_zh": "暖",
+          "definition": "红/橙/黄暖色相贡献 ≥ 60%。"
+        },
+        "cool": {
+          "label_zh": "冷",
+          "definition": "青/蓝冷色相贡献 ≥ 60%。"
+        },
+        "neutral": {
+          "label_zh": "中性",
+          "definition": "冷暖贡献接近，或以无彩色/中间色相为主。"
+        }
+      }
+    },
+    "saturation": {
+      "label_zh": "饱和度",
+      "description": "按五色平均 CIE 彩度判定。",
+      "values": {
+        "muted": {
+          "label_zh": "低饱和",
+          "definition": "平均彩度 < 18，灰调、莫兰迪、纸感。"
+        },
+        "balanced": {
+          "label_zh": "中等",
+          "definition": "平均彩度 18–40，日常可用的平衡状态。"
+        },
+        "vivid": {
+          "label_zh": "高饱和",
+          "definition": "平均彩度 > 40，鲜艳、强烈、广告感。"
+        }
+      }
+    }
+  },
+  "classification": {
+    "note": "以下阈值只用于 B01 标签的初判和复核，不是匹配器的运行时依赖；匹配器读取的是已经写入色卡的标签。",
+    "lightness": {
+      "light": "mean_l >= 68",
+      "dark": "mean_l <= 42",
+      "mixed": "otherwise"
+    },
+    "contrast": {
+      "high": "max_pair_contrast >= 7.0",
+      "medium": "4.5 <= max_pair_contrast < 7.0",
+      "low": "max_pair_contrast < 4.5"
+    },
+    "temperature": {
+      "warm": "warm_chroma_share >= 0.60",
+      "cool": "cool_chroma_share >= 0.60",
+      "neutral": "otherwise"
+    },
+    "saturation": {
+      "muted": "mean_chroma < 18",
+      "vivid": "mean_chroma > 40",
+      "balanced": "otherwise"
+    }
+  }
+}

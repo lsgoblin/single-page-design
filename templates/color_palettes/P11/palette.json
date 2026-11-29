@@ -7,6 +7,21 @@
     "ppt-layout",
     "image-transform"
   ],
+  "tags": {
+    "mood": [
+      "warm",
+      "playful",
+      "romantic"
+    ],
+    "scene": [
+      "food",
+      "festival"
+    ],
+    "lightness": "light",
+    "contrast": "low",
+    "temperature": "warm",
+    "saturation": "vivid"
+  },
   "colors": [
     {
       "position": 1,

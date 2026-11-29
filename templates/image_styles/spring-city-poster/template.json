@@ -1,0 +1,33 @@
+{
+  "id": "spring-city-poster",
+  "name": "春季城市海报",
+  "use_when": "城市宣传、文旅活动、节庆主视觉",
+  "composition": "竖幅 2:3；米白纹理底大面积留白，右下角一个点景装置（船/车/人），其尾迹向上扩成河流形，地标与街区填在河流轮廓内；左下角排主标题与竖排口号。",
+  "material": "干净米白纸纹、手绘水彩全景、柔和晨雾与金色春日光，边缘细颗粒。",
+  "identity": "城市地标与点景装置都可换，保留「尾迹成河」的构图装置。",
+  "text": "左下角主标题 + 竖排口号，英文为主，文字清晰可读。",
+  "avoid": "照片写实、密集信息图、暗调夜景、彩虹配色。",
+  "aspect": "2:3",
+  "slots": [
+    "城市",
+    "点景装置",
+    "主标题",
+    "竖排口号"
+  ],
+  "tags": [
+    "城市海报",
+    "留白",
+    "手绘",
+    "文旅"
+  ],
+  "prompt_language": "zh",
+  "prompt_assembly": "结合用户图片和当前用途改写风格说明，按需填充槽位，并遵守主体保留与文字要求。",
+  "source_prompt": "以用户照片的街道或建筑为骨架，加入能从当前场景解释的春季线索。用浅色空气、清晰街区轮廓和少量植物色组织画面。",
+  "origin": "X @BubbleBrain · 2026-04-22 · https://t.co/ZCjJjikIeT",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "poster-layout",
+  "reference": "references/image_styles/spring-city-poster/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "attribution": "BubbleBrain（https://t.co/ZCjJjikIeT）"
+}

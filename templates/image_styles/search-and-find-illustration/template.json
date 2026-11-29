@@ -1,0 +1,32 @@
+{
+  "id": "search-and-find-illustration",
+  "name": "密集寻找插画",
+  "use_when": "儿童内容、活动海报、互动插画",
+  "composition": "横幅 3:2；满幅手绘场景，人物与物件密度高，边缘不留白。",
+  "material": "钢笔线稿 + 水彩上色，纸张纹理，细节丰富。",
+  "identity": "场景可换（市集、车站、校园），保留密集度与找物线索。",
+  "text": "默认无字；需要时在角落加一句提示。",
+  "avoid": "照片、3D、留白过多、扁平矢量。",
+  "aspect": "3:2",
+  "slots": [
+    "场景",
+    "目标物",
+    "提示语（可空）"
+  ],
+  "tags": [
+    "插画",
+    "密集",
+    "手绘",
+    "互动"
+  ],
+  "prompt_language": "zh",
+  "prompt_assembly": "结合用户图片和当前用途改写风格说明，按需填充槽位，并遵守主体保留与文字要求。",
+  "source_prompt": "先确定要寻找的用户指定对象，再为画面安排若干可独立观察的小事件。用反复出现的环境细节藏住目标，并保证目标终究可通过自身特征找到。",
+  "origin": "X @Kris Kashtanova · 2026-04-22 · https://t.co/DkZT0KeTC5",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "image-restyle",
+  "reference": "references/image_styles/search-and-find-illustration/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "attribution": "Kris Kashtanova（https://t.co/DkZT0KeTC5）"
+}

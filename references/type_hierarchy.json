@@ -47,6 +47,7 @@
     "label": 38,
     "footnote": 25
   },
+  "minimum_px": 1,
   "fonts": {
     "serif": "source-han-serif",
     "sans": "source-han-sans",

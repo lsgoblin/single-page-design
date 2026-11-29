@@ -1,0 +1,33 @@
+{
+  "id": "pov-ad-poster",
+  "name": "低角度 POV 广告海报",
+  "use_when": "潮牌、活动、快闪、社媒海报",
+  "composition": "横幅 16:9；低角度仰拍主体，标题压在上方或下方，留出文字安全区。",
+  "material": "广角畸变、强透视、街头感打光。",
+  "identity": "主体可换，保留低角度与文字层级。",
+  "text": "主标题 + 一行副标 + CTA，英文为主。",
+  "avoid": "平视、柔光、过多小字。",
+  "aspect": "16:9",
+  "slots": [
+    "主体",
+    "主标题",
+    "副标",
+    "CTA"
+  ],
+  "tags": [
+    "POV",
+    "低角度",
+    "海报",
+    "潮牌"
+  ],
+  "prompt_language": "zh",
+  "prompt_assembly": "结合用户图片和当前用途改写风格说明，按需填充槽位，并遵守主体保留与文字要求。",
+  "source_prompt": "从用户图像确定观察者位置与产品关系。让离镜头最近的元素带出尺度变化，把远处信息沿透视方向收束，使产品在第一眼就能识别。",
+  "origin": "X @AmirMushich · 2026-02-21 · https://x.com/AmirMushich/status/2025261764795826531",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "poster-layout",
+  "reference": "references/image_styles/pov-ad-poster/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "attribution": "AmirMushich（https://x.com/AmirMushich/status/2025261764795826531）"
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200" role="img" aria-labelledby="master-title">
+  <title id="master-title">编辑／档案式 · 可编辑母版</title>
+  <rect id="background" width="900" height="1200" fill="#ECEBE5"/>
+  <g id="photo-frame">
+    <rect x="64" y="60" width="772" height="612" fill="#DBDDD5"/>
+    <rect x="64" y="60" width="772" height="612" fill="none" stroke="#686E67"/>
+    <text x="450" y="366" text-anchor="middle" font-size="24" fill="#282D29">照片框</text>
+  </g>
+  <g fill="#282D29" font-family="'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+    <text id="title" x="64" y="807" font-size="78" font-weight="600">大标题</text>
+    <text id="lead" x="64" y="866" font-size="31">导语</text>
+    <text id="body" x="64" y="919" font-size="31">正文</text>
+    <g id="meta" font-size="25">
+      <text x="64" y="990">元数据一</text>
+      <text x="462" y="990">元数据二</text>
+    </g>
+    <g id="footer" font-size="16">
+      <rect x="64" y="1095" width="772" height="1" fill="#686E67"/>
+      <text id="tags" x="64" y="1128">标签</text>
+      <text id="page" x="836" y="1128" text-anchor="end">页码</text>
+    </g>
+  </g>
+</svg>

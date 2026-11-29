@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="en-US"
+ data-pptx-master="process_year_milestones_master" data-pptx-master-name="年度里程碑"
+ data-pptx-layout="process_year_milestones_main" data-pptx-layout-name="年度里程碑">
+<rect id="background" width="1280" height="720" fill="#FFF9EA" data-pptx-layer="master" data-pptx-editable="false"/>
+<text id="title" x="80" y="105" font-family="Arial" font-size="52" fill="#292518" text-anchor="start" font-weight="700">{{TITLE}}</text>
+<line x1="80" y1="144" x2="1200" y2="144" stroke="#E9DAB0" stroke-width="2"/>
+<line x1="115" y1="390" x2="1164" y2="390" stroke="#292518" stroke-width="3"/>
+<line x1="216" y1="390" x2="216" y2="320" stroke="#E9DAB0" stroke-width="2"/>
+<circle cx="216" cy="390" r="7" fill="#292518"/>
+<rect x="162" y="366" width="108" height="47" fill="#F3CD56"/>
+<text id="date_0" x="216" y="398" font-family="Arial" font-size="24" fill="#292518" text-anchor="middle" font-weight="700">{{DATE_0}}</text>
+<text id="milestone_0" x="216" y="249" font-family="Georgia" font-size="27" fill="#292518" text-anchor="middle" font-weight="700">{{MILESTONE_0}}</text>
+<text id="detail_0" x="216" y="280" font-family="Arial" font-size="17" fill="#5D5234" text-anchor="middle">{{DETAIL_0}}</text>
+<line x1="499" y1="390" x2="499" y2="483" stroke="#E9DAB0" stroke-width="2"/>
+<circle cx="499" cy="390" r="7" fill="#292518"/>
+<rect x="445" y="366" width="108" height="47" fill="#F3CD56"/>
+<text id="date_1" x="499" y="398" font-family="Arial" font-size="24" fill="#292518" text-anchor="middle" font-weight="700">{{DATE_1}}</text>
+<text id="milestone_1" x="499" y="543" font-family="Georgia" font-size="27" fill="#292518" text-anchor="middle" font-weight="700">{{MILESTONE_1}}</text>
+<text id="detail_1" x="499" y="575" font-family="Arial" font-size="17" fill="#5D5234" text-anchor="middle">{{DETAIL_1}}</text>
+<line x1="782" y1="390" x2="782" y2="320" stroke="#E9DAB0" stroke-width="2"/>
+<circle cx="782" cy="390" r="7" fill="#292518"/>
+<rect x="728" y="366" width="108" height="47" fill="#F3CD56"/>
+<text id="date_2" x="782" y="398" font-family="Arial" font-size="24" fill="#292518" text-anchor="middle" font-weight="700">{{DATE_2}}</text>
+<text id="milestone_2" x="782" y="249" font-family="Georgia" font-size="27" fill="#292518" text-anchor="middle" font-weight="700">{{MILESTONE_2}}</text>
+<text id="detail_2" x="782" y="280" font-family="Arial" font-size="17" fill="#5D5234" text-anchor="middle">{{DETAIL_2}}</text>
+<line x1="1065" y1="390" x2="1065" y2="483" stroke="#E9DAB0" stroke-width="2"/>
+<circle cx="1065" cy="390" r="7" fill="#292518"/>
+<rect x="1011" y="366" width="108" height="47" fill="#F3CD56"/>
+<text id="date_3" x="1065" y="398" font-family="Arial" font-size="24" fill="#292518" text-anchor="middle" font-weight="700">{{DATE_3}}</text>
+<text id="milestone_3" x="1065" y="543" font-family="Georgia" font-size="27" fill="#292518" text-anchor="middle" font-weight="700">{{MILESTONE_3}}</text>
+<text id="detail_3" x="1065" y="575" font-family="Arial" font-size="17" fill="#5D5234" text-anchor="middle">{{DETAIL_3}}</text>
+</svg>

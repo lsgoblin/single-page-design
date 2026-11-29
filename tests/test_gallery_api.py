@@ -8,6 +8,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import shutil
 import socket
 import subprocess
 import sys
@@ -80,6 +81,19 @@ def terminate(process):
 def gallery_server(tmp_path_factory):
     """启动一次真实展厅服务，返回 (base_url, token, session 目录)。"""
     session = tmp_path_factory.mktemp('gallery-session')
+    workspace = session / 'example'
+    shutil.copytree(REPO_ROOT / 'templates/page_layouts/single_big_number', workspace)
+    slide = workspace / 'templates/01_data.svg'
+    source = slide.read_text(encoding='utf-8')
+    slide.write_text(source.replace('{{METRIC}}', '128,640').replace('{{CAPTION}}', 'Archive visits'), encoding='utf-8')
+    previous = workspace / 'exports/old.pptx'
+    previous.parent.mkdir()
+    previous.write_bytes(b'prior export fixture')
+    (session / 'gallery_state.json').write_text(json.dumps({
+        'selected': None,
+        'projects': [{'id': 'example', 'layout': 'single_big_number', 'name': 'Example',
+                      'path': str(workspace), 'latest_export': previous.name}],
+    }), encoding='utf-8')
     port = free_port()
     base_url = f'http://127.0.0.1:{port}'
     env = dict(os.environ, PYTHONUTF8='1', PYTHONDONTWRITEBYTECODE='1')
@@ -120,9 +134,20 @@ def test_catalog_returns_all_resources(gallery_server):
     with request(base_url + '/api/catalog', token=token) as response:
         assert response.status == 200
         catalog = json.loads(response.read().decode('utf-8'))
-    assert len(catalog['layouts']) == 5, f"版式数量为 {len(catalog['layouts'])}"
-    assert len(catalog['styles']) == 16, f"风格数量为 {len(catalog['styles'])}"
+    assert len(catalog['layouts']) == 27, f"版式数量为 {len(catalog['layouts'])}"
+    assert len(catalog['styles']) == 36, f"风格数量为 {len(catalog['styles'])}"
     assert len(catalog['palettes']) == 56, f"配色数量为 {len(catalog['palettes'])}"
+    for layout in catalog['layouts']:
+        with request(base_url + '/resource/' + layout['preview']) as response:
+            assert response.headers.get_content_type() == 'image/png', layout['id']
+            assert response.read(8) == b'\x89PNG\r\n\x1a\n', layout['id']
+    original_guides = [style for style in catalog['styles'] if style['preview_kind'] == 'illustrated-style-guide']
+    assert len(original_guides) == 20
+    for style in original_guides:
+        assert style['source']['author'] and style['source']['url'] and style['source']['collection']
+        with request(base_url + '/resource/' + style['preview']) as response:
+            assert response.headers.get_content_type() == 'image/png', style['id']
+            assert response.read(8) == b'\x89PNG\r\n\x1a\n', style['id']
 
 
 def test_select_palette_writes_selection(gallery_server):
@@ -139,3 +164,30 @@ def test_select_palette_writes_selection(gallery_server):
     assert selection_path.is_file(), '未写出 selection.json'
     written = json.loads(selection_path.read_text(encoding='utf-8'))
     assert written['selected']['id'] == 'P01'
+
+
+def test_project_preview_is_still_available(gallery_server):
+    base_url, token, _ = gallery_server
+    with request(base_url + '/api/project?id=example', token=token) as response:
+        project = json.loads(response.read().decode('utf-8'))
+    assert project['id'] == 'example'
+    assert 'latest_export' not in project
+    with request(base_url + '/api/preview?id=example', token=token) as response:
+        assert response.headers.get_content_type() == 'image/svg+xml'
+        assert b'128,640' in response.read()
+
+
+@pytest.mark.parametrize(('path', 'payload'), [
+    ('/api/export', {'project': 'example'}),
+    ('/api/job?id=example', None),
+    ('/api/download?id=example', None),
+])
+def test_gallery_export_routes_are_retired(gallery_server, path, payload):
+    base_url, token, session = gallery_server
+    with pytest.raises(urllib.error.HTTPError) as excinfo:
+        request(base_url + path, token=token, payload=payload)
+    with excinfo.value as response:
+        assert response.code == 404
+    previous = session / 'example/exports/old.pptx'
+    assert list(previous.parent.iterdir()) == [previous]
+    assert previous.read_bytes() == b'prior export fixture'

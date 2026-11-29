@@ -1,0 +1,12 @@
+{
+  "template_id": "team_org_chart",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/team_org_chart",
+  "preview": "preview.png",
+  "preview_kind": "powerpoint-render",
+  "note": "独立演示文案及数据；PowerPoint 实际渲染。",
+  "source": {
+    "reference_structure": "09_人物团队/01_组织架构.jpg",
+    "asset_policy": "仅借鉴构图，版式几何为独立重绘。"
+  }
+}

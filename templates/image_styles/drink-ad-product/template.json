@@ -1,0 +1,32 @@
+{
+  "id": "drink-ad-product",
+  "name": "饮品广告特写",
+  "use_when": "饮品/咖啡广告、新品发布",
+  "composition": "竖幅 9:16；容器（杯/瓶/罐）居中，背景虚化，顶部留白放 logo。",
+  "material": "商业摄影、冷凝水珠、塑料/玻璃质感、轮廓光。",
+  "identity": "饮品可换，保留杯型与配料层次。",
+  "text": "顶部 logo 或短标。",
+  "avoid": "平铺、卡通、暗背景。",
+  "aspect": "9:16",
+  "slots": [
+    "饮品",
+    "容器",
+    "logo（可空）"
+  ],
+  "tags": [
+    "饮品",
+    "广告",
+    "特写",
+    "商业"
+  ],
+  "prompt_language": "zh",
+  "prompt_assembly": "结合用户图片和当前用途改写风格说明，按需填充槽位，并遵守主体保留与文字要求。",
+  "source_prompt": "从用户图像选取饮品和容器，保持产品轮廓与识别信息。以冷暖背景衬托杯身，安排少量折射或水滴来说明温度，给标签留出干净空间。",
+  "origin": "X @Kashberg_0 · 2026-02-20 · https://x.com/Kashberg_0/status/2024707382727889320",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "poster-layout",
+  "reference": "references/image_styles/drink-ad-product/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "attribution": "Kashberg_0（https://x.com/Kashberg_0/status/2024707382727889320）"
+}

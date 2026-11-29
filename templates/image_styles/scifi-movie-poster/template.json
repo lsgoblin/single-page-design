@@ -1,0 +1,32 @@
+{
+  "id": "scifi-movie-poster",
+  "name": "科幻电影海报",
+  "use_when": "影视、游戏、发布会主视觉",
+  "composition": "竖幅 2:3；巨型主体占据中下部，天空留白放标题，底部演职员表小字。",
+  "material": "电影级打光、体积雾、金属与光晕，冷暖对比。",
+  "identity": "主体可换（飞船、巨构、人物剪影），保留巨物压迫感。",
+  "text": "片名 + 副标 + 底部小字，英文为主。",
+  "avoid": "卡通、扁平插画、过多文字、拼贴。",
+  "aspect": "2:3",
+  "slots": [
+    "主体",
+    "片名",
+    "副标"
+  ],
+  "tags": [
+    "电影海报",
+    "科幻",
+    "巨物",
+    "主视觉"
+  ],
+  "prompt_language": "zh",
+  "prompt_assembly": "结合用户图片和当前用途改写风格说明，按需填充槽位，并遵守主体保留与文字要求。",
+  "source_prompt": "以用户指定主体或空间作为故事焦点，建立一种清楚的尺度关系。用疏密变化、低亮背景和少量高光营造氛围，片名留在稳定的文字区。",
+  "origin": "X @underwood · 2026-04-22 · https://t.co/RYeICaD6L0",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "poster-layout",
+  "reference": "references/image_styles/scifi-movie-poster/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "attribution": "underwood（https://t.co/RYeICaD6L0）"
+}

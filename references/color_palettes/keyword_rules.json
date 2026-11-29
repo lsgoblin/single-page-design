@@ -1,0 +1,1114 @@
+{
+  "kind": "palette-keyword-rules",
+  "version": 1,
+  "updated": "2026-11-28",
+  "source": "description",
+  "excluded_fields": [
+    "copy.title",
+    "copy.body",
+    "copy.meta"
+  ],
+  "normalization": {
+    "unicode": "NFKC",
+    "case": "casefold",
+    "whitespace": "collapse"
+  },
+  "matching": {
+    "mode": "longest_term_first",
+    "term_match": "substring",
+    "negative_precedence": true,
+    "per_tag_score": "sum_then_clamp",
+    "score_range": [
+      -1,
+      1
+    ],
+    "latin_word_boundary": true
+  },
+  "negation": {
+    "markers": [
+      "不",
+      "不要",
+      "别",
+      "避免",
+      "无",
+      "not",
+      "no"
+    ],
+    "window": 4
+  },
+  "rules": [
+    {
+      "id": "KW-MOOD-RESTRAINED",
+      "dimension": "mood",
+      "tag": "restrained",
+      "terms": [
+        "克制",
+        "极简",
+        "留白",
+        "安静",
+        "冷静",
+        "简约",
+        "素雅",
+        "restrained",
+        "minimal",
+        "quiet"
+      ],
+      "weight": 1.0,
+      "negative": false
+    },
+    {
+      "id": "KW-MOOD-WARM",
+      "dimension": "mood",
+      "tag": "warm",
+      "terms": [
+        "温暖",
+        "暖色",
+        "暖调",
+        "温馨",
+        "暖",
+        "warm",
+        "cozy"
+      ],
+      "weight": 1.0,
+      "negative": false
+    },
+    {
+      "id": "KW-MOOD-COOL",
+      "dimension": "mood",
+      "tag": "cool",
+      "terms": [
+        "冷峻",
+        "冷色",
+        "冷调",
+        "清冷",
+        "cool",
+        "cold"
+      ],
+      "weight": 1.0,
+      "negative": false
+    },
+    {
+      "id": "KW-MOOD-RETRO",
+      "dimension": "mood",
+      "tag": "retro",
+      "terms": [
+        "复古",
+        "怀旧",
+        "做旧",
+        "胶片",
+        "老照片",
+        "vintage",
+        "retro",
+        "nostalgic"
+      ],
+      "weight": 1.0,
+      "negative": false
+    },
+    {
+      "id": "KW-MOOD-FRESH",
+      "dimension": "mood",
+      "tag": "fresh",
+      "terms": [
+        "清新",
+        "清爽",
+        "轻盈",
+        "通透",
+        "fresh",
+        "airy"
+      ],
+      "weight": 1.0,
+      "negative": false
+    },
+    {
+      "id": "KW-MOOD-RICH",
+      "dimension": "mood",
+      "tag": "rich",
+      "terms": [
+        "浓郁",
+        "浓烈",
+        "华丽",
+        "厚重",
+        "戏剧性",
+        "rich",
+        "dramatic",
+        "lush"
+      ],
+      "weight": 1.0,
+      "negative": false
+    },
+    {
+      "id": "KW-MOOD-PLAYFUL",
+      "dimension": "mood",
+      "tag": "playful",
+      "terms": [
+        "活泼",
+        "俏皮",
+        "童趣",
+        "有趣",
+        "跳脱",
+        "playful",
+        "fun"
+      ],
+      "weight": 1.0,
+      "negative": false
+    },
+    {
+      "id": "KW-MOOD-GROUNDED",
+      "dimension": "mood",
+      "tag": "grounded",
+      "terms": [
+        "沉稳",
+        "稳重",
+        "大气",
+        "质朴",
+        "可靠",
+        "grounded",
+        "stable",
+        "earthy"
+      ],
+      "weight": 1.0,
+      "negative": false
+    },
+    {
+      "id": "KW-MOOD-PREMIUM",
+      "dimension": "mood",
+      "tag": "premium",
+      "terms": [
+        "高级",
+        "奢华",
+        "精致",
+        "质感",
+        "高端",
+        "premium",
+        "luxury",
+        "elegant"
+      ],
+      "weight": 1.0,
+      "negative": false
+    },
+    {
+      "id": "KW-MOOD-NATURAL",
+      "dimension": "mood",
+      "tag": "natural",
+      "terms": [
+        "自然",
+        "植物",
+        "大地",
+        "有机",
+        "natural",
+        "botanical",
+        "organic"
+      ],
+      "weight": 1.0,
+      "negative": false
+    },
+    {
+      "id": "KW-MOOD-TECH",
+      "dimension": "mood",
+      "tag": "tech",
+      "terms": [
+        "科技",
+        "未来",
+        "数字",
+        "赛博",
+        "冷科技",
+        "tech",
+        "futuristic",
+        "digital",
+        "cyber"
+      ],
+      "weight": 1.0,
+      "negative": false
+    },
+    {
+      "id": "KW-MOOD-ROMANTIC",
+      "dimension": "mood",
+      "tag": "romantic",
+      "terms": [
+        "浪漫",
+        "柔和",
+        "温柔",
+        "梦幻",
+        "少女",
+        "romantic",
+        "soft",
+        "dreamy"
+      ],
+      "weight": 1.0,
+      "negative": false
+    },
+    {
+      "id": "KW-SCENE-EDITORIAL",
+      "dimension": "scene",
+      "tag": "editorial",
+      "terms": [
+        "编辑",
+        "杂志",
+        "期刊",
+        "出版物",
+        "长文",
+        "档案",
+        "editorial",
+        "magazine",
+        "journal"
+      ],
+      "weight": 1.0,
+      "negative": false
+    },
+    {
+      "id": "KW-SCENE-BUSINESS",
+      "dimension": "scene",
+      "tag": "business",
+      "terms": [
+        "商务",
+        "商业",
+        "金融",
+        "财报",
+        "企业",
+        "汇报",
+        "business",
+        "corporate",
+        "finance"
+      ],
+      "weight": 1.0,
+      "negative": false
+    },
+    {
+      "id": "KW-SCENE-TECH",
+      "dimension": "scene",
+      "tag": "tech",
+      "terms": [
+        "科技",
+        "产品",
+        "软件",
+        "互联网",
+        "人工智能",
+        "机器学习",
+        "tech",
+        "product",
+        "software"
+      ],
+      "weight": 1.0,
+      "negative": false
+    },
+    {
+      "id": "KW-SCENE-FOOD",
+      "dimension": "scene",
+      "tag": "food",
+      "terms": [
+        "美食",
+        "餐饮",
+        "食品",
+        "食谱",
+        "咖啡",
+        "烘焙",
+        "food",
+        "recipe",
+        "restaurant"
+      ],
+      "weight": 1.0,
+      "negative": false
+    },
+    {
+      "id": "KW-SCENE-TRAVEL",
+      "dimension": "scene",
+      "tag": "travel",
+      "terms": [
+        "旅行",
+        "旅游",
+        "目的地",
+        "风景",
+        "人文",
+        "城市",
+        "travel",
+        "destination",
+        "city"
+      ],
+      "weight": 1.0,
+      "negative": false
+    },
+    {
+      "id": "KW-SCENE-FASHION",
+      "dimension": "scene",
+      "tag": "fashion",
+      "terms": [
+        "时尚",
+        "美妆",
+        "穿搭",
+        "服饰",
+        "秀场",
+        "fashion",
+        "beauty",
+        "lookbook"
+      ],
+      "weight": 1.0,
+      "negative": false
+    },
+    {
+      "id": "KW-SCENE-ART",
+      "dimension": "scene",
+      "tag": "art",
+      "terms": [
+        "艺术",
+        "展览",
+        "画廊",
+        "绘画",
+        "摄影",
+        "art",
+        "gallery",
+        "exhibition"
+      ],
+      "weight": 1.0,
+      "negative": false
+    },
+    {
+      "id": "KW-SCENE-EDUCATION",
+      "dimension": "scene",
+      "tag": "education",
+      "terms": [
+        "教育",
+        "学术",
+        "论文",
+        "课程",
+        "研究",
+        "education",
+        "academic",
+        "research"
+      ],
+      "weight": 1.0,
+      "negative": false
+    },
+    {
+      "id": "KW-SCENE-NATURE",
+      "dimension": "scene",
+      "tag": "nature",
+      "terms": [
+        "自然",
+        "环保",
+        "植物",
+        "户外",
+        "山野",
+        "nature",
+        "environment",
+        "botanical"
+      ],
+      "weight": 1.0,
+      "negative": false
+    },
+    {
+      "id": "KW-SCENE-FESTIVAL",
+      "dimension": "scene",
+      "tag": "festival",
+      "terms": [
+        "节庆",
+        "节日",
+        "活动",
+        "庆典",
+        "派对",
+        "festival",
+        "celebration",
+        "party"
+      ],
+      "weight": 1.0,
+      "negative": false
+    },
+    {
+      "id": "KW-LIGHT-LIGHT",
+      "dimension": "lightness",
+      "tag": "light",
+      "terms": [
+        "明亮",
+        "浅色",
+        "亮色",
+        "高调",
+        "亮底",
+        "light",
+        "bright",
+        "high-key"
+      ],
+      "weight": 1.0,
+      "negative": false
+    },
+    {
+      "id": "KW-LIGHT-DARK",
+      "dimension": "lightness",
+      "tag": "dark",
+      "terms": [
+        "暗调",
+        "深色",
+        "暗色",
+        "夜间",
+        "dark",
+        "low-key",
+        "night"
+      ],
+      "weight": 1.0,
+      "negative": false
+    },
+    {
+      "id": "KW-CONTRAST-LOW",
+      "dimension": "contrast",
+      "tag": "low",
+      "terms": [
+        "低对比",
+        "弱对比",
+        "低反差",
+        "柔和",
+        "low contrast",
+        "soft contrast"
+      ],
+      "weight": 1.0,
+      "negative": false
+    },
+    {
+      "id": "KW-CONTRAST-MEDIUM",
+      "dimension": "contrast",
+      "tag": "medium",
+      "terms": [
+        "中对比",
+        "中等对比",
+        "medium contrast"
+      ],
+      "weight": 0.8,
+      "negative": false
+    },
+    {
+      "id": "KW-CONTRAST-HIGH",
+      "dimension": "contrast",
+      "tag": "high",
+      "terms": [
+        "高对比",
+        "强对比",
+        "高反差",
+        "醒目",
+        "high contrast",
+        "bold contrast"
+      ],
+      "weight": 1.0,
+      "negative": false
+    },
+    {
+      "id": "KW-TEMP-WARM",
+      "dimension": "temperature",
+      "tag": "warm",
+      "terms": [
+        "暖",
+        "暖色",
+        "暖调",
+        "偏暖",
+        "warm"
+      ],
+      "weight": 0.9,
+      "negative": false
+    },
+    {
+      "id": "KW-TEMP-COOL",
+      "dimension": "temperature",
+      "tag": "cool",
+      "terms": [
+        "冷",
+        "冷色",
+        "冷调",
+        "偏冷",
+        "cool"
+      ],
+      "weight": 0.9,
+      "negative": false
+    },
+    {
+      "id": "KW-TEMP-NEUTRAL",
+      "dimension": "temperature",
+      "tag": "neutral",
+      "terms": [
+        "中性色",
+        "中性调",
+        "冷暖平衡",
+        "neutral"
+      ],
+      "weight": 0.8,
+      "negative": false
+    },
+    {
+      "id": "KW-SAT-MUTED",
+      "dimension": "saturation",
+      "tag": "muted",
+      "terms": [
+        "低饱和",
+        "灰调",
+        "莫兰迪",
+        "muted",
+        "desaturated",
+        "morandi"
+      ],
+      "weight": 1.0,
+      "negative": false
+    },
+    {
+      "id": "KW-SAT-BALANCED",
+      "dimension": "saturation",
+      "tag": "balanced",
+      "terms": [
+        "中等饱和",
+        "均衡",
+        "balanced"
+      ],
+      "weight": 0.7,
+      "negative": false
+    },
+    {
+      "id": "KW-SAT-VIVID",
+      "dimension": "saturation",
+      "tag": "vivid",
+      "terms": [
+        "高饱和",
+        "鲜艳",
+        "浓烈",
+        "荧光",
+        "vivid",
+        "saturated",
+        "neon"
+      ],
+      "weight": 1.0,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-MONO",
+      "dimension": "saturation",
+      "tag": "muted",
+      "terms": [
+        "黑白",
+        "单色",
+        "monochrome",
+        "black and white"
+      ],
+      "weight": 0.9,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-MONO-CONTRAST",
+      "dimension": "contrast",
+      "tag": "high",
+      "terms": [
+        "黑白",
+        "monochrome",
+        "black and white"
+      ],
+      "weight": 0.7,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-CREAM",
+      "dimension": "lightness",
+      "tag": "light",
+      "terms": [
+        "米白",
+        "奶油",
+        "象牙",
+        "cream",
+        "ivory"
+      ],
+      "weight": 0.8,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-CREAM-WARM",
+      "dimension": "temperature",
+      "tag": "warm",
+      "terms": [
+        "米白",
+        "奶油",
+        "象牙",
+        "cream",
+        "ivory"
+      ],
+      "weight": 0.6,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-INK-BLUE",
+      "dimension": "temperature",
+      "tag": "cool",
+      "terms": [
+        "墨蓝",
+        "藏蓝",
+        "深蓝",
+        "ink blue",
+        "navy"
+      ],
+      "weight": 0.8,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-INK-BLUE-MUTED",
+      "dimension": "saturation",
+      "tag": "muted",
+      "terms": [
+        "墨蓝",
+        "藏蓝",
+        "ink blue",
+        "navy"
+      ],
+      "weight": 0.6,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-RED",
+      "dimension": "temperature",
+      "tag": "warm",
+      "terms": [
+        "大红",
+        "正红",
+        "朱红",
+        "red"
+      ],
+      "weight": 0.8,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-RED-VIVID",
+      "dimension": "saturation",
+      "tag": "vivid",
+      "terms": [
+        "大红",
+        "正红",
+        "朱红"
+      ],
+      "weight": 0.7,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-CARAMEL",
+      "dimension": "temperature",
+      "tag": "warm",
+      "terms": [
+        "焦糖",
+        "棕色",
+        "驼色",
+        "焦糖色",
+        "caramel",
+        "brown"
+      ],
+      "weight": 0.8,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-CARAMEL-GROUNDED",
+      "dimension": "mood",
+      "tag": "grounded",
+      "terms": [
+        "焦糖",
+        "棕色",
+        "驼色",
+        "caramel",
+        "brown"
+      ],
+      "weight": 0.6,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-FOREST",
+      "dimension": "mood",
+      "tag": "natural",
+      "terms": [
+        "森林绿",
+        "松绿",
+        "墨绿",
+        "forest green",
+        "pine"
+      ],
+      "weight": 0.9,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-FOREST-NATURE",
+      "dimension": "scene",
+      "tag": "nature",
+      "terms": [
+        "森林绿",
+        "松绿",
+        "墨绿",
+        "forest green",
+        "pine"
+      ],
+      "weight": 0.8,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-CHAMPAGNE",
+      "dimension": "mood",
+      "tag": "premium",
+      "terms": [
+        "香槟金",
+        "香槟",
+        "champagne"
+      ],
+      "weight": 0.9,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-CHAMPAGNE-WARM",
+      "dimension": "temperature",
+      "tag": "warm",
+      "terms": [
+        "香槟金",
+        "香槟",
+        "champagne"
+      ],
+      "weight": 0.7,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-HAZE-BLUE",
+      "dimension": "temperature",
+      "tag": "cool",
+      "terms": [
+        "雾霾蓝",
+        "灰蓝",
+        "雾蓝",
+        "haze blue"
+      ],
+      "weight": 0.9,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-HAZE-BLUE-MUTED",
+      "dimension": "saturation",
+      "tag": "muted",
+      "terms": [
+        "雾霾蓝",
+        "灰蓝",
+        "雾蓝",
+        "haze blue"
+      ],
+      "weight": 0.8,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-WINE",
+      "dimension": "mood",
+      "tag": "rich",
+      "terms": [
+        "酒红",
+        "勃艮第",
+        "wine red",
+        "burgundy"
+      ],
+      "weight": 0.9,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-WINE-WARM",
+      "dimension": "temperature",
+      "tag": "warm",
+      "terms": [
+        "酒红",
+        "勃艮第",
+        "wine red",
+        "burgundy"
+      ],
+      "weight": 0.7,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-MORANDI",
+      "dimension": "saturation",
+      "tag": "muted",
+      "terms": [
+        "莫兰迪",
+        "morandi"
+      ],
+      "weight": 1.0,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-MORANDI-RESTRAINED",
+      "dimension": "mood",
+      "tag": "restrained",
+      "terms": [
+        "莫兰迪",
+        "morandi"
+      ],
+      "weight": 0.7,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-PAPER",
+      "dimension": "mood",
+      "tag": "retro",
+      "terms": [
+        "牛皮纸",
+        "纸感",
+        "印刷感",
+        "kraft paper",
+        "paper"
+      ],
+      "weight": 0.8,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-PAPER-WARM",
+      "dimension": "temperature",
+      "tag": "warm",
+      "terms": [
+        "牛皮纸",
+        "kraft paper"
+      ],
+      "weight": 0.6,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-NEON",
+      "dimension": "saturation",
+      "tag": "vivid",
+      "terms": [
+        "荧光",
+        "霓虹",
+        "neon"
+      ],
+      "weight": 1.0,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-NEON-PLAYFUL",
+      "dimension": "mood",
+      "tag": "playful",
+      "terms": [
+        "荧光",
+        "霓虹",
+        "neon"
+      ],
+      "weight": 0.7,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-CYBER",
+      "dimension": "mood",
+      "tag": "tech",
+      "terms": [
+        "赛博",
+        "cyber"
+      ],
+      "weight": 0.9,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-CYBER-COOL",
+      "dimension": "temperature",
+      "tag": "cool",
+      "terms": [
+        "赛博",
+        "cyber"
+      ],
+      "weight": 0.7,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-PINK",
+      "dimension": "mood",
+      "tag": "romantic",
+      "terms": [
+        "粉色",
+        "玫瑰粉",
+        "pink"
+      ],
+      "weight": 0.8,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-PINK-WARM",
+      "dimension": "temperature",
+      "tag": "warm",
+      "terms": [
+        "粉色",
+        "玫瑰粉",
+        "pink"
+      ],
+      "weight": 0.6,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-BLUE",
+      "dimension": "temperature",
+      "tag": "cool",
+      "terms": [
+        "蓝色",
+        "blue"
+      ],
+      "weight": 0.7,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-GREEN",
+      "dimension": "mood",
+      "tag": "natural",
+      "terms": [
+        "绿色",
+        "green"
+      ],
+      "weight": 0.7,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-GREEN-NATURE",
+      "dimension": "scene",
+      "tag": "nature",
+      "terms": [
+        "绿色",
+        "green"
+      ],
+      "weight": 0.6,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-ORANGE",
+      "dimension": "mood",
+      "tag": "warm",
+      "terms": [
+        "橙色",
+        "橘色",
+        "orange"
+      ],
+      "weight": 0.7,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-YELLOW",
+      "dimension": "mood",
+      "tag": "playful",
+      "terms": [
+        "黄色",
+        "yellow"
+      ],
+      "weight": 0.6,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-PURPLE",
+      "dimension": "mood",
+      "tag": "romantic",
+      "terms": [
+        "紫色",
+        "purple"
+      ],
+      "weight": 0.6,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-BLACK",
+      "dimension": "saturation",
+      "tag": "muted",
+      "terms": [
+        "黑色",
+        "black"
+      ],
+      "weight": 0.6,
+      "negative": false
+    },
+    {
+      "id": "KW-COLOR-WHITE",
+      "dimension": "lightness",
+      "tag": "light",
+      "terms": [
+        "白色",
+        "纯白",
+        "白底",
+        "white"
+      ],
+      "weight": 0.6,
+      "negative": false
+    },
+    {
+      "id": "KW-MOOD-WARM-NEG",
+      "dimension": "mood",
+      "tag": "warm",
+      "terms": [
+        "不要暖",
+        "别太暖",
+        "避免暖",
+        "不要太暖",
+        "not warm",
+        "no warm"
+      ],
+      "weight": -1.0,
+      "negative": true
+    },
+    {
+      "id": "KW-MOOD-COOL-NEG",
+      "dimension": "mood",
+      "tag": "cool",
+      "terms": [
+        "不要冷",
+        "别太冷",
+        "避免冷",
+        "not cool",
+        "no cool"
+      ],
+      "weight": -1.0,
+      "negative": true
+    },
+    {
+      "id": "KW-MOOD-PLAYFUL-NEG",
+      "dimension": "mood",
+      "tag": "playful",
+      "terms": [
+        "不要可爱",
+        "不要太可爱",
+        "别太花哨",
+        "not playful"
+      ],
+      "weight": -0.9,
+      "negative": true
+    },
+    {
+      "id": "KW-MOOD-RETRO-NEG",
+      "dimension": "mood",
+      "tag": "retro",
+      "terms": [
+        "不要复古",
+        "别太复古",
+        "not retro"
+      ],
+      "weight": -0.9,
+      "negative": true
+    },
+    {
+      "id": "KW-LIGHT-LIGHT-NEG",
+      "dimension": "lightness",
+      "tag": "light",
+      "terms": [
+        "不要太亮",
+        "别太亮",
+        "避免太亮",
+        "not too bright"
+      ],
+      "weight": -0.9,
+      "negative": true
+    },
+    {
+      "id": "KW-CONTRAST-HIGH-NEG",
+      "dimension": "contrast",
+      "tag": "high",
+      "terms": [
+        "不要高对比",
+        "别太强对比",
+        "避免高对比",
+        "not high contrast"
+      ],
+      "weight": -1.0,
+      "negative": true
+    },
+    {
+      "id": "KW-SAT-VIVID-NEG",
+      "dimension": "saturation",
+      "tag": "vivid",
+      "terms": [
+        "不要太艳",
+        "别太鲜艳",
+        "不要花哨",
+        "not too vivid"
+      ],
+      "weight": -0.9,
+      "negative": true
+    }
+  ]
+}

@@ -7,6 +7,21 @@
     "ppt-layout",
     "image-transform"
   ],
+  "tags": {
+    "mood": [
+      "fresh",
+      "natural",
+      "cool"
+    ],
+    "scene": [
+      "nature",
+      "travel"
+    ],
+    "lightness": "mixed",
+    "contrast": "high",
+    "temperature": "cool",
+    "saturation": "balanced"
+  },
   "colors": [
     {
       "position": 1,

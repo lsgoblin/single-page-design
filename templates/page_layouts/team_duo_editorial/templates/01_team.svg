@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="en-US"
+ data-pptx-master="team_duo_editorial_master" data-pptx-master-name="双人交错团队卡"
+ data-pptx-layout="team_duo_editorial_main" data-pptx-layout-name="双人交错团队卡">
+<rect id="background" width="1280" height="720" fill="#FFF9EA" data-pptx-layer="master" data-pptx-editable="false"/>
+<text id="title" x="80" y="105" font-family="Arial" font-size="52" fill="#292518" text-anchor="start" font-weight="700">{{TITLE}}</text>
+<line x1="80" y1="144" x2="1200" y2="144" stroke="#E9DAB0" stroke-width="2"/>
+<g id="person-a" data-pptx-placeholder="picture" data-pptx-bounds="88 175 224 224"><image data-pptx-carrier="true" href="../images/portrait-a.svg" x="88" y="175" width="224" height="224" preserveAspectRatio="none"/></g>
+<g id="person-b" data-pptx-placeholder="picture" data-pptx-bounds="968 412 224 224"><image data-pptx-carrier="true" href="../images/portrait-b.svg" x="968" y="412" width="224" height="224" preserveAspectRatio="none"/></g>
+<rect x="342" y="244" width="340" height="15" fill="#F3CD56"/>
+<rect x="588" y="481" width="347" height="15" fill="#F3CD56"/>
+<text id="name_a" x="344" y="250" font-family="Georgia" font-size="44" fill="#292518" text-anchor="start" font-weight="700">{{NAME_A}}</text>
+<text id="role_a" x="345" y="295" font-family="Arial" font-size="23" fill="#292518" text-anchor="start" font-weight="700">{{ROLE_A}}</text>
+<text id="bio_a" x="345" y="333" font-family="Arial" font-size="20" fill="#5D5234" text-anchor="start">{{BIO_A}}</text>
+<text id="name_b" x="930" y="487" font-family="Georgia" font-size="44" fill="#292518" text-anchor="end" font-weight="700">{{NAME_B}}</text>
+<text id="role_b" x="930" y="532" font-family="Arial" font-size="23" fill="#292518" text-anchor="end" font-weight="700">{{ROLE_B}}</text>
+<text id="bio_b" x="930" y="570" font-family="Arial" font-size="20" fill="#5D5234" text-anchor="end">{{BIO_B}}</text>
+</svg>

@@ -1,0 +1,30 @@
+{
+  "id": "dessert-commercial",
+  "name": "甜品商业摄影",
+  "use_when": "甜品/烘焙广告、菜单、社媒",
+  "composition": "竖幅 3:4；主体占画面 2/3，浅景深，背景同色系。",
+  "material": "商业棚拍、糖霜/奶油/水果质感、柔光。",
+  "identity": "甜品可换，保留材质与光泽。",
+  "text": "默认无字。",
+  "avoid": "暗调、杂乱道具、过度滤镜。",
+  "aspect": "3:4",
+  "slots": [
+    "甜品",
+    "背景色"
+  ],
+  "tags": [
+    "甜品",
+    "商业摄影",
+    "美食广告"
+  ],
+  "prompt_language": "zh",
+  "prompt_assembly": "结合用户图片和当前用途改写风格说明，按需填充槽位，并遵守主体保留与文字要求。",
+  "source_prompt": "选择用户图像中的一道甜品作为主角，以近距离视角组织层次。前方保留少量配料，后方留出柔暗背景，用侧光表现松脆、光泽或柔软的质地。",
+  "origin": "X @kaanakz · 2026-01-08 · https://x.com/kaanakz/status/2009204329236828239",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "poster-layout",
+  "reference": "references/image_styles/dessert-commercial/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "attribution": "kaanakz（https://x.com/kaanakz/status/2009204329236828239）"
+}

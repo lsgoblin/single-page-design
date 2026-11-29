@@ -1,0 +1,31 @@
+{
+  "id": "food-exploded-infographic",
+  "name": "美食爆炸分解",
+  "use_when": "食品科普、菜单说明、包装背面",
+  "composition": "竖幅 3:4；食材自上而下分层悬浮，间距均匀，背景纯净。",
+  "material": "写实渲染 + 细标注线，柔和阴影。",
+  "identity": "菜品可换，保留垂直分层与顺序。",
+  "text": "可选部件标注，中文/英文。",
+  "avoid": "密集文字、暗背景、手绘。",
+  "aspect": "3:4",
+  "slots": [
+    "菜品",
+    "分层食材",
+    "标注（可空）"
+  ],
+  "tags": [
+    "美食",
+    "分解图",
+    "信息图"
+  ],
+  "prompt_language": "zh",
+  "prompt_assembly": "结合用户图片和当前用途改写风格说明，按需填充槽位，并遵守主体保留与文字要求。",
+  "source_prompt": "按用户确认的制作顺序把食材拆成可读模块。为每层选择统一指向的引导线并预留标签栏，文字只解释该层在成品中的作用。",
+  "origin": "X @TechieBySA · 2026-01-11 · https://x.com/TechieBySA/status/2010305720764551520",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "poster-layout",
+  "reference": "references/image_styles/food-exploded-infographic/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "attribution": "TechieBySA（https://x.com/TechieBySA/status/2010305720764551520）"
+}

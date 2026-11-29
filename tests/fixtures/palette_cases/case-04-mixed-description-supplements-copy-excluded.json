@@ -1,0 +1,32 @@
+{
+  "id": "case-04-mixed-description-supplements-copy-excluded",
+  "description": "图 + 描述时，描述只补充标签；文案里的词不得进入关键词。",
+  "input": {
+    "mode": "image-layout",
+    "image": "street.jpg",
+    "description": "低饱和的编辑感",
+    "copy": {
+      "title": "COPY_ONLY_TOKEN",
+      "body": "温暖复古活泼高级",
+      "meta": [
+        "COPY_ONLY_TOKEN"
+      ]
+    },
+    "explicit": null
+  },
+  "expect": {
+    "trigger": "image",
+    "palette_decision_allowed": true,
+    "keyword_text_contains": [
+      "低饱和的编辑感"
+    ],
+    "keyword_text_excludes": [
+      "COPY_ONLY_TOKEN",
+      "温暖复古活泼高级"
+    ],
+    "copy_excluded": true,
+    "description_used_as_supplement": true,
+    "palette_locked": null,
+    "reason": null
+  }
+}

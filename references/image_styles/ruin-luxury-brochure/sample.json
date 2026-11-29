@@ -1,0 +1,18 @@
+{
+  "template_id": "ruin-luxury-brochure",
+  "mode": "image-transform",
+  "template": "templates/image_styles/ruin-luxury-brochure/template.json",
+  "preview": "preview.png",
+  "preview_kind": "illustrated-style-guide",
+  "note": "本项目原创示意图，用于说明构图与视觉层次。来源字段记录风格参考出处。",
+  "source": {
+    "platform": "X",
+    "post_type": "文生图",
+    "author": "Kazım Taşkın",
+    "url": "https://t.co/Xtri6P1U7b",
+    "published": "2026-04-22",
+    "collected": "2026-11-25",
+    "collection": "https://github.com/ToseaAI/awesome-gpt-image-2-prompts"
+  },
+  "attribution": "Kazım Taşkın（https://t.co/Xtri6P1U7b）"
+}

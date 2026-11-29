@@ -7,6 +7,21 @@
     "ppt-layout",
     "image-transform"
   ],
+  "tags": {
+    "mood": [
+      "grounded",
+      "retro",
+      "premium"
+    ],
+    "scene": [
+      "business",
+      "editorial"
+    ],
+    "lightness": "dark",
+    "contrast": "high",
+    "temperature": "warm",
+    "saturation": "balanced"
+  },
   "colors": [
     {
       "position": 1,

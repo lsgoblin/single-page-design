@@ -17,13 +17,13 @@
 
 索引保留原 `layout_scope: page`、画布与页面类型等字段，增加 `mode: ppt-layout`、模板根目录与样张入口。新增样张只用于浏览，不作为导出内容。
 
-当前登记 5 个单页 layout：`image_fade_profile`、`torn_paper_diagonal`、`type_foreground_cover`、`arc_perspective_cards`、`city_wheel`。后两者的样张分别保留原生三维成品与四页动画状态，模板本身仍各为一个单页版式。
+当前登记 27 个单页版式：封面、目录、章节、金句、数据、对比、流程、图文、人物团队各 3 个。索引用 `category` 区分这九类；`page_types` 沿用 SVG 的文件名约定。部分历史样张保留原生三维或四页动画状态，对应模板仍各自只导出一页。
 
-模板选择仍是原 PPT 生成流程的输入；本资源目录不另行定义精简生成路线。
+通过 [单页工作流](../workflows/single-page.md) 将现成模板复制到包外，再制作新页。
 
 ## 图片改造
 
-当前登记 16 个图片改造风格，入口为 `image_styles/image_styles_index.json`。图片改造以用户当前参考图和描述为依据；以下为新增风格时的资源合约。
+当前登记 36 个图片改造风格，入口为 `image_styles/image_styles_index.json`。图片改造以用户当前参考图和描述为依据；以下为新增风格时的资源合约。
 
 每个 `template.json` 保存一种可以应用到用户图片的规则，包括适用用途、构图、材质、主体保留要求、文字处理和常见误差。
 
@@ -31,7 +31,7 @@
 - `mode` 固定为 `image-transform`；`input` 为 `user-image-required`。
 - `variant` 仅区分内部处理形式，例如 `poster-layout`、`image-restyle`，不把图片改造拆成新模式。图片排版是独立的第三种模式，由 `workflows/image-layout.md` 定义，字体资源放在 `references/`。
 - `aspect`、`slots`、`tags` 记录画面比例、可替换槽位和筛选词，供组织提示词时参考。
-- `source_prompt` 保存原始风格的完整提示词，`prompt_assembly` 说明如何把主体与槽位替换成当前任务。
+- `source_prompt` 保存风格说明或历史原提示词，`prompt_assembly` 说明如何把主体与槽位替换成当前任务。
 - `reference` 指向同 ID 的 `references/image_styles/<id>/sample.json`。
 - 实际任务提示词根据用户输入动态组织，直接输出到聊天框，不维护成品提示词 `.md`。
 
@@ -41,4 +41,4 @@
 
 ## 各模式共用的配色
 
-`color_palettes/color_palettes_index.json` 发现 56 组配色；每组定义位于 `color_palettes/<id>/palette.json`，对应样张位于技能根目录的 `references/color_palettes/<id>/`。每组保留五色顺序、HEX/RGB 以及原标注和采样记录，不预设颜色角色。按需读取 [配色应用说明](../references/color_palettes/README.md)，与版式和图片风格独立组合。
+`color_palettes/color_palettes_index.json` 发现 56 组配色；每组定义位于 `color_palettes/<id>/palette.json`，对应样张位于技能根目录的 `references/color_palettes/<id>/`。每组保留五色顺序、HEX/RGB 以及原标注和采样记录，不预设颜色角色。按需读取 [配色应用说明](../references/color_palettes/README.md) 与 [配色自动匹配契约](../references/color_palettes/CONTRACT.md)，与版式和图片风格独立组合；自动匹配不改变五色顺序与色值。

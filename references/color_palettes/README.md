@@ -8,12 +8,29 @@
 
 每组 `palette.json` 提供 `id`、`kind: color-palette`、`color_space: sRGB`、`applies_to` 和按原图从左到右排列的五个 `colors`。色位顺序不预设背景、标题等语义角色。每色保存正式采用的 `hex` / `rgb`，以及 `label_hex`、`sampled_hex` / `sampled_rgb`、`method` 和 `note`，便于追溯取值依据。
 
+56 组还各带一个 `tags` 对象：`mood`、`scene`、`lightness`、`contrast`、`temperature`、`saturation`。标签只用于检索，不改变五色顺序、色值或角色含义；词表与初判阈值见 `taxonomy.json`。描述关键词规则见 `keyword_rules.json`，只读 `description`，不读 `copy`。
+
+## 自动配色 CLI
+
+在技能根目录运行（依赖见 `requirements.txt`）：
+
+```text
+python scripts/palette_match.py --mode image-layout --text "温暖复古的编辑感" --json -
+python scripts/palette_match.py --mode image-layout --palette P07 --json -
+python scripts/palette_match.py --mode image-layout --color "#FFFFFF" --color "#222222" --json -
+```
+
+- 图像取色用 `--image "参考图.png"`；可加 `--text`，但只在图片距离相同的候选间补充。图片按内容哈希，不记录路径；显式覆盖时不读取图片。
+- `--input 请求.json` 接受[输入契约](CONTRACT.md)，不能与其他输入选项并用；其中图片相对请求文件解析。上版文案只放在 `copy`，不参与匹配。
+- `--json -` 输出规范决策 JSON；也可用 `--json 路径` 把 JSON 写入已有任务目录。不传 `--json` 时只打印三行说明。结果包含色卡、角色、对比度、前三候选和规则依据。
+- 优先级为 `显式 > 图片 > 描述 > 模式默认`。显式优先，而且不能因对比度换卡。无可检索描述标签才走模式默认；只有文案或无输入不触发。至少要有两个可承担背景和强调的原色；例 `--palette P01` 因原色对比度不足而明确失败（退出 1），不创建或改写 JSON。
+
 ## 应用
 
-- 用户指定的品牌色和当前任务要求优先。用户选定配色时按其编号读取；用户允许自行设计且未限定用色时，可从库中选择适合内容的配色，并说明所用编号。保留原配色的任务不自动套用资源库。
-- PPT：在原策划与设计规格阶段记录配色编号、实际色值及背景、主文字、辅助文字、强调色的映射，沿用原确认节点。将颜色应用到可编辑文本、形状、填充与线条，保留图层和模板结构。不同页元素按对比和视觉权重分配颜色，不必用满五色；需要中性色或派生色时记录其实际值及用途。
+- 图片排版按 `roles` 上色，不改变版式与字阶。正文 ≥4.5:1，大字与强调色块 ≥3:1；强调色若用作普通文字，检查 `usable_as_normal_text`。只可派生中性文字和线条，公式在 `derived`。
+- 固定 SVG 可调用 `scripts/palette_svg.py` 的 `recolor_svg(svg_bytes, decision["roles"], bindings)`。例如 `bindings={"bg":{"fill":"background"}, "heading":{"fill":"body_text"}}`（键为已有元素 ID）。只替换指定属性中的原有十六进制颜色，其他字节不变；不改引用、CSS、文案或图层。
+- PPT 可以独立生成配色建议；[单页工作流](../../workflows/single-page.md)中的 `compose` 能为审核过的模板应用这些角色。独立配色工具不修改原模板或 PPT 文件。
 - 图片改造：将所选色值和用途写入任务提示词，区分主体、背景与文字用色。图像生成可能产生近似色；需要准确 HEX 的文字或色块采用后期排版。严格保留原片时只给外围排版或独立面板用色，未经允许不调整原片肤色、产品色或整片色调。
-- 图片排版：默认自动取色；用户点名 `色卡 P01` 或 HEX 时才读色卡，保留编号与实际色值，映射到背景、文字和强调色；不改变版式与字阶。
 - 完成后检查实际画面的文字/背景对比与信息区分。配色本身不保证任意组合可读；需要调整颜色时遵循用户要求并记录变化。仅选择配色不改变模板或图片风格，也不触发重做整个作品。
 
 ## 来源与例外
@@ -24,4 +41,6 @@
 
 ## 维护
 
-新增配色保留既有编号，使用新 ID；定义置于 `templates/color_palettes/<id>/palette.json`，对应样张和来源说明置于 `references/color_palettes/<id>/`，更新索引和整体预览。校验 HEX/RGB 一致、ID 对应及包内相对引用。任务中的临时配色放在任务工作区，只有用户要求入库时才登记。
+`python scripts/palette_index.py` 从 56 份定义重算标签倒排、CIELAB D65 / LCh、相对亮度、明度分位和对比度指标。输出可用于查询或诊断，不另存为第二份色卡定义。评分、取色和角色阈值见 [配色自动匹配契约](CONTRACT.md)。
+
+新增配色保留既有编号，使用新 ID；定义置于 `templates/color_palettes/<id>/palette.json`，对应样张和来源说明置于 `references/color_palettes/<id>/`，更新索引和整体预览。新增或调整标签时同步 `taxonomy.json` 与 `palette_tags.schema.json`；校验 HEX/RGB 一致、ID 对应、五色顺序及包内相对引用。任务中的临时配色放在任务工作区，只有用户要求入库时才登记。

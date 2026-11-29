@@ -7,6 +7,21 @@
     "ppt-layout",
     "image-transform"
   ],
+  "tags": {
+    "mood": [
+      "restrained",
+      "retro",
+      "premium"
+    ],
+    "scene": [
+      "fashion",
+      "editorial"
+    ],
+    "lightness": "mixed",
+    "contrast": "high",
+    "temperature": "warm",
+    "saturation": "muted"
+  },
   "colors": [
     {
       "position": 1,

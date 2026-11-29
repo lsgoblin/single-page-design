@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="en-US"
+ data-pptx-master="quote_highlight_split_master" data-pptx-master-name="强调色大字金句"
+ data-pptx-layout="quote_highlight_split_main" data-pptx-layout-name="强调色大字金句">
+<rect id="background" width="1280" height="720" fill="#FFF9EA" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect x="73" y="232" width="773" height="92" fill="#F3CD56"/>
+<rect x="891" y="388" width="253" height="193" fill="none" rx="8" stroke="#292518" stroke-width="2"/>
+<circle cx="1048" cy="431" r="129" fill="none" stroke="#292518" stroke-width="5"/>
+<circle cx="1048" cy="431" r="94" fill="none" stroke="#F3CD56" stroke-width="10"/>
+<line x1="911" y1="589" x2="1177" y2="589" stroke="#292518" stroke-width="3"/>
+<path d="M 847 561 C 893 504 868 481 906 446" fill="none" stroke="#292518" stroke-width="3"/>
+<text id="key_line" x="91" y="316" font-family="Georgia" font-size="94" fill="#292518" text-anchor="start" font-weight="700">{{KEY_LINE}}</text>
+<text id="final_line" x="91" y="439" font-family="Georgia" font-size="94" fill="#292518" text-anchor="start" font-weight="700">{{FINAL_LINE}}</text>
+<text id="attribution" x="98" y="531" font-family="Arial" font-size="25" fill="#5D5234" text-anchor="start">{{ATTRIBUTION}}</text>
+</svg>

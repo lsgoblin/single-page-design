@@ -1,0 +1,27 @@
+{
+  "id": "case-06-copy-only",
+  "description": "只有文案时不产生配色决策；文案不是关键词来源。",
+  "input": {
+    "mode": "ppt-layout",
+    "image": null,
+    "description": null,
+    "copy": {
+      "title": "只有文案",
+      "body": "温暖复古活泼",
+      "meta": []
+    },
+    "explicit": null
+  },
+  "expect": {
+    "trigger": null,
+    "palette_decision_allowed": false,
+    "keyword_text_contains": [],
+    "keyword_text_excludes": [
+      "温暖复古活泼"
+    ],
+    "copy_excluded": true,
+    "description_used_as_supplement": false,
+    "palette_locked": null,
+    "reason": "copy_is_not_a_palette_trigger"
+  }
+}

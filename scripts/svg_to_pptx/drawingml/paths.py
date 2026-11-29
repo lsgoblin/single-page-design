@@ -335,7 +335,7 @@ def project_freeform_geometry_errors(root: ET.Element) -> list[str]:
     return errors
 
 
-def _project_path_like_bounds(
+def project_path_like_bounds(
     elem: ET.Element,
 ) -> tuple[float, float, float, float] | None:
     """Return intrinsic bounds for line-like SVG geometry."""
@@ -433,7 +433,7 @@ def project_gradient_geometry_errors(root: ET.Element) -> list[str]:
             continue
 
         try:
-            bounds = _project_path_like_bounds(elem)
+            bounds = project_path_like_bounds(elem)
         except ValueError:
             # The existing geometry preflight owns malformed geometry errors.
             continue

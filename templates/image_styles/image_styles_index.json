@@ -110,5 +110,145 @@
     "mode": "image-transform",
     "template": "templates/image_styles/double-exposure-poster/template.json",
     "reference": "references/image_styles/double-exposure-poster/sample.json"
+  },
+  "spring-city-poster": {
+    "name": "春季城市海报",
+    "summary": "米白纸底大片留白，船桨尾迹扩成河流形，城市地标嵌在河流轮廓里",
+    "mode": "image-transform",
+    "template": "templates/image_styles/spring-city-poster/template.json",
+    "reference": "references/image_styles/spring-city-poster/sample.json"
+  },
+  "new-wave-photomontage": {
+    "name": "新浪潮拼贴海报",
+    "summary": "1960s 法式新浪潮撕纸拼贴与高对比黑白，红蓝黄点缀",
+    "mode": "image-transform",
+    "template": "templates/image_styles/new-wave-photomontage/template.json",
+    "reference": "references/image_styles/new-wave-photomontage/sample.json"
+  },
+  "ruin-luxury-brochure": {
+    "name": "废墟豪宅画册",
+    "summary": "末世废墟按豪宅地产画册的方式拍摄与排版",
+    "mode": "image-transform",
+    "template": "templates/image_styles/ruin-luxury-brochure/template.json",
+    "reference": "references/image_styles/ruin-luxury-brochure/sample.json"
+  },
+  "illustrated-recipe-poster": {
+    "name": "手绘食谱海报",
+    "summary": "手绘插画食谱海报，标题、步骤与食材围绕主菜排布",
+    "mode": "image-transform",
+    "template": "templates/image_styles/illustrated-recipe-poster/template.json",
+    "reference": "references/image_styles/illustrated-recipe-poster/sample.json"
+  },
+  "scifi-movie-poster": {
+    "name": "科幻电影海报",
+    "summary": "电影级科幻主视觉，巨型主体与标题排版",
+    "mode": "image-transform",
+    "template": "templates/image_styles/scifi-movie-poster/template.json",
+    "reference": "references/image_styles/scifi-movie-poster/sample.json"
+  },
+  "gongbi-ink-painting": {
+    "name": "工笔国风",
+    "summary": "传统工笔重彩，绢本质感与精细线描",
+    "mode": "image-transform",
+    "template": "templates/image_styles/gongbi-ink-painting/template.json",
+    "reference": "references/image_styles/gongbi-ink-painting/sample.json"
+  },
+  "studio-fashion-portrait": {
+    "name": "棚拍时装人像",
+    "summary": "纯色背景、硬光与高级时装质感的棚拍人像",
+    "mode": "image-transform",
+    "template": "templates/image_styles/studio-fashion-portrait/template.json",
+    "reference": "references/image_styles/studio-fashion-portrait/sample.json"
+  },
+  "editorial-lookbook": {
+    "name": "时装画册跨页",
+    "summary": "4:5 时装 lookbook 跨页，大图配边角小字",
+    "mode": "image-transform",
+    "template": "templates/image_styles/editorial-lookbook/template.json",
+    "reference": "references/image_styles/editorial-lookbook/sample.json"
+  },
+  "search-and-find-illustration": {
+    "name": "密集寻找插画",
+    "summary": "手绘密集场景，藏满细节与目标物",
+    "mode": "image-transform",
+    "template": "templates/image_styles/search-and-find-illustration/template.json",
+    "reference": "references/image_styles/search-and-find-illustration/sample.json"
+  },
+  "technical-cutaway": {
+    "name": "技术剖视图",
+    "summary": "工程剖视/爆炸图，标注与线稿并存",
+    "mode": "image-transform",
+    "template": "templates/image_styles/technical-cutaway/template.json",
+    "reference": "references/image_styles/technical-cutaway/sample.json"
+  },
+  "food-ad-floating-stack": {
+    "name": "白底悬浮美食广告",
+    "summary": "纯白无缝底、悬浮堆叠的食材与产品，高调棚光",
+    "mode": "image-transform",
+    "template": "templates/image_styles/food-ad-floating-stack/template.json",
+    "reference": "references/image_styles/food-ad-floating-stack/sample.json"
+  },
+  "food-cross-section": {
+    "name": "美食剖面",
+    "summary": "正中一刀切开的电影感剖面，展示内部分层",
+    "mode": "image-transform",
+    "template": "templates/image_styles/food-cross-section/template.json",
+    "reference": "references/image_styles/food-cross-section/sample.json"
+  },
+  "food-exploded-infographic": {
+    "name": "美食爆炸分解",
+    "summary": "垂直爆炸分解的食材图，带标注",
+    "mode": "image-transform",
+    "template": "templates/image_styles/food-exploded-infographic/template.json",
+    "reference": "references/image_styles/food-exploded-infographic/sample.json"
+  },
+  "dessert-commercial": {
+    "name": "甜品商业摄影",
+    "summary": "8K 甜品棚拍，质感与光泽优先",
+    "mode": "image-transform",
+    "template": "templates/image_styles/dessert-commercial/template.json",
+    "reference": "references/image_styles/dessert-commercial/sample.json"
+  },
+  "drink-ad-product": {
+    "name": "饮品广告特写",
+    "summary": "杯装饮品特写，冷凝水与商业打光",
+    "mode": "image-transform",
+    "template": "templates/image_styles/drink-ad-product/template.json",
+    "reference": "references/image_styles/drink-ad-product/sample.json"
+  },
+  "brand-surreal-cloud": {
+    "name": "极简超现实品牌图",
+    "summary": "品牌名 + 一朵云构成的极简超现实画面",
+    "mode": "image-transform",
+    "template": "templates/image_styles/brand-surreal-cloud/template.json",
+    "reference": "references/image_styles/brand-surreal-cloud/sample.json"
+  },
+  "product-cgi-hero": {
+    "name": "CGI 巨型产品",
+    "summary": "产品放大成建筑体量，CGI 质感主视觉",
+    "mode": "image-transform",
+    "template": "templates/image_styles/product-cgi-hero/template.json",
+    "reference": "references/image_styles/product-cgi-hero/sample.json"
+  },
+  "supermarket-pov-ad": {
+    "name": "超市货架 POV",
+    "summary": "第一人称手持产品，货架背景虚化",
+    "mode": "image-transform",
+    "template": "templates/image_styles/supermarket-pov-ad/template.json",
+    "reference": "references/image_styles/supermarket-pov-ad/sample.json"
+  },
+  "product-exploded": {
+    "name": "产品爆炸拆解",
+    "summary": "产品内部结构爆炸拆解，机械感",
+    "mode": "image-transform",
+    "template": "templates/image_styles/product-exploded/template.json",
+    "reference": "references/image_styles/product-exploded/sample.json"
+  },
+  "pov-ad-poster": {
+    "name": "低角度 POV 广告海报",
+    "summary": "低角度仰拍 + 大字海报排版",
+    "mode": "image-transform",
+    "template": "templates/image_styles/pov-ad-poster/template.json",
+    "reference": "references/image_styles/pov-ad-poster/sample.json"
   }
 }

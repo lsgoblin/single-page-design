@@ -1,0 +1,32 @@
+{
+  "id": "food-ad-floating-stack",
+  "name": "白底悬浮美食广告",
+  "use_when": "食品/饮品广告、电商主图、菜单封面",
+  "composition": "方形 1:1；主体悬浮在画面中央，配料碎片散落，底部柔和投影。",
+  "material": "高调棚拍、纯白无缝背景、微距细节、f/8 全清晰。",
+  "identity": "产品可换，保留悬浮堆叠与配料关系。",
+  "text": "默认无字；需要时只加品牌小字。",
+  "avoid": "深色背景、杂乱道具、过度后期光晕。",
+  "aspect": "1:1",
+  "slots": [
+    "产品",
+    "配料",
+    "品牌名（可空）"
+  ],
+  "tags": [
+    "美食广告",
+    "悬浮",
+    "白底",
+    "商业摄影"
+  ],
+  "prompt_language": "zh",
+  "prompt_assembly": "结合用户图片和当前用途改写风格说明，按需填充槽位，并遵守主体保留与文字要求。",
+  "source_prompt": "把用户图片中的主要食物和配料沿一条轴线错位排列。层间留出可读空隙，用阴影、大小变化和少量碎屑表现深度，避免改变原食物的关键配料。",
+  "origin": "X @azed_ai · 2026-01-09 · https://x.com/azed_ai/status/2009625733933736157",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "poster-layout",
+  "reference": "references/image_styles/food-ad-floating-stack/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "attribution": "azed_ai（https://x.com/azed_ai/status/2009625733933736157）"
+}

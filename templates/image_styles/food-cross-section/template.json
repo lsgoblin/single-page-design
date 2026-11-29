@@ -1,0 +1,30 @@
+{
+  "id": "food-cross-section",
+  "name": "美食剖面",
+  "use_when": "食品广告、菜单、食谱",
+  "composition": "横幅 16:9；主体居中，正切面朝向镜头，背景简洁，浅景深。",
+  "material": "电影级打光、湿润质感、层次清晰，轻微蒸汽。",
+  "identity": "菜品可换，保留剖面结构与分层。",
+  "text": "默认无字。",
+  "avoid": "俯拍平铺、卡通、过曝。",
+  "aspect": "16:9",
+  "slots": [
+    "菜品",
+    "背景"
+  ],
+  "tags": [
+    "美食广告",
+    "剖面",
+    "电影感"
+  ],
+  "prompt_language": "zh",
+  "prompt_assembly": "结合用户图片和当前用途改写风格说明，按需填充槽位，并遵守主体保留与文字要求。",
+  "source_prompt": "以清楚的切面解释用户所给食物的内部结构。保留真实配料与排列顺序，用简洁的光影划开各层，确实需要标注时只标用户确认的信息。",
+  "origin": "X @AllaAisling · 2026-02-22 · https://x.com/AllaAisling/status/2025686032700805436",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "poster-layout",
+  "reference": "references/image_styles/food-cross-section/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "attribution": "AllaAisling（https://x.com/AllaAisling/status/2025686032700805436）"
+}

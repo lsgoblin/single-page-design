@@ -1,0 +1,21 @@
+{
+  "id": "case-02-image-only",
+  "description": "只有图片时直接走图片取色，不需要描述。",
+  "input": {
+    "mode": "image-transform",
+    "image": "cover.jpg",
+    "description": null,
+    "copy": null,
+    "explicit": null
+  },
+  "expect": {
+    "trigger": "image",
+    "palette_decision_allowed": true,
+    "keyword_text_contains": [],
+    "keyword_text_excludes": [],
+    "copy_excluded": true,
+    "description_used_as_supplement": false,
+    "palette_locked": null,
+    "reason": null
+  }
+}

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="en-US"
+ data-pptx-master="four_metric_rings_master" data-pptx-master-name="四环指标"
+ data-pptx-layout="four_metric_rings_main" data-pptx-layout-name="四环指标">
+<rect id="background" width="1280" height="720" fill="#F5EDE1" data-pptx-layer="master" data-pptx-editable="false"/>
+<text id="title" x="640" y="119" font-family="Georgia" font-size="52" fill="#2B3A55" text-anchor="middle" font-weight="700">{{TITLE}}</text>
+<line x1="64" y1="158" x2="1216" y2="158" stroke="#2B3A55" stroke-width="2"/>
+<line x1="64" y1="652" x2="1216" y2="652" stroke="#2B3A55" stroke-width="2"/>
+<line x1="640" y1="195" x2="640" y2="617" stroke="#DDCDB4" stroke-width="1"/>
+<line x1="80" y1="408" x2="1200" y2="408" stroke="#DDCDB4" stroke-width="1"/>
+<circle cx="180" cy="282" r="52" fill="none" stroke="#DDCDB4" stroke-width="10"/>
+<path d="M 180 230 A 52 52 0 1 1 132.95 304.14" fill="none" stroke="#C8443A" stroke-width="10"/>
+<text id="value_1" x="265" y="284" font-family="Georgia" font-size="48" fill="#2B3A55" text-anchor="start">{{VALUE_1}}</text>
+<text id="label_1" x="265" y="316" font-family="Arial" font-size="22" fill="#2B3A55" text-anchor="start" font-weight="700">{{LABEL_1}}</text>
+<text id="note_1" x="265" y="339" font-family="Arial" font-size="17" fill="#5E6678" text-anchor="start">{{NOTE_1}}</text>
+<circle cx="1100" cy="282" r="52" fill="none" stroke="#DDCDB4" stroke-width="10"/>
+<path d="M 1100 230 A 52 52 0 0 1 1125.05 327.57" fill="none" stroke="#C8443A" stroke-width="10"/>
+<text id="value_2" x="1015" y="284" font-family="Georgia" font-size="48" fill="#2B3A55" text-anchor="end">{{VALUE_2}}</text>
+<text id="label_2" x="1015" y="316" font-family="Arial" font-size="22" fill="#2B3A55" text-anchor="end" font-weight="700">{{LABEL_2}}</text>
+<text id="note_2" x="1015" y="339" font-family="Arial" font-size="17" fill="#5E6678" text-anchor="end">{{NOTE_2}}</text>
+<circle cx="180" cy="519" r="52" fill="none" stroke="#DDCDB4" stroke-width="10"/>
+<path d="M 180 467 A 52 52 0 1 1 157.86 566.05" fill="none" stroke="#C8443A" stroke-width="10"/>
+<text id="value_3" x="265" y="521" font-family="Georgia" font-size="48" fill="#2B3A55" text-anchor="start">{{VALUE_3}}</text>
+<text id="label_3" x="265" y="553" font-family="Arial" font-size="22" fill="#2B3A55" text-anchor="start" font-weight="700">{{LABEL_3}}</text>
+<text id="note_3" x="265" y="576" font-family="Arial" font-size="17" fill="#5E6678" text-anchor="start">{{NOTE_3}}</text>
+<circle cx="1100" cy="519" r="52" fill="none" stroke="#DDCDB4" stroke-width="10"/>
+<path d="M 1100 467 A 52 52 0 0 1 1150.37 531.93" fill="none" stroke="#C8443A" stroke-width="10"/>
+<text id="value_4" x="1015" y="521" font-family="Georgia" font-size="48" fill="#2B3A55" text-anchor="end">{{VALUE_4}}</text>
+<text id="label_4" x="1015" y="553" font-family="Arial" font-size="22" fill="#2B3A55" text-anchor="end" font-weight="700">{{LABEL_4}}</text>
+<text id="note_4" x="1015" y="576" font-family="Arial" font-size="17" fill="#5E6678" text-anchor="end">{{NOTE_4}}</text>
+</svg>

@@ -7,6 +7,21 @@
     "ppt-layout",
     "image-transform"
   ],
+  "tags": {
+    "mood": [
+      "romantic",
+      "restrained",
+      "warm"
+    ],
+    "scene": [
+      "fashion",
+      "editorial"
+    ],
+    "lightness": "light",
+    "contrast": "low",
+    "temperature": "warm",
+    "saturation": "balanced"
+  },
   "colors": [
     {
       "position": 1,
