@@ -1,0 +1,32 @@
+{
+  "id": "studio-fashion-portrait",
+  "name": "棚拍时装人像",
+  "use_when": "品牌人像、时装、美妆、人物介绍",
+  "composition": "竖幅 9:16；人物居中偏侧，纯色背景，留出顶部与侧面空间。",
+  "material": "硬光/柔光结合、皮肤质感真实、布料纹理清晰，轻微胶片颗粒。",
+  "identity": "保留人物五官、发型与体态；服装与配色可换。",
+  "text": "默认无字；需要时只加小字署名。",
+  "avoid": "过度磨皮、塑料感、杂乱背景、卡通化。",
+  "aspect": "9:16",
+  "slots": [
+    "人物",
+    "服装",
+    "背景色"
+  ],
+  "tags": [
+    "人像",
+    "棚拍",
+    "时装",
+    "商业"
+  ],
+  "prompt_language": "zh",
+  "prompt_assembly": "结合用户图片和当前用途改写风格说明，按需填充槽位，并遵守主体保留与文字要求。",
+  "source_prompt": "在用户肖像的衣着、姿态和身份约束内做棚拍风格转换。用单一方向的主光突出面部与织物，收敛背景，保持肤色有层次。",
+  "origin": "X @BubbleBrain · 2026-04-22 · https://t.co/JfSKdoNAMo",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "image-restyle",
+  "reference": "references/image_styles/studio-fashion-portrait/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "attribution": "BubbleBrain（https://t.co/JfSKdoNAMo）"
+}

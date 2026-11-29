@@ -1,0 +1,23 @@
+{
+  "id": "case-01-text-only",
+  "description": "纯文本可以单独触发配色决策，不要求先有图。",
+  "input": {
+    "mode": "image-layout",
+    "image": null,
+    "description": "温暖复古的编辑感，低对比",
+    "copy": null,
+    "explicit": null
+  },
+  "expect": {
+    "trigger": "text",
+    "palette_decision_allowed": true,
+    "keyword_text_contains": [
+      "温暖复古的编辑感"
+    ],
+    "keyword_text_excludes": [],
+    "copy_excluded": true,
+    "description_used_as_supplement": false,
+    "palette_locked": null,
+    "reason": null
+  }
+}

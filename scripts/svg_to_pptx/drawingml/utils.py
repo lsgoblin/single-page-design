@@ -2991,7 +2991,7 @@ def _is_compact_authored_preset_filter_target(elem: ET.Element) -> bool:
         or elem.get('data-pptx-part') is not None
     ):
         return False
-    from pptx_to_svg.preset_authoring import (  # Local to avoid layer coupling.
+    from pptx_shapes.preset_authoring import (  # Local to avoid layer coupling.
         authored_preset_encoding,
         validate_authored_preset_group,
     )

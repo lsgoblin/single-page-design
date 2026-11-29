@@ -7,6 +7,21 @@
     "ppt-layout",
     "image-transform"
   ],
+  "tags": {
+    "mood": [
+      "restrained",
+      "cool",
+      "premium"
+    ],
+    "scene": [
+      "business",
+      "tech"
+    ],
+    "lightness": "mixed",
+    "contrast": "high",
+    "temperature": "neutral",
+    "saturation": "muted"
+  },
   "colors": [
     {
       "position": 1,

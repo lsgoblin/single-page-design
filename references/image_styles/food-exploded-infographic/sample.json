@@ -1,0 +1,18 @@
+{
+  "template_id": "food-exploded-infographic",
+  "mode": "image-transform",
+  "template": "templates/image_styles/food-exploded-infographic/template.json",
+  "preview": "preview.png",
+  "preview_kind": "illustrated-style-guide",
+  "note": "本项目原创示意图，用于说明构图与视觉层次。来源字段记录风格参考出处。",
+  "source": {
+    "platform": "X",
+    "post_type": "文生图",
+    "author": "TechieBySA",
+    "url": "https://x.com/TechieBySA/status/2010305720764551520",
+    "published": "2026-01-11",
+    "collected": "2026-11-25",
+    "collection": "https://github.com/jau123/nanobanana-trending-prompts"
+  },
+  "attribution": "TechieBySA（https://x.com/TechieBySA/status/2010305720764551520）"
+}

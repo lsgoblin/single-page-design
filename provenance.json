@@ -3,7 +3,7 @@
   "derived_from": "PPT Simplify working copy, derived from PPT Master v6.7.2",
   "upstream_repository": "https://github.com/hugohe3/ppt-master",
   "extraction_date": "2026-11-11",
-  "runtime_policy": "Upstream Python dependencies and attribution gates retained verbatim. No external checkout required.",
+  "runtime_policy": "Only single-page export and gallery dependencies ship. Attribution and license checks remain active; source hashes below record the original extraction, including retired files. No external checkout required.",
   "adapted_files": {
     "templates/page_layouts/page_layouts_index.json": "Added mode, template root, and skill-relative reference/sample paths.",
     "scripts/config.py": "Relocated PPT runtime technical resources/rules; canonical page library and external projects supported.",
@@ -229,15 +229,16 @@
   },
   "image_style_library": {
     "date": "2026-11-12",
-    "origin": "User-approved prompt collection in drafts; prompts and original images crawled from X authors and two GitHub prompt repositories. NavXD served only as a search index and mirror, and every prompt was checked against the original post.",
+    "origin": "The 16 pre-existing styles were collected from public posts and prompt repositories. The 20 added styles credit their inspiration sources and use project-authored style descriptions and schematic previews.",
     "index": "templates/image_styles/image_styles_index.json",
     "guide": "workflows/image-transform.md",
-    "style_count": 16,
+    "style_count": 36,
     "source_image_count": 21,
     "source_records": "references/image_styles/<id>/sample.json",
-    "template_fields": "Each template.json keeps the distilled rules plus the verbatim source prompt and prompt_assembly notes.",
-    "runtime_policy": "Templates and JPEG previews are self-contained; previews are copies of the authors' posted images and are never used as generation input. drafts/ is not a runtime dependency.",
-    "attribution": "sample.json records platform, author, post URL and publish date for every style; redistribution beyond internal reference requires the original author's permission."
+    "template_fields": "Each template records application rules and assembly notes. For the 20 added styles, source_prompt contains a project-authored style description.",
+    "runtime_policy": "Local previews are style references. Generation uses the user's image.",
+    "attribution": "sample.json records the reference author, source link and available publication details. The 20 added styles retain reference credits and collection links. Existing source images and verbatim prompts require a separate redistribution check before shipping an installation package.",
+    "original_preview_count": 20
   },
   "typography_library": {
     "date": "2026-11-15",

@@ -90,6 +90,7 @@
           "id": "shoujin",
           "name": "瘦金体",
           "family": "瘦金体",
+          "title_only": true,
           "stack": "瘦金体, Source Han Serif SC, serif",
           "character": "锋芒锐利、提按明显",
           "use": "仅限主标题",
@@ -99,6 +100,7 @@
           "id": "lanting-xingshu",
           "name": "兰亭行书",
           "family": "兰亭行书",
+          "title_only": true,
           "stack": "兰亭行书, Source Han Serif SC, serif",
           "character": "行书流动、温润诗意",
           "use": "仅限短标题、一句文案",
@@ -290,7 +292,7 @@
     },
     {
       "id": "fallback",
-      "text": "缺字一律回退思源宋体，并在方案里注明哪几个字做了回退。"
+      "text": "未安装或缺字先按所选 stack 顺序查找；仍找不到时继续查找思源宋体的 stack。记录替代字符和最终缺字。"
     },
     {
       "id": "availability",

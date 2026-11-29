@@ -1,0 +1,31 @@
+{
+  "id": "gongbi-ink-painting",
+  "name": "工笔国风",
+  "use_when": "国风、文博、非遗、节气主题",
+  "composition": "横幅 16:9；主体居中或偏侧，留白与题款位置固定，不堆元素。",
+  "material": "绢本/宣纸底、矿物颜料、细线勾勒、淡墨晕染。",
+  "identity": "主体可换（花鸟、人物、器物），保留工笔造型与设色。",
+  "text": "默认无字；需要时只加短题，不加印章水印。",
+  "avoid": "写实照片、3D、厚涂油画、现代排版。",
+  "aspect": "16:9",
+  "slots": [
+    "主体",
+    "题款（可空）"
+  ],
+  "tags": [
+    "工笔",
+    "国风",
+    "绢本",
+    "插画"
+  ],
+  "prompt_language": "zh",
+  "prompt_assembly": "结合用户图片和当前用途改写风格说明，按需填充槽位，并遵守主体保留与文字要求。",
+  "source_prompt": "沿用户图像中的关键形态绘制细线，分层敷以浅色，让轮廓、叶脉或纹理可辨。留白从主体间的自然间隔展开，保留背景的纸面质感。",
+  "origin": "X @宝玉 · 2026-04-22 · https://t.co/9LMAC9R2Rv",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "image-restyle",
+  "reference": "references/image_styles/gongbi-ink-painting/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "attribution": "宝玉（https://t.co/9LMAC9R2Rv）"
+}

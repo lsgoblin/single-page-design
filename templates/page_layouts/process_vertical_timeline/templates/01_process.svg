@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="en-US"
+ data-pptx-master="process_vertical_timeline_master" data-pptx-master-name="竖向交替时间线"
+ data-pptx-layout="process_vertical_timeline_main" data-pptx-layout-name="竖向交替时间线">
+<rect id="background" width="1280" height="720" fill="#E9F1F6" data-pptx-layer="master" data-pptx-editable="false"/>
+<text id="title" x="80" y="105" font-family="Arial" font-size="52" fill="#182A45" text-anchor="start" font-weight="700">{{TITLE}}</text>
+<line x1="80" y1="144" x2="1200" y2="144" stroke="#C8D7E7" stroke-width="2"/>
+<line x1="640" y1="190" x2="640" y2="622" stroke="#C8D7E7" stroke-width="3"/>
+<line x1="560" y1="221" x2="615" y2="221" stroke="#C8D7E7" stroke-width="2"/>
+<circle cx="640" cy="221" r="22" fill="#3B56C2"/>
+<text id="step_0" x="640" y="227" font-family="Arial" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="700">{{STEP_0}}</text>
+<text id="title_0" x="535" y="221" font-family="Arial" font-size="27" fill="#182A45" text-anchor="end" font-weight="700">{{TITLE_0}}</text>
+<text id="detail_0" x="535" y="251" font-family="Arial" font-size="18" fill="#455976" text-anchor="end">{{DETAIL_0}}</text>
+<line x1="665" y1="313" x2="720" y2="313" stroke="#C8D7E7" stroke-width="2"/>
+<circle cx="640" cy="313" r="22" fill="#3B56C2"/>
+<text id="step_1" x="640" y="319" font-family="Arial" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="700">{{STEP_1}}</text>
+<text id="title_1" x="745" y="313" font-family="Arial" font-size="27" fill="#182A45" text-anchor="start" font-weight="700">{{TITLE_1}}</text>
+<text id="detail_1" x="745" y="343" font-family="Arial" font-size="18" fill="#455976" text-anchor="start">{{DETAIL_1}}</text>
+<line x1="560" y1="405" x2="615" y2="405" stroke="#C8D7E7" stroke-width="2"/>
+<circle cx="640" cy="405" r="22" fill="#3B56C2"/>
+<text id="step_2" x="640" y="411" font-family="Arial" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="700">{{STEP_2}}</text>
+<text id="title_2" x="535" y="405" font-family="Arial" font-size="27" fill="#182A45" text-anchor="end" font-weight="700">{{TITLE_2}}</text>
+<text id="detail_2" x="535" y="435" font-family="Arial" font-size="18" fill="#455976" text-anchor="end">{{DETAIL_2}}</text>
+<line x1="665" y1="497" x2="720" y2="497" stroke="#C8D7E7" stroke-width="2"/>
+<circle cx="640" cy="497" r="22" fill="#3B56C2"/>
+<text id="step_3" x="640" y="503" font-family="Arial" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="700">{{STEP_3}}</text>
+<text id="title_3" x="745" y="497" font-family="Arial" font-size="27" fill="#182A45" text-anchor="start" font-weight="700">{{TITLE_3}}</text>
+<text id="detail_3" x="745" y="527" font-family="Arial" font-size="18" fill="#455976" text-anchor="start">{{DETAIL_3}}</text>
+<line x1="560" y1="589" x2="615" y2="589" stroke="#C8D7E7" stroke-width="2"/>
+<circle cx="640" cy="589" r="22" fill="#3B56C2"/>
+<text id="step_4" x="640" y="595" font-family="Arial" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="700">{{STEP_4}}</text>
+<text id="title_4" x="535" y="589" font-family="Arial" font-size="27" fill="#182A45" text-anchor="end" font-weight="700">{{TITLE_4}}</text>
+<text id="detail_4" x="535" y="619" font-family="Arial" font-size="18" fill="#455976" text-anchor="end">{{DETAIL_4}}</text>
+</svg>

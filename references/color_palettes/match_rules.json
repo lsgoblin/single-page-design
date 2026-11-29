@@ -1,0 +1,115 @@
+{
+  "kind": "palette-match-rules",
+  "version": 1,
+  "updated": "2026-11-28",
+  "priority": [
+    "explicit",
+    "image",
+    "text",
+    "default"
+  ],
+  "triggers": {
+    "explicit": {
+      "fields": [
+        "explicit.palette",
+        "explicit.colors"
+      ],
+      "hard_override": true
+    },
+    "image": {
+      "fields": [
+        "image"
+      ]
+    },
+    "text": {
+      "fields": [
+        "description"
+      ],
+      "excluded_fields": [
+        "copy.title",
+        "copy.body",
+        "copy.meta"
+      ]
+    },
+    "default": {
+      "when": "image or description exists but no tag/color signal matches",
+      "requires_any_of": [
+        "image",
+        "description"
+      ]
+    }
+  },
+  "mixed_input": {
+    "description_role": "supplement",
+    "copy_role": "excluded_from_keywords",
+    "image_vs_text": "image_sets_base_palette_text_only_refines",
+    "explicit_vs_everything": "explicit_wins"
+  },
+  "explicit": {
+    "palette_id": "hard_override",
+    "colors": "hard_override",
+    "palette_over_colors": true,
+    "allow_contrast_replacement": false,
+    "missing_color_roles": "derive_neutral_only"
+  },
+  "scoring": {
+    "mode": "weighted_sum",
+    "weights": {
+      "tag": 0.6,
+      "lightness": 0.2,
+      "contrast": 0.15,
+      "saturation": 0.05
+    },
+    "max_candidates": 3,
+    "tie_break": "palette_id_asc",
+    "score_precision": 4,
+    "score_range": [
+      0,
+      1
+    ]
+  },
+  "thresholds": {
+    "source": "role_rules.json#/contrast"
+  },
+  "image_extraction": {
+    "algorithm": "rgb-grid-v1",
+    "max_side": 128,
+    "quantization_bits": 4,
+    "palette_size": 5,
+    "distance": "cie76",
+    "distance_precision": 4
+  },
+  "no_trigger": {
+    "status": "no_palette_trigger",
+    "reason": "copy_is_not_a_keyword_source",
+    "palette_decision_allowed": false
+  },
+  "default": {
+    "strategy": "mode_palette_then_compliant_palette_id",
+    "palettes_by_mode": {
+      "image-layout": "P07",
+      "image-transform": "P09",
+      "ppt-layout": "P03"
+    },
+    "reason": "no searchable color or description signal"
+  },
+  "determinism": {
+    "canonical_json": {
+      "sort_keys": true,
+      "ensure_ascii": false,
+      "separators": [
+        ",",
+        ":"
+      ],
+      "allow_nan": false
+    },
+    "rounding": "half_up",
+    "score_precision": 4,
+    "contrast_precision": 2,
+    "no_timestamps": true,
+    "no_absolute_paths_in_records": true,
+    "input_hash": "sha256 over canonical semantic input; image files are hashed by content, not by path",
+    "candidate_tie_break": "palette_id_asc",
+    "rule_order": "stable file order; never iterate over unordered sets"
+  }
+}

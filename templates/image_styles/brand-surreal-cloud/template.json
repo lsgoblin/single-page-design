@@ -1,0 +1,31 @@
+{
+  "id": "brand-surreal-cloud",
+  "name": "极简超现实品牌图",
+  "use_when": "品牌形象、概念广告、社媒封面",
+  "composition": "方形 1:1；大面积留白，单一物体构成品牌符号，品牌名极小压在底部。",
+  "material": "极简 3D/摄影混合、柔和渐变天空、干净阴影。",
+  "identity": "主体形态（云、石、纸船等）与品牌可换，保留「一个主体 + 大片留白」。",
+  "text": "品牌名小字，克制。",
+  "avoid": "多主体、复杂背景、促销文案。",
+  "aspect": "1:1",
+  "slots": [
+    "品牌名",
+    "主体形态"
+  ],
+  "tags": [
+    "品牌",
+    "极简",
+    "超现实",
+    "概念"
+  ],
+  "prompt_language": "zh",
+  "prompt_assembly": "结合用户图片和当前用途改写风格说明，按需填充槽位，并遵守主体保留与文字要求。",
+  "source_prompt": "从用户图像提炼一个易辨认的轮廓，将它转译成悬浮的柔质装置。让开阔背景包围主体，并用边缘光交代体积。品牌文字只在用户提供时使用。",
+  "origin": "X @AmirMushich · 2026-03-14 · https://x.com/AmirMushich/status/2032908105994961090",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "poster-layout",
+  "reference": "references/image_styles/brand-surreal-cloud/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "attribution": "AmirMushich（https://x.com/AmirMushich/status/2032908105994961090）"
+}

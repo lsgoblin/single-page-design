@@ -1,0 +1,12 @@
+{
+  "template_id": "process_vertical_timeline",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/process_vertical_timeline",
+  "preview": "preview.png",
+  "preview_kind": "powerpoint-render",
+  "note": "独立演示文案及数据；PowerPoint 实际渲染。",
+  "source": {
+    "reference_structure": "07_流程/02_五步时间线.jpg",
+    "asset_policy": "仅借鉴构图，版式几何为独立重绘。"
+  }
+}

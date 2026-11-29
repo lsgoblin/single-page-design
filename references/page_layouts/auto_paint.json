@@ -1,0 +1,57 @@
+{
+  "arc_perspective_cards": {
+    "requires_user_pictures": true,
+    "paint": {
+      "master-background": {"fill": "background"},
+      "card-1-preview-rim": {"stroke": "accent"},
+      "card-2-preview-rim": {"stroke": "accent"},
+      "card-3-preview-rim": {"stroke": "accent"},
+      "card-4-preview-rim": {"stroke": "accent"},
+      "card-5-preview-rim": {"stroke": "accent"}
+    },
+    "preserve_photo_ink": true
+  },
+  "city_wheel": {
+    "requires_user_pictures": true,
+    "paint": {
+      "master-background": {"fill": "background"},
+      "information-rule": {"stroke": "divider"}
+    },
+    "text_paint": "body_text",
+    "arc_slot": ["arc-letter-1", "arc-letter-2", "arc-letter-3", "arc-letter-4", "arc-letter-5", "arc-letter-6"]
+  },
+  "image_fade_profile": {
+    "paint": {
+      "master-background": {"fill": "background"},
+      "section-tab": {"fill": "accent"},
+      "section-tab-secondary": {"fill": "divider"},
+      "information-divider": {"stroke": "divider"}
+    },
+    "preserve_photo_ink": true
+  },
+  "single_big_number": {
+    "paint": {
+      "paper": {"fill": "background"},
+      "top-rule": {"stroke": "divider"},
+      "bottom-rule": {"stroke": "divider"},
+      "upper-curve": {"stroke": "accent"},
+      "lower-curve": {"stroke": "accent"}
+    },
+    "text_paint": "body_text"
+  },
+  "torn_paper_diagonal": {
+    "paint": {
+      "master-background": {"fill": "background"}
+    },
+    "text_paint": "body_text",
+    "photo_ink_check": true,
+    "fixed_images": ["upper-paper-carrier", "lower-paper-carrier"]
+  },
+  "type_foreground_cover": {
+    "paint": {
+      "master-background": {"fill": "background"},
+      "eyebrow-rule": {"stroke": "divider"}
+    },
+    "preserve_photo_ink": true
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "case-03-explicit-beats-image-and-text",
+  "description": "显式可合规色卡 P07 同时压过图片和描述；描述不再参与配色。",
+  "input": {
+    "mode": "image-layout",
+    "image": "warm-cover.jpg",
+    "description": "温暖、明亮、活泼",
+    "copy": null,
+    "explicit": {
+      "palette": "P07",
+      "colors": [],
+      "font": null,
+      "layout": "auto"
+    }
+  },
+  "expect": {
+    "trigger": "explicit",
+    "palette_decision_allowed": true,
+    "keyword_text_contains": [],
+    "keyword_text_excludes": [
+      "温暖"
+    ],
+    "copy_excluded": true,
+    "description_used_as_supplement": false,
+    "palette_locked": "P07",
+    "reason": null,
+    "palette_tags": {
+      "contrast": "high"
+    }
+  }
+}

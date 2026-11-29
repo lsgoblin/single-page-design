@@ -1,0 +1,12 @@
+{
+  "template_id": "quote_highlight_split",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/quote_highlight_split",
+  "preview": "preview.png",
+  "preview_kind": "powerpoint-render",
+  "note": "独立演示文案及数据；PowerPoint 实际渲染。",
+  "source": {
+    "reference_structure": "04_金句/03_手写大字页.jpg",
+    "asset_policy": "仅借鉴构图，版式几何为独立重绘。"
+  }
+}

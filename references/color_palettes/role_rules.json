@@ -1,0 +1,134 @@
+{
+  "kind": "palette-role-rules",
+  "version": 1,
+  "updated": "2026-11-28",
+  "roles": {
+    "order": [
+      "background",
+      "body_text",
+      "accent",
+      "divider",
+      "support"
+    ],
+    "required_for_ok": [
+      "background",
+      "body_text",
+      "accent",
+      "divider"
+    ],
+    "definitions": {
+      "background": {
+        "label_zh": "背景",
+        "usage": "画布或最大面积底色",
+        "prefer": "largest_area"
+      },
+      "body_text": {
+        "label_zh": "正文",
+        "usage": "正文与主要信息文字",
+        "contrast_to": "background"
+      },
+      "accent": {
+        "label_zh": "强调",
+        "usage": "强调色块、关键标记、重点线或少量文字",
+        "contrast_to": "background",
+        "hue_policy": "locked_to_source_color"
+      },
+      "divider": {
+        "label_zh": "线条",
+        "usage": "分隔线、边框、元数据线",
+        "contrast_to": "background"
+      },
+      "support": {
+        "label_zh": "辅助",
+        "usage": "第二强调色、图表系列或次级色块",
+        "contrast_to": "background"
+      }
+    }
+  },
+  "contrast": {
+    "body_text": 4.5,
+    "large_text": 3.0,
+    "accent_as_text": 4.5,
+    "accent_as_fill": 3.0,
+    "divider": 1.5,
+    "unit": "wcag22_ratio"
+  },
+  "assignment": {
+    "method": "deterministic_search",
+    "candidate_space": "distinct_palette_positions_with_neutral_text_or_line_fallback",
+    "constraints_first": true,
+    "cost_order": [
+      "derived_count",
+      "unused_count",
+      "lightness_mismatch",
+      "chroma_mismatch",
+      "body_contrast"
+    ],
+    "tie_break": "palette_color_order_asc"
+  },
+  "explicit_colors": {
+    "min": 1,
+    "max": 5,
+    "missing_roles": "derive_neutral_only",
+    "accent_hue": "must_come_from_explicit_colors",
+    "never_invent_hue": true
+  },
+  "derivation": {
+    "allowed_roles": [
+      "body_text",
+      "secondary_text",
+      "divider"
+    ],
+    "forbidden_roles": [
+      "background",
+      "accent",
+      "support"
+    ],
+    "neutral_only": true,
+    "methods": {
+      "mix_srgb": {
+        "formula": "round_half_up(a*(1-t) + b*t)",
+        "channels": [
+          "r",
+          "g",
+          "b"
+        ],
+        "clamp": [
+          0,
+          255
+        ],
+        "output": "#RRGGBB",
+        "t_range": [
+          0,
+          1
+        ]
+      }
+    },
+    "gray_fallback": {
+      "steps": 255,
+      "selection": "lowest_compliant_contrast",
+      "base": "#000000",
+      "toward": "#FFFFFF"
+    },
+    "record": [
+      "role",
+      "base",
+      "toward",
+      "t",
+      "formula",
+      "hex"
+    ]
+  },
+  "preserve": {
+    "palette_id": true,
+    "color_order": true,
+    "accent_hue": true,
+    "no_silent_swap": true
+  },
+  "failure": {
+    "status": "no_compliant_solution",
+    "message": "No role assignment satisfies the contrast thresholds without changing the palette or the accent hue.",
+    "exit_code": 1,
+    "no_partial_output": true
+  }
+}

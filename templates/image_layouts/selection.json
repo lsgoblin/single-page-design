@@ -1,0 +1,18 @@
+{
+  "wide_aspect": 1.25,
+  "dark_brightness": 0.38,
+  "busy_density": 0.24,
+  "short_title": 28,
+  "long_copy": 128,
+  "aliases": {
+    "编辑／档案式": "archive",
+    "编辑/档案式": "archive",
+    "编辑式": "archive",
+    "档案式": "archive",
+    "纵向诗式": "poem",
+    "全出血": "full-bleed",
+    "左图右文": "split",
+    "竖排": "vertical",
+    "环形": "ring"
+  }
+}

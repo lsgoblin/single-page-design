@@ -1,0 +1,32 @@
+{
+  "id": "product-cgi-hero",
+  "name": "CGI 巨型产品",
+  "use_when": "产品发布、品牌 campaign、户外广告",
+  "composition": "竖幅 4:5；巨型产品占据画面主体，人物/环境做尺度对比。",
+  "material": "高端 CGI、金属/玻璃/磨砂材质、体积光。",
+  "identity": "产品可换，保留巨物尺度与材质。",
+  "text": "品牌名 + 一句 slogan，位置固定。",
+  "avoid": "平铺电商图、卡通、杂乱背景。",
+  "aspect": "4:5",
+  "slots": [
+    "产品",
+    "品牌名",
+    "slogan"
+  ],
+  "tags": [
+    "CGI",
+    "产品",
+    "巨物",
+    "广告"
+  ],
+  "prompt_language": "zh",
+  "prompt_assembly": "结合用户图片和当前用途改写风格说明，按需填充槽位，并遵守主体保留与文字要求。",
+  "source_prompt": "保持用户给定的产品几何与材质，把背景收成一个简洁的摄影棚空间。明确主光、接地影和轮廓反光，让陈列台服务于主体。",
+  "origin": "X @AmirMushich · 2026-04-11 · https://x.com/AmirMushich/status/2043027627640799569",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "poster-layout",
+  "reference": "references/image_styles/product-cgi-hero/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "attribution": "AmirMushich（https://x.com/AmirMushich/status/2043027627640799569）"
+}

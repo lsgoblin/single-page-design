@@ -13,14 +13,11 @@ import base64
 import html
 import json
 import mimetypes
-import os
 import re
 import secrets
 import shutil
-import subprocess
 import sys
 import threading
-import time
 import uuid
 import webbrowser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -93,12 +90,13 @@ class Gallery:
         self.session.mkdir(parents=True, exist_ok=True)
         self.state_path = self.session / 'gallery_state.json'
         self.state = read_json(self.state_path) if self.state_path.exists() else {'selected': None, 'projects': []}
+        for project in self.state['projects']:
+            project.pop('latest_export', None)
         self.layouts = [dict(entry, id=key, kind='ppt-layout', name=layout_name(key, entry))
                         for key, entry in catalog().items()]
         self.palettes = palette_library()
         self.token = secrets.token_urlsafe(32)
         self.lock = threading.RLock()
-        self.jobs = {}
         if workspace:
             workspace = outside_skill(workspace)
             slide_source(workspace)
@@ -211,32 +209,6 @@ class Gallery:
             node.attrib.pop('{http://www.w3.org/1999/xlink}href', None)
         return ET.tostring(root, encoding='utf-8', xml_declaration=True)
 
-    def export(self, key):
-        project, workspace, _ = self.project(key)
-        job_id = uuid.uuid4().hex[:12]
-        output = workspace / 'exports' / f'single-page-{job_id}.pptx'
-        self.jobs[job_id] = dict(status='running', project=key)
-
-        def build():
-            try:
-                with self.lock:
-                    result = subprocess.run([sys.executable, '-X', 'utf8', str(SKILL / 'scripts/single_page.py'),
-                                             'export', str(workspace), '-o', str(output)],
-                                            cwd=workspace, env=dict(os.environ, PYTHONUTF8='1', PYTHONDONTWRITEBYTECODE='1'),
-                                            capture_output=True, text=True, encoding='utf-8', timeout=180)
-                    (workspace / 'export.log').write_text(result.stdout + result.stderr, encoding='utf-8')
-                    if result.returncode:
-                        lines = [line.strip() for line in (result.stdout + result.stderr).splitlines() if line.strip()]
-                        detail = lines[-1] if lines else '请检查作品素材或查看 export.log。'
-                        raise ValueError('导出未完成。' + detail)
-                    project['latest_export'] = output.name
-                    self.save()
-                    self.jobs[job_id].update(status='done', filename=output.name)
-            except (OSError, ValueError, subprocess.TimeoutExpired) as exc:
-                self.jobs[job_id].update(status='error', error=str(exc))
-        threading.Thread(target=build, daemon=True).start()
-        return dict(job=job_id)
-
 
 class Handler(BaseHTTPRequestHandler):
     def log_message(self, format, *args):
@@ -246,7 +218,7 @@ class Handler(BaseHTTPRequestHandler):
     def app(self):
         return self.server.app
 
-    def send(self, content, mime='application/json; charset=utf-8', status=200, download=None):
+    def send(self, content, mime='application/json; charset=utf-8', status=200):
         if not isinstance(content, bytes):
             content = json.dumps(content, ensure_ascii=False).encode('utf-8')
         self.send_response(status)
@@ -255,8 +227,6 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header('Cache-Control', 'no-store')
         self.send_header('X-Content-Type-Options', 'nosniff')
         self.send_header('Content-Security-Policy', "default-src 'self' data:; script-src 'self'; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'; object-src 'none'")
-        if download:
-            self.send_header('Content-Disposition', f'attachment; filename="{download}"')
         self.end_headers()
         self.wfile.write(content)
 
@@ -301,15 +271,6 @@ class Handler(BaseHTTPRequestHandler):
                 if path == '/api/preview':
                     with self.app.lock:
                         return self.send(self.app.svg(query['id'][0]), 'image/svg+xml')
-                if path == '/api/job':
-                    return self.send(self.app.jobs[query['id'][0]])
-                if path == '/api/download':
-                    project, workspace, _ = self.app.project(query['id'][0])
-                    name = project.get('latest_export', '')
-                    if not name or Path(name).name != name:
-                        raise ValueError('还没有可下载的导出文件。')
-                    return self.send((workspace / 'exports' / name).read_bytes(),
-                                     'application/vnd.openxmlformats-officedocument.presentationml.presentation', download=name)
             self.send({'error': '未找到该资源。'}, status=404)
         except PermissionError as exc:
             self.send({'error': str(exc)}, status=403)
@@ -358,8 +319,6 @@ class Handler(BaseHTTPRequestHandler):
                     self.app.save()
                     write_json(self.app.session / 'selection.json', {'selected': selected})
                     return self.send(selected)
-                if self.path == '/api/export':
-                    return self.send(self.app.export(data['project']))
             self.send({'error': '未找到该操作。'}, status=404)
         except PermissionError as exc:
             self.send({'error': str(exc)}, status=403)

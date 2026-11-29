@@ -1,0 +1,32 @@
+{
+  "id": "supermarket-pov-ad",
+  "name": "超市货架 POV",
+  "use_when": "快消品广告、社媒种草、电商详情",
+  "composition": "方形 1:1；手部特写举着产品，货架纵深虚化，视线引导到产品。",
+  "material": "写实摄影、货架灯光明亮、轻微手持晃动感。",
+  "identity": "产品与手可换，保留第一人称视角。",
+  "text": "默认无字；需要时加价格/卖点贴纸。",
+  "avoid": "影棚白底、3D、过度摆拍。",
+  "aspect": "1:1",
+  "slots": [
+    "产品",
+    "手部",
+    "货架背景"
+  ],
+  "tags": [
+    "POV",
+    "快消",
+    "广告",
+    "写实"
+  ],
+  "prompt_language": "zh",
+  "prompt_assembly": "结合用户图片和当前用途改写风格说明，按需填充槽位，并遵守主体保留与文字要求。",
+  "source_prompt": "使用用户图像的商品和卖场线索建立货架透视。让近处商品脱离重复背景，用连续光带和货架边线指引视线，避免凭空补营销信息。",
+  "origin": "X @oggii_0 · 2026-01-25 · https://x.com/oggii_0/status/2015451528929464593",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "poster-layout",
+  "reference": "references/image_styles/supermarket-pov-ad/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "attribution": "oggii_0（https://x.com/oggii_0/status/2015451528929464593）"
+}

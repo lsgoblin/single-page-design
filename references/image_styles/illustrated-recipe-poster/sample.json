@@ -1,0 +1,18 @@
+{
+  "template_id": "illustrated-recipe-poster",
+  "mode": "image-transform",
+  "template": "templates/image_styles/illustrated-recipe-poster/template.json",
+  "preview": "preview.png",
+  "preview_kind": "illustrated-style-guide",
+  "note": "本项目原创示意图，用于说明构图与视觉层次。来源字段记录风格参考出处。",
+  "source": {
+    "platform": "X",
+    "post_type": "文生图",
+    "author": "Ai Girllie",
+    "url": "https://t.co/S9ch8JM6Vk",
+    "published": "2026-04-22",
+    "collected": "2026-11-25",
+    "collection": "https://github.com/ToseaAI/awesome-gpt-image-2-prompts"
+  },
+  "attribution": "Ai Girllie（https://t.co/S9ch8JM6Vk）"
+}

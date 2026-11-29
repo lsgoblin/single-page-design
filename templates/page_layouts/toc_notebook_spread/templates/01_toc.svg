@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="en-US"
+ data-pptx-master="toc_notebook_spread_master" data-pptx-master-name="跨页手帐目录"
+ data-pptx-layout="toc_notebook_spread_main" data-pptx-layout-name="跨页手帐目录">
+<rect id="background" width="1280" height="720" fill="#E8F1DE" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect x="66" y="57" width="1148" height="609" fill="#A44842" rx="14"/>
+<rect x="83" y="69" width="552" height="581" fill="#FAF8EB" rx="9"/>
+<rect x="645" y="69" width="552" height="581" fill="#FAF8EB" rx="9"/>
+<line x1="640" y1="69" x2="640" y2="650" stroke="#A8BE99" stroke-width="3"/>
+<circle cx="622" cy="116" r="6" fill="#A8BE99"/>
+<circle cx="658" cy="116" r="6" fill="#A8BE99"/>
+<line x1="620" y1="116" x2="660" y2="116" stroke="#243F32" stroke-width="3"/>
+<circle cx="622" cy="164" r="6" fill="#A8BE99"/>
+<circle cx="658" cy="164" r="6" fill="#A8BE99"/>
+<line x1="620" y1="164" x2="660" y2="164" stroke="#243F32" stroke-width="3"/>
+<circle cx="622" cy="212" r="6" fill="#A8BE99"/>
+<circle cx="658" cy="212" r="6" fill="#A8BE99"/>
+<line x1="620" y1="212" x2="660" y2="212" stroke="#243F32" stroke-width="3"/>
+<circle cx="622" cy="260" r="6" fill="#A8BE99"/>
+<circle cx="658" cy="260" r="6" fill="#A8BE99"/>
+<line x1="620" y1="260" x2="660" y2="260" stroke="#243F32" stroke-width="3"/>
+<circle cx="622" cy="308" r="6" fill="#A8BE99"/>
+<circle cx="658" cy="308" r="6" fill="#A8BE99"/>
+<line x1="620" y1="308" x2="660" y2="308" stroke="#243F32" stroke-width="3"/>
+<circle cx="622" cy="356" r="6" fill="#A8BE99"/>
+<circle cx="658" cy="356" r="6" fill="#A8BE99"/>
+<line x1="620" y1="356" x2="660" y2="356" stroke="#243F32" stroke-width="3"/>
+<circle cx="622" cy="404" r="6" fill="#A8BE99"/>
+<circle cx="658" cy="404" r="6" fill="#A8BE99"/>
+<line x1="620" y1="404" x2="660" y2="404" stroke="#243F32" stroke-width="3"/>
+<circle cx="622" cy="452" r="6" fill="#A8BE99"/>
+<circle cx="658" cy="452" r="6" fill="#A8BE99"/>
+<line x1="620" y1="452" x2="660" y2="452" stroke="#243F32" stroke-width="3"/>
+<circle cx="622" cy="500" r="6" fill="#A8BE99"/>
+<circle cx="658" cy="500" r="6" fill="#A8BE99"/>
+<line x1="620" y1="500" x2="660" y2="500" stroke="#243F32" stroke-width="3"/>
+<circle cx="622" cy="548" r="6" fill="#A8BE99"/>
+<circle cx="658" cy="548" r="6" fill="#A8BE99"/>
+<line x1="620" y1="548" x2="660" y2="548" stroke="#243F32" stroke-width="3"/>
+<circle cx="622" cy="596" r="6" fill="#A8BE99"/>
+<circle cx="658" cy="596" r="6" fill="#A8BE99"/>
+<line x1="620" y1="596" x2="660" y2="596" stroke="#243F32" stroke-width="3"/>
+<text id="title" x="128" y="172" font-family="Georgia" font-size="52" fill="#243F32" text-anchor="start" font-weight="700">{{TITLE}}</text>
+<text id="opposite" x="706" y="172" font-family="Georgia" font-size="27" fill="#243F32" text-anchor="start" font-weight="700">{{OPPOSITE}}</text>
+<line x1="130" y1="201" x2="575" y2="201" stroke="#A8BE99" stroke-width="2"/>
+<line x1="705" y1="201" x2="1146" y2="201" stroke="#A8BE99" stroke-width="2"/>
+<rect x="131" y="252" width="49" height="28" fill="#A44842"/>
+<text id="index_0" x="156" y="273" font-family="Courier New" font-size="16" fill="#FAF8EB" text-anchor="middle" font-weight="700">{{INDEX_0}}</text>
+<text id="topic_0" x="131" y="327" font-family="Georgia" font-size="31" fill="#243F32" text-anchor="start" font-weight="700">{{TOPIC_0}}</text>
+<text id="note_0" x="131" y="364" font-family="Arial" font-size="20" fill="#4B6251" text-anchor="start">{{NOTE_0}}</text>
+<rect x="131" y="419" width="49" height="28" fill="#A44842"/>
+<text id="index_1" x="156" y="440" font-family="Courier New" font-size="16" fill="#FAF8EB" text-anchor="middle" font-weight="700">{{INDEX_1}}</text>
+<text id="topic_1" x="131" y="494" font-family="Georgia" font-size="31" fill="#243F32" text-anchor="start" font-weight="700">{{TOPIC_1}}</text>
+<text id="note_1" x="131" y="531" font-family="Arial" font-size="20" fill="#4B6251" text-anchor="start">{{NOTE_1}}</text>
+<rect x="706" y="252" width="49" height="28" fill="#A44842"/>
+<text id="index_2" x="731" y="273" font-family="Courier New" font-size="16" fill="#FAF8EB" text-anchor="middle" font-weight="700">{{INDEX_2}}</text>
+<text id="topic_2" x="706" y="327" font-family="Georgia" font-size="31" fill="#243F32" text-anchor="start" font-weight="700">{{TOPIC_2}}</text>
+<text id="note_2" x="706" y="364" font-family="Arial" font-size="20" fill="#4B6251" text-anchor="start">{{NOTE_2}}</text>
+<rect x="706" y="419" width="49" height="28" fill="#A44842"/>
+<text id="index_3" x="731" y="440" font-family="Courier New" font-size="16" fill="#FAF8EB" text-anchor="middle" font-weight="700">{{INDEX_3}}</text>
+<text id="topic_3" x="706" y="494" font-family="Georgia" font-size="31" fill="#243F32" text-anchor="start" font-weight="700">{{TOPIC_3}}</text>
+<text id="note_3" x="706" y="531" font-family="Arial" font-size="20" fill="#4B6251" text-anchor="start">{{NOTE_3}}</text>
+</svg>

@@ -1,0 +1,12 @@
+{
+  "template_id": "chapter_number_plate",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/chapter_number_plate",
+  "preview": "preview.png",
+  "preview_kind": "powerpoint-render",
+  "note": "独立演示文案及数据；PowerPoint 实际渲染。",
+  "source": {
+    "reference_structure": "03_章节/04_暗色编号章节页.jpg",
+    "asset_policy": "仅借鉴构图，版式几何为独立重绘。"
+  }
+}

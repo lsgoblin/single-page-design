@@ -1,0 +1,32 @@
+{
+  "id": "product-exploded",
+  "name": "产品爆炸拆解",
+  "use_when": "3C/硬件/工业产品说明",
+  "composition": "方形 1:1；产品居中炸开，零件沿轴向排列，背景纯白。",
+  "material": "高精度 3D 渲染、金属与塑料质感、细标注线。",
+  "identity": "产品可换，保留拆解轴向与零件顺序。",
+  "text": "可选零件标注。",
+  "avoid": "照片、手绘、暗背景。",
+  "aspect": "1:1",
+  "slots": [
+    "产品",
+    "零件",
+    "标注（可空）"
+  ],
+  "tags": [
+    "产品",
+    "爆炸图",
+    "3C",
+    "广告"
+  ],
+  "prompt_language": "zh",
+  "prompt_assembly": "结合用户图片和当前用途改写风格说明，按需填充槽位，并遵守主体保留与文字要求。",
+  "source_prompt": "从用户材料选出可以解释装配关系的部件，沿同一装配轴依次展开。统一视角与投影，必要说明使用用户提供的部件名称和术语。",
+  "origin": "X @azed_ai · 2026-01-11 · https://x.com/azed_ai/status/2010350005870276897",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "poster-layout",
+  "reference": "references/image_styles/product-exploded/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "attribution": "azed_ai（https://x.com/azed_ai/status/2010350005870276897）"
+}

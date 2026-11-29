@@ -1,0 +1,12 @@
+{
+  "template_id": "toc_quadrants",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/toc_quadrants",
+  "preview": "preview.png",
+  "preview_kind": "powerpoint-render",
+  "note": "独立演示文案及数据；PowerPoint 实际渲染。",
+  "source": {
+    "reference_structure": "02_目录/01_四宫格目录.jpg",
+    "asset_policy": "仅借鉴构图，版式几何为独立重绘。"
+  }
+}

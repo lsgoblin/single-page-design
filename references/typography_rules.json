@@ -1,0 +1,26 @@
+{
+  "default_group": "serif",
+  "category_groups": {
+    "photo": "sans",
+    "modern": "sans",
+    "illustration": "serif",
+    "paper": "serif"
+  },
+  "description_keywords": {
+    "paper": ["纸感", "纸质", "手工纸", "paper texture", "paper"],
+    "illustration": ["插画", "手绘", "水彩", "illustration", "hand drawn", "watercolor"],
+    "photo": ["照片", "摄影", "实拍", "photo", "photography"],
+    "modern": ["现代", "科技", "modern", "contemporary"]
+  },
+  "weak_keywords": ["弱一点", "弱对比", "weak contrast", "subtle hierarchy"],
+  "image": {
+    "sample_side": 96,
+    "min_opaque_pixels": 128,
+    "photo_min_unique_share": 0.25,
+    "photo_min_edge_share": 0.06,
+    "illustration_max_unique_share": 0.04,
+    "illustration_min_edge_share": 0.004,
+    "illustration_min_mean_chroma": 28,
+    "edge_delta": 18
+  }
+}

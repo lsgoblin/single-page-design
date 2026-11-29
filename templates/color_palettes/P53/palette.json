@@ -7,6 +7,21 @@
     "ppt-layout",
     "image-transform"
   ],
+  "tags": {
+    "mood": [
+      "retro",
+      "rich",
+      "warm"
+    ],
+    "scene": [
+      "editorial",
+      "art"
+    ],
+    "lightness": "mixed",
+    "contrast": "low",
+    "temperature": "warm",
+    "saturation": "balanced"
+  },
   "colors": [
     {
       "position": 1,

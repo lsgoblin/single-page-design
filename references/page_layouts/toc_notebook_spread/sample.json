@@ -1,0 +1,12 @@
+{
+  "template_id": "toc_notebook_spread",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/toc_notebook_spread",
+  "preview": "preview.png",
+  "preview_kind": "powerpoint-render",
+  "note": "独立演示文案及数据；PowerPoint 实际渲染。",
+  "source": {
+    "reference_structure": "02_目录/05_手帐跨页目录.jpg",
+    "asset_policy": "仅借鉴构图，版式几何为独立重绘。"
+  }
+}

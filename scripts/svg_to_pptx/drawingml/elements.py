@@ -31,7 +31,7 @@ from pptx_effects import (
     preserved_native_effect_xml,
 )
 from hyperlink_contract import svg_hyperlink_href
-from pptx_to_svg.preset_authoring import AUTHORING_ATTR, AUTHORING_VALUE
+from pptx_shapes.preset_authoring import AUTHORING_ATTR, AUTHORING_VALUE
 from resource_paths import (
     resolve_external_image_reference,
     svg_image_payload_error,
@@ -2196,7 +2196,8 @@ def _estimate_run_width_with_headroom(run: dict[str, Any]) -> float:
     segments = _run_script_segments(run)
     if not segments:
         return 0.0
-    faces = parse_font_family(str(run.get('font_family', '')))
+    family = str(run.get('font_family', ''))
+    faces = {'latin': family, 'ea': family} if run.get('_exact_font') and family else parse_font_family(family)
     serif_by_script = {
         False: _is_serif_face(faces['latin']),
         True: _is_serif_face(faces['ea']),
@@ -2957,6 +2958,8 @@ def _build_run_properties_xml(
     fs_px = run.get('font_size', 16)
     fstyle = run.get('font_style', '')
     ff = run.get('font_family', '')
+    if fixed_font_family is None and run.get('_exact_font') and ff:
+        fixed_font_family = str(ff)
     letter_spacing_px = float(run.get('letter_spacing', 0.0) or 0.0)
     baseline_shift = int(run.get('baseline_shift', 0) or 0)
     opacity = run.get('opacity')
@@ -3215,6 +3218,7 @@ def convert_text(elem: ET.Element, ctx: ConvertContext) -> ShapeResult | None:
         'font_weight': font_weight,
         'font_size': font_size,
         'font_family': font_family_str,
+        '_exact_font': elem.get('data-pptx-exact-font') == 'true',
         'font_style': font_style,
         'text_decoration': text_decoration,
         'letter_spacing': letter_spacing_px,

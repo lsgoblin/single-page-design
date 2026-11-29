@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "poem",
+  "name": "纵向诗式",
+  "canvas": [
+    900,
+    1200
+  ],
+  "safe": [
+    64,
+    60,
+    772,
+    1080
+  ],
+  "title_px": 82,
+  "min_px": {
+    "title": 44,
+    "body": 23,
+    "label": 19,
+    "footnote": 16
+  },
+  "line_height": 1.3,
+  "grid": {
+    "columns": 2,
+    "gutter": 24,
+    "gap": 12
+  },
+  "photo": {
+    "box": [
+      64,
+      104,
+      772,
+      492
+    ],
+    "fit": "contain",
+    "align": "center",
+    "bleed": false
+  },
+  "copy_box": [
+    64,
+    656,
+    772,
+    422
+  ],
+  "text_only_box": [
+    64,
+    254,
+    772,
+    824
+  ],
+  "footer": {
+    "box": [
+      64,
+      1100,
+      772,
+      40
+    ],
+    "gap": 20,
+    "page_width": 100
+  },
+  "scrim": null,
+  "slots": [
+    {
+      "field": "title",
+      "level": "title",
+      "align": "center",
+      "max_lines": 2
+    },
+    {
+      "field": "lead",
+      "level": "body",
+      "align": "center",
+      "max_lines": 3
+    },
+    {
+      "field": "body",
+      "level": "body",
+      "align": "center",
+      "max_lines": 7
+    },
+    {
+      "field": "meta",
+      "level": "label",
+      "align": "left",
+      "max_lines": 2
+    },
+    {
+      "field": "tags",
+      "level": "footnote",
+      "align": "left",
+      "max_lines": 1
+    },
+    {
+      "field": "page",
+      "level": "footnote",
+      "align": "right",
+      "max_lines": 1
+    }
+  ],
+  "overflow": "shrink-then-error",
+  "crop": "contain-unless-subject-box-fits"
+}

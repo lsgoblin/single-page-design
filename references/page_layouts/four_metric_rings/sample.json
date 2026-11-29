@@ -1,0 +1,12 @@
+{
+  "template_id": "four_metric_rings",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/four_metric_rings",
+  "preview": "preview.png",
+  "preview_kind": "powerpoint-render",
+  "note": "独立演示文案及数据；PowerPoint 实际渲染。",
+  "source": {
+    "reference_structure": "05_数据/02_四环百分比.jpg",
+    "asset_policy": "仅借鉴构图，版式几何为独立重绘。"
+  }
+}

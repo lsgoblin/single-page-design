@@ -7,7 +7,9 @@ from __future__ import annotations
 
 import json
 import re
+from collections import Counter
 from pathlib import Path
+from xml.etree import ElementTree as ET
 
 import pytest
 
@@ -17,7 +19,8 @@ STYLES_INDEX = REPO_ROOT / 'templates/image_styles/image_styles_index.json'
 PALETTES_INDEX = REPO_ROOT / 'templates/color_palettes/color_palettes_index.json'
 
 INDEX_FILES = [LAYOUTS_INDEX, STYLES_INDEX, PALETTES_INDEX]
-EXPECTED_COUNTS = {LAYOUTS_INDEX: 5, STYLES_INDEX: 16, PALETTES_INDEX: 56}
+EXPECTED_COUNTS = {LAYOUTS_INDEX: 27, STYLES_INDEX: 36, PALETTES_INDEX: 56}
+LAYOUT_CATEGORIES = ('cover', 'toc', 'chapter', 'quote', 'data', 'comparison', 'process', 'image_text', 'team')
 COLOR_PATTERN = re.compile(r'^#[0-9A-Fa-f]{6}$')
 
 
@@ -54,6 +57,27 @@ def test_index_paths_exist(index_path):
             if not (REPO_ROOT / relative).exists():
                 problems.append(f'{key}.{field} -> {relative} 不存在')
     assert not problems, '以下索引路径无效：\n' + '\n'.join(problems)
+
+
+def test_page_layout_categories_and_packages():
+    layouts = load_index(LAYOUTS_INDEX)
+    assert Counter(entry['category'] for entry in layouts.values()) == dict.fromkeys(LAYOUT_CATEGORIES, 3)
+    for layout, entry in layouts.items():
+        workspace = REPO_ROOT / entry['template']
+        sources = workspace / 'templates'
+        svg, = sources.glob('*.svg')
+        assert svg.stem == '01_' + entry['page_types'][0], layout
+        spec = (sources / 'design_spec.md').read_text(encoding='utf-8')
+        assert f'layout_id: {layout}\n' in spec, layout
+        for picture in ET.parse(svg).iter('{http://www.w3.org/2000/svg}image'):
+            href = picture.get('href') or picture.get('{http://www.w3.org/1999/xlink}href', '')
+            if not href.startswith('data:'):
+                asset = (sources / href).resolve()
+                assert workspace in asset.parents and asset.is_file(), (layout, href)
+        reference = REPO_ROOT / entry['reference']
+        sample = load_index(reference)
+        assert sample['template_id'] == layout
+        assert (reference.parent / sample['preview']).resolve() == (REPO_ROOT / entry['preview']).resolve()
 
 
 def test_image_style_ids_match_index():

@@ -1,0 +1,33 @@
+{
+  "id": "illustrated-recipe-poster",
+  "name": "手绘食谱海报",
+  "use_when": "餐饮、烘焙、食谱、生活方式内容",
+  "composition": "竖幅 2:3；主菜插画居中偏上，手写标题压顶，步骤与食材用小图标环绕，底部一条说明。",
+  "material": "水彩/彩铅手绘、米色纸底、轻微纸纹。",
+  "identity": "菜品可换，保留手绘质感与信息分区。",
+  "text": "标题 + 步骤短句 + 食材标签，英文或中文均可。",
+  "avoid": "照片、3D、密集表格、深色背景。",
+  "aspect": "2:3",
+  "slots": [
+    "菜品",
+    "标题",
+    "步骤",
+    "食材"
+  ],
+  "tags": [
+    "手绘",
+    "食谱",
+    "餐饮",
+    "海报"
+  ],
+  "prompt_language": "zh",
+  "prompt_assembly": "结合用户图片和当前用途改写风格说明，按需填充槽位，并遵守主体保留与文字要求。",
+  "source_prompt": "按用户提供的食材和步骤组织一张便于扫读的食谱。把成品画成主图，步骤用小图分隔，份量和操作说明由原始食谱决定。",
+  "origin": "X @Ai Girllie · 2026-04-22 · https://t.co/S9ch8JM6Vk",
+  "mode": "image-transform",
+  "input": "user-image-required",
+  "variant": "poster-layout",
+  "reference": "references/image_styles/illustrated-recipe-poster/sample.json",
+  "image_policy": "先查看用户输入图片，再按本模板改造；主体、空间关系与允许重绘范围按当前用户要求确定。",
+  "attribution": "Ai Girllie（https://t.co/S9ch8JM6Vk）"
+}

@@ -6751,7 +6751,7 @@ def create_pptx_with_native_svg(
             metadata; ``preserve`` reuses an imported source PPTX package;
             ``flat`` keeps generated content Slide-local and builds one clean
             project-owned Master/Blank-Layout shell.
-        use_layout_placeholder_frames: In structured template-review decks, size
+        use_layout_placeholder_frames: In structured output, size
             each Slide placeholder carrier to its reusable Layout bounds instead
             of the tight SVG content frame. Default off for generated decks.
         native_structure_contract: Validated source package contract for
@@ -8586,12 +8586,6 @@ def create_pptx_with_native_svg(
         if verbose:
             print()
             print(f"[Done] Saved: {output_path}")
-            if roundtrip_export:
-                from pptx_to_svg.notes_import import import_speaker_notes
-                from pptx_to_svg.ooxml_loader import OoxmlPackage
-
-                with OoxmlPackage(output_path) as package:
-                    print(f"  Speaker notes: {len(import_speaker_notes(package))} page(s)")
             for warning in permission_warnings:
                 print(f"  [warn] {warning}")
             if conversion_trace_path and conversion_trace is not None:
