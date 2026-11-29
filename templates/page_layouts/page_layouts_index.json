@@ -1,380 +1,380 @@
 {
-  "arc_perspective_cards": {
-    "summary": "弧形轨道透视卡片：五张圆角图片由左下向右上逐级缩小，右下留出徽章、主题名与短说明，形成空间延伸的目录页。",
-    "canvas_format": "ppt169",
-    "page_count": 1,
-    "page_types": [
-      "toc"
-    ],
-    "layout_scope": "page",
-    "preview": "references/page_layouts/arc_perspective_cards/preview.png",
-    "mode": "ppt-layout",
-    "template": "templates/page_layouts/arc_perspective_cards",
-    "reference": "references/page_layouts/arc_perspective_cards/sample.json",
-    "category": "toc"
-  },
-  "city_wheel": {
-    "summary": "转盘式图文展示：左下画外圆心组织四象限图片圆环，沿外弧逐字排布大标题，右侧固定主题与两组数据；连续状态通过90度旋转和平滑转场切换。",
+  "artifact_showcase": {
+    "summary": "竖向进度、左文、主卡和右缘预告构成展项详情。",
     "canvas_format": "ppt169",
     "page_count": 1,
     "page_types": [
       "content"
     ],
     "layout_scope": "page",
-    "preview": "references/page_layouts/city_wheel/preview.png",
+    "preview": "references/page_layouts/artifact_showcase/preview.png",
     "mode": "ppt-layout",
-    "template": "templates/page_layouts/city_wheel",
-    "reference": "references/page_layouts/city_wheel/sample.json",
+    "template": "templates/page_layouts/artifact_showcase",
+    "reference": "references/page_layouts/artifact_showcase/sample.json",
     "category": "image_text"
   },
-  "image_fade_profile": {
-    "summary": "图文渐隐信息页：右侧大图通过横向及底部遮罩融入信息区，左侧四项信息与下方说明独立编辑。",
+  "scenic_ring_carousel": {
+    "summary": "左侧超宽分瓣圆环叠合河曲，景名和说明在右。",
     "canvas_format": "ppt169",
     "page_count": 1,
     "page_types": [
       "content"
     ],
     "layout_scope": "page",
-    "preview": "references/page_layouts/image_fade_profile/preview.png",
+    "preview": "references/page_layouts/scenic_ring_carousel/preview.png",
     "mode": "ppt-layout",
-    "template": "templates/page_layouts/image_fade_profile",
-    "reference": "references/page_layouts/image_fade_profile/sample.json",
+    "template": "templates/page_layouts/scenic_ring_carousel",
+    "reference": "references/page_layouts/scenic_ring_carousel/sample.json",
     "category": "image_text"
   },
-  "torn_paper_diagonal": {
-    "summary": "双纸层斜向开窗：左上标题与右下短说明分别位于独立撕纸上，中央斜向通道露出可替换场景。",
+  "cuisine_ring_carousel": {
+    "summary": "独立椭圆餐盘围合左侧两行标题，右上突出当前菜系说明。",
     "canvas_format": "ppt169",
     "page_count": 1,
     "page_types": [
       "content"
     ],
     "layout_scope": "page",
-    "preview": "references/page_layouts/torn_paper_diagonal/preview.png",
+    "preview": "references/page_layouts/cuisine_ring_carousel/preview.png",
     "mode": "ppt-layout",
-    "template": "templates/page_layouts/torn_paper_diagonal",
-    "reference": "references/page_layouts/torn_paper_diagonal/sample.json",
+    "template": "templates/page_layouts/cuisine_ring_carousel",
+    "reference": "references/page_layouts/cuisine_ring_carousel/sample.json",
     "category": "image_text"
   },
-  "single_big_number": {
-    "summary": "单一大数字数据页：中央一个可编辑指标、一行说明，两端细线与对角弧线框住留白。",
+  "sliding_translucent_panel": {
+    "summary": "右侧金字塔保持完整，左侧 15 阶半透明条带承托双语标题和两段说明。",
     "canvas_format": "ppt169",
     "page_count": 1,
     "page_types": [
-      "data"
+      "content"
     ],
     "layout_scope": "page",
-    "preview": "references/page_layouts/single_big_number/preview.png",
+    "preview": "references/page_layouts/sliding_translucent_panel/preview.png",
     "mode": "ppt-layout",
-    "template": "templates/page_layouts/single_big_number",
-    "reference": "references/page_layouts/single_big_number/sample.json",
-    "category": "data"
+    "template": "templates/page_layouts/sliding_translucent_panel",
+    "reference": "references/page_layouts/sliding_translucent_panel/sample.json",
+    "category": "image_text"
   },
-  "type_foreground_cover": {
-    "summary": "大字与前景穿插封面：成对背景和透明前景夹住可编辑标题，利用遮挡建立空间层次。",
+  "chevron_landscape": {
+    "summary": "四道全高暗纹 V 形落在右半画面，左侧承载短题和居中文案。",
     "canvas_format": "ppt169",
     "page_count": 1,
     "page_types": [
-      "cover"
+      "content"
     ],
     "layout_scope": "page",
-    "preview": "references/page_layouts/type_foreground_cover/preview.png",
+    "preview": "references/page_layouts/chevron_landscape/preview.png",
     "mode": "ppt-layout",
-    "template": "templates/page_layouts/type_foreground_cover",
-    "reference": "references/page_layouts/type_foreground_cover/sample.json",
-    "category": "cover"
+    "template": "templates/page_layouts/chevron_landscape",
+    "reference": "references/page_layouts/chevron_landscape/sample.json",
+    "category": "image_text"
   },
-  "four_metric_rings": {
-    "summary": "四环指标：四枚圆环在两列两行中独立编码百分比，外侧图形、内侧注解。",
+  "floating_myth_panels": {
+    "summary": "五张横幅圆角图自中央向两翼退叠，标题在上、短说明在下。",
     "canvas_format": "ppt169",
     "page_count": 1,
     "page_types": [
-      "data"
+      "content"
     ],
     "layout_scope": "page",
-    "preview": "references/page_layouts/four_metric_rings/preview.png",
+    "preview": "references/page_layouts/floating_myth_panels/preview.png",
     "mode": "ppt-layout",
-    "template": "templates/page_layouts/four_metric_rings",
-    "reference": "references/page_layouts/four_metric_rings/sample.json",
-    "category": "data"
+    "template": "templates/page_layouts/floating_myth_panels",
+    "reference": "references/page_layouts/floating_myth_panels/sample.json",
+    "category": "image_text"
   },
-  "kpi_dashboard": {
-    "summary": "KPI 看板：左侧明细表，右侧三个核心指标和一张共享时间轴的趋势图。",
-    "canvas_format": "ppt169",
-    "page_count": 1,
-    "page_types": [
-      "data"
-    ],
-    "layout_scope": "page",
-    "preview": "references/page_layouts/kpi_dashboard/preview.png",
-    "mode": "ppt-layout",
-    "template": "templates/page_layouts/kpi_dashboard",
-    "reference": "references/page_layouts/kpi_dashboard/sample.json",
-    "category": "data"
-  },
-  "chapter_centered": {
-    "summary": "大编号、章节标题与一行导语在中轴依次排列，一页只承担一次转场。",
-    "canvas_format": "ppt169",
-    "page_count": 1,
-    "page_types": [
-      "chapter"
-    ],
-    "layout_scope": "page",
-    "preview": "references/page_layouts/chapter_centered/preview.png",
-    "mode": "ppt-layout",
-    "template": "templates/page_layouts/chapter_centered",
-    "reference": "references/page_layouts/chapter_centered/sample.json",
-    "category": "chapter"
-  },
-  "quote_centered": {
-    "summary": "居中多行引文、分隔线与署名，适合需要来源的长句。",
-    "canvas_format": "ppt169",
-    "page_count": 1,
-    "page_types": [
-      "quote"
-    ],
-    "layout_scope": "page",
-    "preview": "references/page_layouts/quote_centered/preview.png",
-    "mode": "ppt-layout",
-    "template": "templates/page_layouts/quote_centered",
-    "reference": "references/page_layouts/quote_centered/sample.json",
-    "category": "quote"
-  },
-  "comparison_matrix": {
-    "summary": "矩阵逐行对齐比较维度，突出不同选项间的同项差异。",
-    "canvas_format": "ppt169",
-    "page_count": 1,
-    "page_types": [
-      "comparison"
-    ],
-    "layout_scope": "page",
-    "preview": "references/page_layouts/comparison_matrix/preview.png",
-    "mode": "ppt-layout",
-    "template": "templates/page_layouts/comparison_matrix",
-    "reference": "references/page_layouts/comparison_matrix/sample.json",
-    "category": "comparison"
-  },
-  "process_gantt": {
-    "summary": "左列任务配顶端时间轴，条带在同一尺度上表达先后与重叠。",
-    "canvas_format": "ppt169",
-    "page_count": 1,
-    "page_types": [
-      "process"
-    ],
-    "layout_scope": "page",
-    "preview": "references/page_layouts/process_gantt/preview.png",
-    "mode": "ppt-layout",
-    "template": "templates/page_layouts/process_gantt",
-    "reference": "references/page_layouts/process_gantt/sample.json",
-    "category": "process"
-  },
-  "team_org_chart": {
-    "summary": "从左到右展开负责人、两条职能线及四个分支岗位。",
-    "canvas_format": "ppt169",
-    "page_count": 1,
-    "page_types": [
-      "team"
-    ],
-    "layout_scope": "page",
-    "preview": "references/page_layouts/team_org_chart/preview.png",
-    "mode": "ppt-layout",
-    "template": "templates/page_layouts/team_org_chart",
-    "reference": "references/page_layouts/team_org_chart/sample.json",
-    "category": "team"
-  },
-  "cover_serif_frame": {
-    "summary": "衬线主标题居中配细边框，副题和机构标签保持克制。",
+  "glass_path_cover": {
+    "summary": "六片半透明斜玻璃覆在极光上，两行独立大字错落排布。",
     "canvas_format": "ppt169",
     "page_count": 1,
     "page_types": [
       "cover"
     ],
     "layout_scope": "page",
-    "preview": "references/page_layouts/cover_serif_frame/preview.png",
+    "preview": "references/page_layouts/glass_path_cover/preview.png",
     "mode": "ppt-layout",
-    "template": "templates/page_layouts/cover_serif_frame",
-    "reference": "references/page_layouts/cover_serif_frame/sample.json",
+    "template": "templates/page_layouts/glass_path_cover",
+    "reference": "references/page_layouts/glass_path_cover/sample.json",
     "category": "cover"
   },
-  "cover_geometric_offset": {
-    "summary": "左侧几何标志配右侧两行标题，页眉与页脚提供次要信息。",
+  "split_landscape_cover": {
+    "summary": "斜折接缝分开满幅海景，字组叠在接缝两侧。",
     "canvas_format": "ppt169",
     "page_count": 1,
     "page_types": [
       "cover"
     ],
     "layout_scope": "page",
-    "preview": "references/page_layouts/cover_geometric_offset/preview.png",
+    "preview": "references/page_layouts/split_landscape_cover/preview.png",
     "mode": "ppt-layout",
-    "template": "templates/page_layouts/cover_geometric_offset",
-    "reference": "references/page_layouts/cover_geometric_offset/sample.json",
+    "template": "templates/page_layouts/split_landscape_cover",
+    "reference": "references/page_layouts/split_landscape_cover/sample.json",
     "category": "cover"
   },
-  "toc_quadrants": {
-    "summary": "四组编号、主题和说明对齐成 2×2，适合四段并重的叙事。",
+  "ocean_thanks_video": {
+    "summary": "俯瞰海浪铺满画布，THANKS 以独立大字与浪线叠合。",
+    "canvas_format": "ppt169",
+    "page_count": 1,
+    "page_types": [
+      "closing"
+    ],
+    "layout_scope": "page",
+    "preview": "references/page_layouts/ocean_thanks_video/preview.png",
+    "mode": "ppt-layout",
+    "template": "templates/page_layouts/ocean_thanks_video",
+    "reference": "references/page_layouts/ocean_thanks_video/sample.json",
+    "category": "closing"
+  },
+  "floating_photo_lanes": {
+    "summary": "十五张斜向图片分三条队列，右下保留四列竖文及署名。",
+    "canvas_format": "ppt169",
+    "page_count": 1,
+    "page_types": [
+      "content"
+    ],
+    "layout_scope": "page",
+    "preview": "references/page_layouts/floating_photo_lanes/preview.png",
+    "mode": "ppt-layout",
+    "template": "templates/page_layouts/floating_photo_lanes",
+    "reference": "references/page_layouts/floating_photo_lanes/sample.json",
+    "category": "image_text"
+  },
+  "perspective_tile_grid": {
+    "summary": "左侧 5×5 透景方格切出连续星球图，右侧排双语说明。",
+    "canvas_format": "ppt169",
+    "page_count": 1,
+    "page_types": [
+      "content"
+    ],
+    "layout_scope": "page",
+    "preview": "references/page_layouts/perspective_tile_grid/preview.png",
+    "mode": "ppt-layout",
+    "template": "templates/page_layouts/perspective_tile_grid",
+    "reference": "references/page_layouts/perspective_tile_grid/sample.json",
+    "category": "image_text"
+  },
+  "arc_schedule": {
+    "summary": "深蓝云景上沿白色弧线标出五个月份，左侧圆章对应右侧详情。",
     "canvas_format": "ppt169",
     "page_count": 1,
     "page_types": [
       "toc"
     ],
     "layout_scope": "page",
-    "preview": "references/page_layouts/toc_quadrants/preview.png",
+    "preview": "references/page_layouts/arc_schedule/preview.png",
     "mode": "ppt-layout",
-    "template": "templates/page_layouts/toc_quadrants",
-    "reference": "references/page_layouts/toc_quadrants/sample.json",
+    "template": "templates/page_layouts/arc_schedule",
+    "reference": "references/page_layouts/arc_schedule/sample.json",
     "category": "toc"
   },
-  "toc_notebook_spread": {
-    "summary": "中央书脊拆分书册两页，左侧列主题、右侧列执行内容。",
+  "rotating_teardrops": {
+    "summary": "左文与右侧巨大泪滴透景并列，交叠曲线延伸至页外。",
+    "canvas_format": "ppt169",
+    "page_count": 1,
+    "page_types": [
+      "content"
+    ],
+    "layout_scope": "page",
+    "preview": "references/page_layouts/rotating_teardrops/preview.png",
+    "mode": "ppt-layout",
+    "template": "templates/page_layouts/rotating_teardrops",
+    "reference": "references/page_layouts/rotating_teardrops/sample.json",
+    "category": "image_text"
+  },
+  "nested_rotating_circles": {
+    "summary": "故宫全景暗层之上开出三重同心圆，右侧聚焦屋脊，左侧保留图文。",
+    "canvas_format": "ppt169",
+    "page_count": 1,
+    "page_types": [
+      "content"
+    ],
+    "layout_scope": "page",
+    "preview": "references/page_layouts/nested_rotating_circles/preview.png",
+    "mode": "ppt-layout",
+    "template": "templates/page_layouts/nested_rotating_circles",
+    "reference": "references/page_layouts/nested_rotating_circles/sample.json",
+    "category": "image_text"
+  },
+  "irregular_unfolding_cover": {
+    "summary": "暖色海岸上覆六片不规则折面，以八个错落字与蓝色副题为焦点。",
+    "canvas_format": "ppt169",
+    "page_count": 1,
+    "page_types": [
+      "cover"
+    ],
+    "layout_scope": "page",
+    "preview": "references/page_layouts/irregular_unfolding_cover/preview.png",
+    "mode": "ppt-layout",
+    "template": "templates/page_layouts/irregular_unfolding_cover",
+    "reference": "references/page_layouts/irregular_unfolding_cover/sample.json",
+    "category": "cover"
+  },
+  "industrial_gear_rotation": {
+    "summary": "巨大齿轮从左下画外切入，右侧保留淡底字、蓝章、标题和说明。",
+    "canvas_format": "ppt169",
+    "page_count": 1,
+    "page_types": [
+      "content"
+    ],
+    "layout_scope": "page",
+    "preview": "references/page_layouts/industrial_gear_rotation/preview.png",
+    "mode": "ppt-layout",
+    "template": "templates/page_layouts/industrial_gear_rotation",
+    "reference": "references/page_layouts/industrial_gear_rotation/sample.json",
+    "category": "image_text"
+  },
+  "quarter_circle_roller": {
+    "summary": "巨大四分之一圆从右下切入，强调宫殿局部，左侧放景点资料。",
+    "canvas_format": "ppt169",
+    "page_count": 1,
+    "page_types": [
+      "content"
+    ],
+    "layout_scope": "page",
+    "preview": "references/page_layouts/quarter_circle_roller/preview.png",
+    "mode": "ppt-layout",
+    "template": "templates/page_layouts/quarter_circle_roller",
+    "reference": "references/page_layouts/quarter_circle_roller/sample.json",
+    "category": "image_text"
+  },
+  "expanding_photo_bubbles": {
+    "summary": "双栏图文下围五枚气泡，最右圆景放大并进入右栏留出的空间。",
+    "canvas_format": "ppt169",
+    "page_count": 1,
+    "page_types": [
+      "content"
+    ],
+    "layout_scope": "page",
+    "preview": "references/page_layouts/expanding_photo_bubbles/preview.png",
+    "mode": "ppt-layout",
+    "template": "templates/page_layouts/expanding_photo_bubbles",
+    "reference": "references/page_layouts/expanding_photo_bubbles/sample.json",
+    "category": "image_text"
+  },
+  "fan_portrait_pan": {
+    "summary": "暗色群像上以斜柄团扇投出左侧人像，右侧保留标题和章节说明。",
+    "canvas_format": "ppt169",
+    "page_count": 1,
+    "page_types": [
+      "content"
+    ],
+    "layout_scope": "page",
+    "preview": "references/page_layouts/fan_portrait_pan/preview.png",
+    "mode": "ppt-layout",
+    "template": "templates/page_layouts/fan_portrait_pan",
+    "reference": "references/page_layouts/fan_portrait_pan/sample.json",
+    "category": "image_text"
+  },
+  "rotating_pinwheel_agenda": {
+    "summary": "左侧五点进度线与右侧八片风车相对，当前编号置于白色圆芯。",
     "canvas_format": "ppt169",
     "page_count": 1,
     "page_types": [
       "toc"
     ],
     "layout_scope": "page",
-    "preview": "references/page_layouts/toc_notebook_spread/preview.png",
+    "preview": "references/page_layouts/rotating_pinwheel_agenda/preview.png",
     "mode": "ppt-layout",
-    "template": "templates/page_layouts/toc_notebook_spread",
-    "reference": "references/page_layouts/toc_notebook_spread/sample.json",
+    "template": "templates/page_layouts/rotating_pinwheel_agenda",
+    "reference": "references/page_layouts/rotating_pinwheel_agenda/sample.json",
     "category": "toc"
   },
-  "chapter_left_index": {
-    "summary": "章节号固定在左上，引导读者进入左对齐的双行标题。",
+  "cut_open_youth_cover": {
+    "summary": "开阔草场上方散排三字标题，七字第二行贴近地平线。",
     "canvas_format": "ppt169",
     "page_count": 1,
     "page_types": [
-      "chapter"
+      "cover"
     ],
     "layout_scope": "page",
-    "preview": "references/page_layouts/chapter_left_index/preview.png",
+    "preview": "references/page_layouts/cut_open_youth_cover/preview.png",
     "mode": "ppt-layout",
-    "template": "templates/page_layouts/chapter_left_index",
-    "reference": "references/page_layouts/chapter_left_index/sample.json",
-    "category": "chapter"
+    "template": "templates/page_layouts/cut_open_youth_cover",
+    "reference": "references/page_layouts/cut_open_youth_cover/sample.json",
+    "category": "cover"
   },
-  "chapter_number_plate": {
-    "summary": "深色底托浅纸，独立编号牌横跨纸张边缘，标题与导语置于右栏。",
+  "falling_maple_video": {
+    "summary": "暗色海景、枫叶自由形状、两行原生题字和红印组成静态封面。",
     "canvas_format": "ppt169",
     "page_count": 1,
     "page_types": [
-      "chapter"
+      "cover"
     ],
     "layout_scope": "page",
-    "preview": "references/page_layouts/chapter_number_plate/preview.png",
+    "preview": "references/page_layouts/falling_maple_video/preview.png",
     "mode": "ppt-layout",
-    "template": "templates/page_layouts/chapter_number_plate",
-    "reference": "references/page_layouts/chapter_number_plate/sample.json",
-    "category": "chapter"
+    "template": "templates/page_layouts/falling_maple_video",
+    "reference": "references/page_layouts/falling_maple_video/sample.json",
+    "category": "cover"
   },
-  "quote_highlight_split": {
-    "summary": "两行超大口号配首行高亮块，右下用原创几何构成平衡画面。",
+  "rotating_radial_menu": {
+    "summary": "五个海蓝半透明扇区围着底部双圆展开，随弧排布编号和双语标签。",
     "canvas_format": "ppt169",
     "page_count": 1,
     "page_types": [
-      "quote"
+      "toc"
     ],
     "layout_scope": "page",
-    "preview": "references/page_layouts/quote_highlight_split/preview.png",
+    "preview": "references/page_layouts/rotating_radial_menu/preview.png",
     "mode": "ppt-layout",
-    "template": "templates/page_layouts/quote_highlight_split",
-    "reference": "references/page_layouts/quote_highlight_split/sample.json",
-    "category": "quote"
+    "template": "templates/page_layouts/rotating_radial_menu",
+    "reference": "references/page_layouts/rotating_radial_menu/sample.json",
+    "category": "toc"
   },
-  "quote_notebook_note": {
-    "summary": "左侧装订、左齐引文与独立右下便签，区分原话与来源信息。",
+  "converging_photo_field": {
+    "summary": "星空四边各有四张独立照片，按大小梯度朝画布中心靠拢。",
     "canvas_format": "ppt169",
     "page_count": 1,
     "page_types": [
-      "quote"
+      "content"
     ],
     "layout_scope": "page",
-    "preview": "references/page_layouts/quote_notebook_note/preview.png",
+    "preview": "references/page_layouts/converging_photo_field/preview.png",
     "mode": "ppt-layout",
-    "template": "templates/page_layouts/quote_notebook_note",
-    "reference": "references/page_layouts/quote_notebook_note/sample.json",
-    "category": "quote"
+    "template": "templates/page_layouts/converging_photo_field",
+    "reference": "references/page_layouts/converging_photo_field/sample.json",
+    "category": "image_text"
   },
-  "comparison_two_lanes": {
-    "summary": "并排两栏分别说明两个方案，中央沟槽用中线标定对应关系。",
+  "forced_perspective_cover": {
+    "summary": "暖色风景、下沿透视平台与前景群像叠出纵深，上部散排三组标题。",
     "canvas_format": "ppt169",
     "page_count": 1,
     "page_types": [
-      "comparison"
+      "cover"
     ],
     "layout_scope": "page",
-    "preview": "references/page_layouts/comparison_two_lanes/preview.png",
+    "preview": "references/page_layouts/forced_perspective_cover/preview.png",
     "mode": "ppt-layout",
-    "template": "templates/page_layouts/comparison_two_lanes",
-    "reference": "references/page_layouts/comparison_two_lanes/sample.json",
-    "category": "comparison"
+    "template": "templates/page_layouts/forced_perspective_cover",
+    "reference": "references/page_layouts/forced_perspective_cover/sample.json",
+    "category": "cover"
   },
-  "comparison_swot": {
-    "summary": "十字对照四组主题，中心字母提示先内外、再正负的阅读关系。",
+  "counter_rotating_hexagons": {
+    "summary": "左侧双层圆角六边形保留白边与亮窗，右侧编号和双行标题独立编辑。",
     "canvas_format": "ppt169",
     "page_count": 1,
     "page_types": [
-      "comparison"
+      "content"
     ],
     "layout_scope": "page",
-    "preview": "references/page_layouts/comparison_swot/preview.png",
+    "preview": "references/page_layouts/counter_rotating_hexagons/preview.png",
     "mode": "ppt-layout",
-    "template": "templates/page_layouts/comparison_swot",
-    "reference": "references/page_layouts/comparison_swot/sample.json",
-    "category": "comparison"
+    "template": "templates/page_layouts/counter_rotating_hexagons",
+    "reference": "references/page_layouts/counter_rotating_hexagons/sample.json",
+    "category": "image_text"
   },
-  "process_vertical_timeline": {
-    "summary": "中心纵轴串联五个阶段，节点说明左右交替，突出跨屏仍连续的读序。",
+  "assembling_name_cloud": {
+    "summary": "浅绿底上的 18 个独立姓名构成大小错落的中心文字云。",
     "canvas_format": "ppt169",
     "page_count": 1,
     "page_types": [
-      "process"
+      "content"
     ],
     "layout_scope": "page",
-    "preview": "references/page_layouts/process_vertical_timeline/preview.png",
+    "preview": "references/page_layouts/assembling_name_cloud/preview.png",
     "mode": "ppt-layout",
-    "template": "templates/page_layouts/process_vertical_timeline",
-    "reference": "references/page_layouts/process_vertical_timeline/sample.json",
-    "category": "process"
-  },
-  "process_year_milestones": {
-    "summary": "年份标签沿水平时间轴排开，节点要点上下交错。",
-    "canvas_format": "ppt169",
-    "page_count": 1,
-    "page_types": [
-      "process"
-    ],
-    "layout_scope": "page",
-    "preview": "references/page_layouts/process_year_milestones/preview.png",
-    "mode": "ppt-layout",
-    "template": "templates/page_layouts/process_year_milestones",
-    "reference": "references/page_layouts/process_year_milestones/sample.json",
-    "category": "process"
-  },
-  "team_duo_editorial": {
-    "summary": "两张正方形人像沿对角布置，姓名、岗位和说明贴近自己的肖像。",
-    "canvas_format": "ppt169",
-    "page_count": 1,
-    "page_types": [
-      "team"
-    ],
-    "layout_scope": "page",
-    "preview": "references/page_layouts/team_duo_editorial/preview.png",
-    "mode": "ppt-layout",
-    "template": "templates/page_layouts/team_duo_editorial",
-    "reference": "references/page_layouts/team_duo_editorial/sample.json",
-    "category": "team"
-  },
-  "team_review_grid": {
-    "summary": "五条署名短评用上三下二的栅格呈现，评级点只作一层提示。",
-    "canvas_format": "ppt169",
-    "page_count": 1,
-    "page_types": [
-      "team"
-    ],
-    "layout_scope": "page",
-    "preview": "references/page_layouts/team_review_grid/preview.png",
-    "mode": "ppt-layout",
-    "template": "templates/page_layouts/team_review_grid",
-    "reference": "references/page_layouts/team_review_grid/sample.json",
-    "category": "team"
+    "template": "templates/page_layouts/assembling_name_cloud",
+    "reference": "references/page_layouts/assembling_name_cloud/sample.json",
+    "category": "people"
   }
 }

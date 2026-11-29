@@ -1,0 +1,29 @@
+{
+  "template_id": "falling_maple_video",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/falling_maple_video",
+  "preview": "preview.png",
+  "preview_kind": "svg-render",
+  "note": "原稿第 1 页，取 6.75 秒后标题入场阶段的静态示意，保留淡叶形和海景照。 原预览为黑底；海滩视频、落叶曲线路径、800% 放大及逐字浮现需要源媒体和时间轴。",
+  "copy": {
+    "TITLE_1_1": "弄",
+    "TITLE_1_2": "潮",
+    "TITLE_1_3": "如",
+    "TITLE_1_4": "歌",
+    "TITLE_2_1": "破",
+    "TITLE_2_2": "浪",
+    "TITLE_2_3": "前",
+    "TITLE_2_4": "行",
+    "SUBTITLE": "沿海协作年度回顾",
+    "SUBTITLE_EN": "COASTAL COLLABORATION IN REVIEW"
+  },
+  "picture_slots": {
+    "scene": "全幅场景"
+  },
+  "source": {
+    "type": "user-provided layout specifications",
+    "specification": "Distillation/22_falling_maple_video/README.md",
+    "comparison_preview": "Distillation/22_falling_maple_video/preview.png",
+    "original_pptx_name": "22_枫叶旋转飘落动态ppt创意效果《弄潮如歌 破浪前行》.pptx"
+  }
+}

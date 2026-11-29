@@ -1,0 +1,27 @@
+{
+  "template_id": "floating_myth_panels",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/floating_myth_panels",
+  "preview": "preview.png",
+  "preview_kind": "svg-render",
+  "note": "原稿第 2 页，中央图为第二个神话主题。 开场揭幕、五图重排和说明换位依赖页间动画。",
+  "copy": {
+    "TITLE": "中国古代神话",
+    "BODY_1": "黄帝的故事在不同文献中各有流传。",
+    "BODY_2": "人物与山川、战事与祭礼，共同组成这些故事的想象。"
+  },
+  "picture_slots": {
+    "scene": "全幅场景",
+    "far-left": "按画面位置替换",
+    "far-right": "按画面位置替换",
+    "near-left": "按画面位置替换",
+    "near-right": "按画面位置替换",
+    "main-panel": "按画面位置替换"
+  },
+  "source": {
+    "type": "user-provided layout specifications",
+    "specification": "Distillation/06_floating_myth_panels/README.md",
+    "comparison_preview": "Distillation/06_floating_myth_panels/preview.png",
+    "original_pptx_name": "06_立体悬浮平滑切换 《中国神话故事》.pptx"
+  }
+}

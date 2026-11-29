@@ -31,22 +31,22 @@
 
 ```text
 python scripts/single_page.py list
-python scripts/single_page.py init single_big_number <包外工作区>
+python scripts/single_page.py init ocean_thanks_video <包外工作区>
 python scripts/single_page.py export <包外工作区> -o <包外路径>/page.pptx
 ```
 
-导出只接受一个写完的 SVG；`--force` 允许覆盖已有 PPTX 与 PNG。保留当前 SVG 和本地素材，以便修改后重导。
+导出只接受一个写完的 SVG。`--force` 允许覆盖已有 PPTX 与 PNG。版式目录更新后，符合单页结构契约的已有工作区仍可直接导出。
 
 ## 从设计输入生成整页
 
-`compose` 从已注册模板制作一页，再调用同一个 `export`。把以下内容保存为 `request.json`：
+`compose` 支持目录中的 27 套版式，再调用同一个 `export`。以下示例使用致谢页，将请求和自己的 `coast.jpg` 放在同一目录。
 
 ```json
 {
-  "template": "single_big_number",
-  "description": "温暖复古的编辑感",
-  "copy": {"METRIC": "28", "CAPTION": "实际发布数量"},
-  "explicit": {"palette": "P07"}
+  "template": "ocean_thanks_video",
+  "copy": {"TITLE": "CHEERS"},
+  "pictures": {"scene": "coast.jpg"},
+  "explicit": {"palette": "P07", "font": "Arial"}
 }
 ```
 
@@ -54,11 +54,9 @@ python scripts/single_page.py export <包外工作区> -o <包外路径>/page.pp
 python scripts/single_page.py compose request.json <包外新目录>
 ```
 
-- `template` 是注册 ID；若用户允许代选，省略它并设 `allow_template_selection: true`，只在已审核模板内按完整文案槽匹配。显式 ID 优先，不换卡、不换模板。
-- `copy` 按 SVG 的 `{{SLOT}}` 键提供短单行文案，缺项或超出固定槽时停止。转盘模板还需 `ARC_TITLE`：六个大写拉丁字母，保留现有六个原生字框。不要从 `description` 填造文案。
-- `image` 是可选的可读参考图，为版式判断和设计决策提供证据，默认不放到页上。用 `pictures` 按 SVG 的图片元素 ID 显式替换图片；路径相对请求文件。结构性纸层不自动替换。未替换的样例素材会列在记录中，不视为用户原图。
-- `arc_perspective_cards` 与 `city_wheel` 的 `compose` 要求用 `pictures` 提供全部图片槽的自有或已授权图片。可交付源工作区只包含这些替换图片，版式库中的内部样张素材留在参考库中。
+- `template` 是注册 ID。允许代选时可设 `allow_template_selection: true`，通过完整文案槽唯一匹配。多个版式拥有同组槽位时，命令会列出候选供选择。
+- `copy` 按 SVG 的 `{{SLOT}}` 键提供单行文案。各套 `sample.json` 有示例值。纯照片汇聚版式 `converging_photo_field` 使用 `"copy": {}`。
+- `image` 是可选的参考图，用于配色和字体决策。`pictures` 按 SVG 图片 ID 替换图片，路径相对请求文件。用同一张图替换底景及对应透景槽可保持对位。配置会记录替换图片及保留的占位素材。
+- `artifact_showcase` 与 `cuisine_ring_carousel` 的自动成页需要提供所有图片槽。可用 `init` 复制原型和占位图，查看各槽裁切。
 - `explicit.palette` 或 `explicit.colors` 锁定色卡或 HEX；`explicit.font` 锁定字族或字阶映射。自动配色遵循 `显式 > 图片 > 描述 > 默认`；没有配色输入时沿用模板。照片和渐变封面的部分原有文字色保留，以免改变叠图和渐隐效果。
 - 输出包含一页 `page.pptx`、同源 `page.png`、可重编的 `source/` 和带版式理由、配色、实际字体回退与原生对象清单的 `decision.json`。输出目录不得已存在；不合规或渲染失败不会发布整包。PNG 是源 SVG 渲染；PowerPoint 到另一台机器可能使用替代字体。
-
-自动范围：原五个基准 `arc_perspective_cards`、`city_wheel`、`image_fade_profile`、`torn_paper_diagonal`、`type_foreground_cover`，以及 `single_big_number`。其余注册模板仍使用 `init` 后手工排页并 `export`。

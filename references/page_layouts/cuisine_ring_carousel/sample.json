@@ -1,0 +1,34 @@
+{
+  "template_id": "cuisine_ring_carousel",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/cuisine_ring_carousel",
+  "preview": "preview.png",
+  "preview_kind": "svg-render",
+  "note": "原稿第 3 页，川菜卡推至左环右上。 八盘换位和正文滚动依赖第 2–10 页的平滑切换。",
+  "copy": {
+    "RING_TITLE_1": "八大",
+    "RING_TITLE_2": "菜系",
+    "TITLE": "川菜",
+    "BODY_1": "讲究一菜一格，百菜百味。",
+    "BODY_2": "辣椒、花椒与豆瓣同入锅，",
+    "BODY_3": "以复合调味煨出绵长余香。",
+    "BODY_4": "麻辣之外，也有清鲜与回甜。"
+  },
+  "picture_slots": {
+    "scene": "全幅场景",
+    "dish-01": "按画面位置替换",
+    "dish-02": "按画面位置替换",
+    "dish-03": "按画面位置替换",
+    "dish-04": "按画面位置替换",
+    "dish-05": "按画面位置替换",
+    "dish-06": "按画面位置替换",
+    "dish-07": "按画面位置替换",
+    "dish-08": "按画面位置替换"
+  },
+  "source": {
+    "type": "user-provided layout specifications",
+    "specification": "Distillation/03_cuisine_ring_carousel/README.md",
+    "comparison_preview": "Distillation/03_cuisine_ring_carousel/preview.png",
+    "original_pptx_name": "03_八大菜系轮播.pptx"
+  }
+}

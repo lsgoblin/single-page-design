@@ -1,57 +1,477 @@
 {
-  "arc_perspective_cards": {
-    "requires_user_pictures": true,
+  "artifact_showcase": {
     "paint": {
-      "master-background": {"fill": "background"},
-      "card-1-preview-rim": {"stroke": "accent"},
-      "card-2-preview-rim": {"stroke": "accent"},
-      "card-3-preview-rim": {"stroke": "accent"},
-      "card-4-preview-rim": {"stroke": "accent"},
-      "card-5-preview-rim": {"stroke": "accent"}
+      "background": {
+        "fill": "background"
+      },
+      "paint-2": {
+        "stroke": "divider"
+      },
+      "paint-3": {
+        "fill": "accent"
+      }
     },
-    "preserve_photo_ink": true
+    "requires_user_pictures": true
   },
-  "city_wheel": {
-    "requires_user_pictures": true,
+  "scenic_ring_carousel": {
     "paint": {
-      "master-background": {"fill": "background"},
-      "information-rule": {"stroke": "divider"}
+      "background": {
+        "fill": "background"
+      },
+      "paint-2": {
+        "stroke": "divider"
+      },
+      "paint-3": {
+        "stroke": "divider"
+      },
+      "paint-4": {
+        "stroke": "divider"
+      }
+    }
+  },
+  "cuisine_ring_carousel": {
+    "paint": {
+      "background": {
+        "fill": "background"
+      },
+      "paint-2": {
+        "stroke": "accent"
+      }
+    },
+    "requires_user_pictures": true
+  },
+  "sliding_translucent_panel": {
+    "paint": {
+      "background": {
+        "fill": "background"
+      },
+      "paint-2": {
+        "fill": "accent"
+      }
+    }
+  },
+  "chevron_landscape": {
+    "paint": {
+      "background": {
+        "fill": "background"
+      },
+      "paint-2": {
+        "fill": "divider"
+      }
+    }
+  },
+  "floating_myth_panels": {
+    "paint": {
+      "background": {
+        "fill": "background"
+      }
     },
     "text_paint": "body_text",
-    "arc_slot": ["arc-letter-1", "arc-letter-2", "arc-letter-3", "arc-letter-4", "arc-letter-5", "arc-letter-6"]
+    "photo_ink_check": true
   },
-  "image_fade_profile": {
+  "glass_path_cover": {
     "paint": {
-      "master-background": {"fill": "background"},
-      "section-tab": {"fill": "accent"},
-      "section-tab-secondary": {"fill": "divider"},
-      "information-divider": {"stroke": "divider"}
-    },
-    "preserve_photo_ink": true
+      "background": {
+        "fill": "background"
+      },
+      "paint-2": {
+        "fill": "accent"
+      }
+    }
   },
-  "single_big_number": {
+  "split_landscape_cover": {
     "paint": {
-      "paper": {"fill": "background"},
-      "top-rule": {"stroke": "divider"},
-      "bottom-rule": {"stroke": "divider"},
-      "upper-curve": {"stroke": "accent"},
-      "lower-curve": {"stroke": "accent"}
-    },
-    "text_paint": "body_text"
+      "background": {
+        "fill": "background"
+      },
+      "paint-2": {
+        "fill": "accent"
+      }
+    }
   },
-  "torn_paper_diagonal": {
+  "ocean_thanks_video": {
     "paint": {
-      "master-background": {"fill": "background"}
-    },
-    "text_paint": "body_text",
-    "photo_ink_check": true,
-    "fixed_images": ["upper-paper-carrier", "lower-paper-carrier"]
+      "background": {
+        "fill": "background"
+      },
+      "paint-2": {
+        "stroke": "divider"
+      }
+    }
   },
-  "type_foreground_cover": {
+  "floating_photo_lanes": {
     "paint": {
-      "master-background": {"fill": "background"},
-      "eyebrow-rule": {"stroke": "divider"}
-    },
-    "preserve_photo_ink": true
+      "background": {
+        "fill": "background"
+      },
+      "paint-2": {
+        "stroke": "divider"
+      },
+      "paint-3": {
+        "stroke": "divider"
+      },
+      "paint-4": {
+        "stroke": "divider"
+      },
+      "paint-5": {
+        "stroke": "divider"
+      },
+      "paint-6": {
+        "stroke": "divider"
+      },
+      "paint-7": {
+        "stroke": "divider"
+      },
+      "paint-8": {
+        "stroke": "divider"
+      },
+      "paint-9": {
+        "stroke": "divider"
+      },
+      "paint-10": {
+        "stroke": "divider"
+      },
+      "paint-11": {
+        "stroke": "divider"
+      },
+      "paint-12": {
+        "stroke": "divider"
+      },
+      "paint-13": {
+        "stroke": "divider"
+      },
+      "paint-14": {
+        "stroke": "divider"
+      },
+      "paint-15": {
+        "stroke": "divider"
+      },
+      "paint-16": {
+        "stroke": "divider"
+      }
+    }
+  },
+  "perspective_tile_grid": {
+    "paint": {
+      "background": {
+        "fill": "background"
+      },
+      "paint-2": {
+        "fill": "accent"
+      },
+      "tag": {
+        "fill": "background"
+      }
+    }
+  },
+  "arc_schedule": {
+    "paint": {
+      "background": {
+        "fill": "background"
+      },
+      "paint-2": {
+        "fill": "accent"
+      },
+      "paint-3": {
+        "fill": "accent"
+      },
+      "tag": {
+        "fill": "background"
+      }
+    }
+  },
+  "rotating_teardrops": {
+    "paint": {
+      "background": {
+        "fill": "background"
+      },
+      "paint-2": {
+        "fill": "accent"
+      },
+      "tag": {
+        "fill": "background"
+      }
+    }
+  },
+  "nested_rotating_circles": {
+    "paint": {
+      "background": {
+        "fill": "background"
+      },
+      "paint-2": {
+        "fill": "accent"
+      },
+      "tag": {
+        "fill": "background"
+      }
+    }
+  },
+  "irregular_unfolding_cover": {
+    "paint": {
+      "background": {
+        "fill": "background"
+      },
+      "paint-2": {
+        "fill": "accent"
+      },
+      "subtitle": {
+        "fill": "background"
+      }
+    }
+  },
+  "industrial_gear_rotation": {
+    "paint": {
+      "background": {
+        "fill": "background"
+      },
+      "paint-2": {
+        "fill": "accent"
+      },
+      "kicker": {
+        "fill": "background"
+      }
+    }
+  },
+  "quarter_circle_roller": {
+    "paint": {
+      "background": {
+        "fill": "background"
+      },
+      "paint-2": {
+        "fill": "accent"
+      },
+      "tag": {
+        "fill": "background"
+      }
+    }
+  },
+  "expanding_photo_bubbles": {
+    "paint": {
+      "background": {
+        "fill": "background"
+      },
+      "paint-2": {
+        "fill": "accent"
+      },
+      "kicker": {
+        "fill": "background"
+      }
+    }
+  },
+  "fan_portrait_pan": {
+    "paint": {
+      "background": {
+        "fill": "background"
+      },
+      "paint-2": {
+        "fill": "accent"
+      },
+      "tag": {
+        "fill": "background"
+      }
+    }
+  },
+  "rotating_pinwheel_agenda": {
+    "paint": {
+      "background": {
+        "fill": "background"
+      },
+      "paint-2": {
+        "stroke": "divider"
+      },
+      "paint-3": {
+        "fill": "accent"
+      },
+      "paint-4": {
+        "stroke": "divider"
+      }
+    }
+  },
+  "cut_open_youth_cover": {
+    "paint": {
+      "background": {
+        "fill": "background"
+      },
+      "field-tint": {
+        "stop-color": "accent"
+      }
+    }
+  },
+  "falling_maple_video": {
+    "paint": {
+      "background": {
+        "fill": "background"
+      },
+      "paint-2": {
+        "fill": "accent"
+      }
+    }
+  },
+  "rotating_radial_menu": {
+    "paint": {
+      "background": {
+        "fill": "background"
+      },
+      "sector-tint-1": {
+        "stop-color": "accent"
+      },
+      "sector-tint-2": {
+        "stop-color": "accent"
+      },
+      "sector-tint-3": {
+        "stop-color": "accent"
+      },
+      "sector-tint-4": {
+        "stop-color": "accent"
+      },
+      "sector-tint-5": {
+        "stop-color": "accent"
+      }
+    }
+  },
+  "converging_photo_field": {
+    "paint": {
+      "background": {
+        "fill": "background"
+      },
+      "paint-2": {
+        "stroke": "divider"
+      },
+      "paint-3": {
+        "stroke": "divider"
+      },
+      "paint-4": {
+        "stroke": "divider"
+      },
+      "paint-5": {
+        "stroke": "divider"
+      },
+      "paint-6": {
+        "stroke": "divider"
+      },
+      "paint-7": {
+        "stroke": "divider"
+      },
+      "paint-8": {
+        "stroke": "divider"
+      },
+      "paint-9": {
+        "stroke": "divider"
+      },
+      "paint-10": {
+        "stroke": "divider"
+      },
+      "paint-11": {
+        "stroke": "divider"
+      },
+      "paint-12": {
+        "stroke": "divider"
+      },
+      "paint-13": {
+        "stroke": "divider"
+      },
+      "paint-14": {
+        "stroke": "divider"
+      },
+      "paint-15": {
+        "stroke": "divider"
+      },
+      "paint-16": {
+        "stroke": "divider"
+      },
+      "paint-17": {
+        "stroke": "divider"
+      }
+    }
+  },
+  "forced_perspective_cover": {
+    "paint": {
+      "background": {
+        "fill": "background"
+      },
+      "paint-2": {
+        "stroke": "divider"
+      },
+      "paint-3": {
+        "fill": "accent"
+      },
+      "badge": {
+        "fill": "background"
+      }
+    }
+  },
+  "counter_rotating_hexagons": {
+    "paint": {
+      "background": {
+        "fill": "background"
+      },
+      "paint-2": {
+        "fill": "accent"
+      },
+      "step": {
+        "fill": "background"
+      }
+    }
+  },
+  "assembling_name_cloud": {
+    "paint": {
+      "background": {
+        "fill": "background"
+      },
+      "name-01": {
+        "fill": "body_text"
+      },
+      "name-02": {
+        "fill": "body_text"
+      },
+      "name-03": {
+        "fill": "body_text"
+      },
+      "name-04": {
+        "fill": "body_text"
+      },
+      "name-05": {
+        "fill": "body_text"
+      },
+      "name-06": {
+        "fill": "body_text"
+      },
+      "name-07": {
+        "fill": "body_text"
+      },
+      "name-08": {
+        "fill": "body_text"
+      },
+      "name-09": {
+        "fill": "body_text"
+      },
+      "name-10": {
+        "fill": "body_text"
+      },
+      "name-11": {
+        "fill": "body_text"
+      },
+      "name-12": {
+        "fill": "body_text"
+      },
+      "name-13": {
+        "fill": "body_text"
+      },
+      "name-14": {
+        "fill": "body_text"
+      },
+      "name-15": {
+        "fill": "body_text"
+      },
+      "name-16": {
+        "fill": "body_text"
+      },
+      "name-17": {
+        "fill": "body_text"
+      },
+      "name-18": {
+        "fill": "body_text"
+      }
+    }
   }
 }

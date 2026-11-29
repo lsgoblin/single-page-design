@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-master="fan_portrait_pan_master" data-pptx-master-name="团扇透景与人物图文平移" data-pptx-layout="fan_portrait_pan_main" data-pptx-layout-name="团扇透景与人物图文平移">
+  <defs>
+    <clipPath id="clip-fan-window" clipPathUnits="userSpaceOnUse">
+      <path d="M 235 286 C 157 264 160 162 191 117 C 221 74 290 60 333 90 C 394 129 398 204 372 248 C 347 287 301 302 267 294 L 207 394 Q 190 404 189 392 Z" />
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="1280" height="720" id="background" fill="#101C2D" data-pptx-layer="master" data-pptx-editable="false" />
+  <image id="scene" x="0" y="0" width="1280" height="720" href="../images/portrait-00.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="0" y="0" width="1280" height="720" fill="#000000" fill-opacity="0.83" />
+  <image id="fan-window" x="0" y="0" width="1280" height="720" href="../images/portrait-00.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-fan-window)" />
+  <path d="M 235 286 C 157 264 160 162 191 117 C 221 74 290 60 333 90 C 394 129 398 204 372 248 C 347 287 301 302 267 294 L 207 394 Q 190 404 189 392 Z" fill="none" stroke="#FFD6ED" stroke-width="4" stroke-opacity="0.95" />
+  <text id="kicker" x="540" y="174" font-size="29" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="540 145 600 36.54" data-text-level="label">{{KICKER}}</text>
+  <text id="title" x="540" y="225" font-size="46" font-family="Microsoft YaHei" font-weight="700" fill="#72C8FF" text-anchor="start" data-pptx-bounds="540 179 600 57.96" data-text-level="title">{{TITLE}}</text>
+  <text id="subtitle" x="540" y="260" font-size="24" font-family="Arial" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="540 236 600 30.24" data-text-level="label">{{SUBTITLE}}</text>
+  <text id="body-1" x="540" y="316" font-size="22" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="540 294 600 27.72">{{BODY_1}}</text>
+  <text id="body-2" x="540" y="347" font-size="22" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="540 325 600 27.72">{{BODY_2}}</text>
+  <text id="body-3" x="540" y="378" font-size="22" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="540 356 600 27.72">{{BODY_3}}</text>
+  <text id="body-4" x="540" y="409" font-size="22" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="540 387 600 27.72">{{BODY_4}}</text>
+  <rect x="540" y="476" width="170" height="43" rx="18.92" fill="#157CB9" id="paint-2" />
+  <text id="tag" x="625" y="506.1" font-size="20" font-family="Arial" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="547 486.1 156 25.2">{{TAG}}</text>
+</svg>

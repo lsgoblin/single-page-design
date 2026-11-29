@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-master="scenic_ring_carousel_master" data-pptx-master-name="山水圆环轮播" data-pptx-layout="scenic_ring_carousel_main" data-pptx-layout-name="山水圆环轮播">
+  <defs>
+    <linearGradient id="right-shade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#172A19" stop-opacity="0" />
+      <stop offset="46%" stop-color="#172A19" stop-opacity="0.63" />
+      <stop offset="100%" stop-color="#142419" stop-opacity="0.72" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1280" height="720" id="background" fill="#101C2D" data-pptx-layer="master" data-pptx-editable="false" />
+  <image id="scene" x="0" y="0" width="1280" height="720" href="../images/grass-00.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="0" y="0" width="1280" height="720" fill="#000000" fill-opacity="0.3" />
+  <rect x="595" y="0" width="685" height="720" fill="url(#right-shade)" />
+  <path d="M 0 16 C 286 152 341 556 0 720 L 392 720 C 654 517 668 215 434 0 L 0 0 Z" fill="#2B4918" fill-opacity="0.28" stroke="#274321" stroke-width="5" />
+  <path d="M 0 16 C 286 152 341 556 0 720 L 0 16 Z" fill="#7DAD3B" fill-opacity="0.14" />
+  <line x1="182" y1="128" x2="435" y2="0" stroke="#28401D" stroke-width="10" stroke-opacity="0.56" id="paint-2" />
+  <line x1="323" y1="468" x2="580" y2="365" stroke="#28401D" stroke-width="10" stroke-opacity="0.56" id="paint-3" />
+  <line x1="145" y1="619" x2="409" y2="718" stroke="#28401D" stroke-width="10" stroke-opacity="0.56" id="paint-4" />
+  <text id="title" x="660" y="233" font-size="69" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="660 164 500 86.94" data-text-level="title">{{TITLE}}</text>
+  <text id="body-1" x="660" y="289" font-size="30" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="660 259 476 37.8">{{BODY_1}}</text>
+  <text id="body-2" x="660" y="331" font-size="30" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="660 301 476 37.8">{{BODY_2}}</text>
+  <text id="body-3" x="660" y="373" font-size="30" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="660 343 476 37.8">{{BODY_3}}</text>
+  <text id="body-4" x="660" y="415" font-size="30" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="660 385 476 37.8">{{BODY_4}}</text>
+  <text id="body-5" x="660" y="457" font-size="30" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="660 427 476 37.8">{{BODY_5}}</text>
+</svg>

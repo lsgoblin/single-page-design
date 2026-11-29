@@ -1,0 +1,29 @@
+{
+  "template_id": "split_landscape_cover",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/split_landscape_cover",
+  "preview": "preview.png",
+  "preview_kind": "svg-render",
+  "note": "原稿第 1 页静态预览，左右景片紧贴折线，标题可见。 三层景片的横移、飞入和反转缩放需时间轴。",
+  "copy": {
+    "TITLE_1_1": "弄",
+    "TITLE_1_2": "潮",
+    "TITLE_1_3": "如",
+    "TITLE_1_4": "歌",
+    "TITLE_2_1": "破",
+    "TITLE_2_2": "浪",
+    "TITLE_2_3": "前",
+    "TITLE_2_4": "行",
+    "SUBTITLE": "沿海创意协作年度汇报",
+    "SUBTITLE_EN": "COASTAL COLLABORATION REVIEW"
+  },
+  "picture_slots": {
+    "scene": "全幅场景"
+  },
+  "source": {
+    "type": "user-provided layout specifications",
+    "specification": "Distillation/08_split_landscape_cover/README.md",
+    "comparison_preview": "Distillation/08_split_landscape_cover/preview.png",
+    "original_pptx_name": "08_裂开效果《弄潮如歌 破浪前行》.pptx"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "template_id": "artifact_showcase",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/artifact_showcase",
+  "preview": "preview.png",
+  "preview_kind": "svg-render",
+  "note": "原稿第 2 页，首个展项聚焦。 五轮换位、后台卡片和 2 秒跨页平滑需要多页。",
+  "copy": {
+    "TITLE": "后母戊鼎",
+    "BODY_1": "厚重的方鼎出自殷墟。",
+    "BODY_2": "鼎口双耳高耸，鼎腹",
+    "BODY_3": "以兽面纹与回纹装饰。",
+    "BODY_4": "从纹饰与铸痕可见",
+    "BODY_5": "商代青铜工艺的规模。"
+  },
+  "picture_slots": {
+    "scene": "全幅场景",
+    "main-artifact": "按画面位置替换",
+    "next-artifact": "按画面位置替换",
+    "edge-artifact": "按画面位置替换"
+  },
+  "source": {
+    "type": "user-provided layout specifications",
+    "specification": "Distillation/01_artifact_showcase/README.md",
+    "comparison_preview": "Distillation/01_artifact_showcase/preview.png",
+    "original_pptx_name": "01_国宝次第展示高端动画效果.pptx"
+  }
+}

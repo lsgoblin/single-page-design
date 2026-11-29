@@ -1,0 +1,142 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-master="perspective_tile_grid_master" data-pptx-master-name="透视方格焦点与交替图文" data-pptx-layout="perspective_tile_grid_main" data-pptx-layout-name="透视方格焦点与交替图文">
+  <defs>
+    <clipPath id="clip-tile-1-1" clipPathUnits="userSpaceOnUse">
+      <path d="M 153.52 103.44 Q 154 90 166.8 90.64 L 221.2 93.36 Q 234 94 233.84 107.44 L 233.16 164.56 Q 233 178 219.88 177.36 L 164.12 174.64 Q 151 174 151.48 160.56 Z" />
+    </clipPath>
+    <clipPath id="clip-tile-1-2" clipPathUnits="userSpaceOnUse">
+      <path d="M 242.52 110.12 Q 243 97 256.12 97.64 L 311.88 100.36 Q 325 101 324.84 114.12 L 324.16 169.88 Q 324 183 310.56 182.36 L 253.44 179.64 Q 240 179 240.48 165.88 Z" />
+    </clipPath>
+    <clipPath id="clip-tile-1-3" clipPathUnits="userSpaceOnUse">
+      <path d="M 331.52 116.8 Q 332 104 345.44 104.64 L 402.56 107.36 Q 416 108 415.84 120.8 L 415.16 175.2 Q 415 188 401.24 187.36 L 342.76 184.64 Q 329 184 329.48 171.2 Z" />
+    </clipPath>
+    <clipPath id="clip-tile-1-4" clipPathUnits="userSpaceOnUse">
+      <path d="M 420.52 123.48 Q 421 111 434.76 111.64 L 493.24 114.36 Q 507 115 506.84 127.48 L 506.16 180.52 Q 506 193 491.92 192.36 L 432.08 189.64 Q 418 189 418.48 176.52 Z" />
+    </clipPath>
+    <clipPath id="clip-tile-1-5" clipPathUnits="userSpaceOnUse">
+      <path d="M 509.52 130.16 Q 510 118 524.08 118.64 L 583.92 121.36 Q 598 122 597.84 134.16 L 597.16 185.84 Q 597 198 582.6 197.36 L 521.4 194.64 Q 507 194 507.48 181.84 Z" />
+    </clipPath>
+    <clipPath id="clip-tile-2-1" clipPathUnits="userSpaceOnUse">
+      <path d="M 155.52 205.44 Q 156 192 168.8 192.64 L 223.2 195.36 Q 236 196 235.84 209.44 L 235.16 266.56 Q 235 280 221.88 279.36 L 166.12 276.64 Q 153 276 153.48 262.56 Z" />
+    </clipPath>
+    <clipPath id="clip-tile-2-2" clipPathUnits="userSpaceOnUse">
+      <path d="M 244.52 212.12 Q 245 199 258.12 199.64 L 313.88 202.36 Q 327 203 326.84 216.12 L 326.16 271.88 Q 326 285 312.56 284.36 L 255.44 281.64 Q 242 281 242.48 267.88 Z" />
+    </clipPath>
+    <clipPath id="clip-tile-2-3" clipPathUnits="userSpaceOnUse">
+      <path d="M 333.52 218.8 Q 334 206 347.44 206.64 L 404.56 209.36 Q 418 210 417.84 222.8 L 417.16 277.2 Q 417 290 403.24 289.36 L 344.76 286.64 Q 331 286 331.48 273.2 Z" />
+    </clipPath>
+    <clipPath id="clip-tile-2-4" clipPathUnits="userSpaceOnUse">
+      <path d="M 422.52 225.48 Q 423 213 436.76 213.64 L 495.24 216.36 Q 509 217 508.84 229.48 L 508.16 282.52 Q 508 295 493.92 294.36 L 434.08 291.64 Q 420 291 420.48 278.52 Z" />
+    </clipPath>
+    <clipPath id="clip-tile-2-5" clipPathUnits="userSpaceOnUse">
+      <path d="M 511.52 232.16 Q 512 220 526.08 220.64 L 585.92 223.36 Q 600 224 599.84 236.16 L 599.16 287.84 Q 599 300 584.6 299.36 L 523.4 296.64 Q 509 296 509.48 283.84 Z" />
+    </clipPath>
+    <clipPath id="clip-tile-3-1" clipPathUnits="userSpaceOnUse">
+      <path d="M 157.52 307.44 Q 158 294 170.8 294.64 L 225.2 297.36 Q 238 298 237.84 311.44 L 237.16 368.56 Q 237 382 223.88 381.36 L 168.12 378.64 Q 155 378 155.48 364.56 Z" />
+    </clipPath>
+    <clipPath id="clip-tile-3-2" clipPathUnits="userSpaceOnUse">
+      <path d="M 246.52 314.12 Q 247 301 260.12 301.64 L 315.88 304.36 Q 329 305 328.84 318.12 L 328.16 373.88 Q 328 387 314.56 386.36 L 257.44 383.64 Q 244 383 244.48 369.88 Z" />
+    </clipPath>
+    <clipPath id="clip-tile-3-3" clipPathUnits="userSpaceOnUse">
+      <path d="M 335.52 320.8 Q 336 308 349.44 308.64 L 406.56 311.36 Q 420 312 419.84 324.8 L 419.16 379.2 Q 419 392 405.24 391.36 L 346.76 388.64 Q 333 388 333.48 375.2 Z" />
+    </clipPath>
+    <clipPath id="clip-tile-3-4" clipPathUnits="userSpaceOnUse">
+      <path d="M 424.52 327.48 Q 425 315 438.76 315.64 L 497.24 318.36 Q 511 319 510.84 331.48 L 510.16 384.52 Q 510 397 495.92 396.36 L 436.08 393.64 Q 422 393 422.48 380.52 Z" />
+    </clipPath>
+    <clipPath id="clip-tile-3-5" clipPathUnits="userSpaceOnUse">
+      <path d="M 513.52 334.16 Q 514 322 528.08 322.64 L 587.92 325.36 Q 602 326 601.84 338.16 L 601.16 389.84 Q 601 402 586.6 401.36 L 525.4 398.64 Q 511 398 511.48 385.84 Z" />
+    </clipPath>
+    <clipPath id="clip-tile-4-1" clipPathUnits="userSpaceOnUse">
+      <path d="M 159.52 409.44 Q 160 396 172.8 396.64 L 227.2 399.36 Q 240 400 239.84 413.44 L 239.16 470.56 Q 239 484 225.88 483.36 L 170.12 480.64 Q 157 480 157.48 466.56 Z" />
+    </clipPath>
+    <clipPath id="clip-tile-4-2" clipPathUnits="userSpaceOnUse">
+      <path d="M 248.52 416.12 Q 249 403 262.12 403.64 L 317.88 406.36 Q 331 407 330.84 420.12 L 330.16 475.88 Q 330 489 316.56 488.36 L 259.44 485.64 Q 246 485 246.48 471.88 Z" />
+    </clipPath>
+    <clipPath id="clip-tile-4-3" clipPathUnits="userSpaceOnUse">
+      <path d="M 337.52 422.8 Q 338 410 351.44 410.64 L 408.56 413.36 Q 422 414 421.84 426.8 L 421.16 481.2 Q 421 494 407.24 493.36 L 348.76 490.64 Q 335 490 335.48 477.2 Z" />
+    </clipPath>
+    <clipPath id="clip-tile-4-4" clipPathUnits="userSpaceOnUse">
+      <path d="M 426.52 429.48 Q 427 417 440.76 417.64 L 499.24 420.36 Q 513 421 512.84 433.48 L 512.16 486.52 Q 512 499 497.92 498.36 L 438.08 495.64 Q 424 495 424.48 482.52 Z" />
+    </clipPath>
+    <clipPath id="clip-tile-4-5" clipPathUnits="userSpaceOnUse">
+      <path d="M 515.52 436.16 Q 516 424 530.08 424.64 L 589.92 427.36 Q 604 428 603.84 440.16 L 603.16 491.84 Q 603 504 588.6 503.36 L 527.4 500.64 Q 513 500 513.48 487.84 Z" />
+    </clipPath>
+    <clipPath id="clip-tile-5-1" clipPathUnits="userSpaceOnUse">
+      <path d="M 161.52 511.44 Q 162 498 174.8 498.64 L 229.2 501.36 Q 242 502 241.84 515.44 L 241.16 572.56 Q 241 586 227.88 585.36 L 172.12 582.64 Q 159 582 159.48 568.56 Z" />
+    </clipPath>
+    <clipPath id="clip-tile-5-2" clipPathUnits="userSpaceOnUse">
+      <path d="M 250.52 518.12 Q 251 505 264.12 505.64 L 319.88 508.36 Q 333 509 332.84 522.12 L 332.16 577.88 Q 332 591 318.56 590.36 L 261.44 587.64 Q 248 587 248.48 573.88 Z" />
+    </clipPath>
+    <clipPath id="clip-tile-5-3" clipPathUnits="userSpaceOnUse">
+      <path d="M 339.52 524.8 Q 340 512 353.44 512.64 L 410.56 515.36 Q 424 516 423.84 528.8 L 423.16 583.2 Q 423 596 409.24 595.36 L 350.76 592.64 Q 337 592 337.48 579.2 Z" />
+    </clipPath>
+    <clipPath id="clip-tile-5-4" clipPathUnits="userSpaceOnUse">
+      <path d="M 428.52 531.48 Q 429 519 442.76 519.64 L 501.24 522.36 Q 515 523 514.84 535.48 L 514.16 588.52 Q 514 601 499.92 600.36 L 440.08 597.64 Q 426 597 426.48 584.52 Z" />
+    </clipPath>
+    <clipPath id="clip-tile-5-5" clipPathUnits="userSpaceOnUse">
+      <path d="M 517.52 538.16 Q 518 526 532.08 526.64 L 591.92 529.36 Q 606 530 605.84 542.16 L 605.16 593.84 Q 605 606 590.6 605.36 L 529.4 602.64 Q 515 602 515.48 589.84 Z" />
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="1280" height="720" id="background" fill="#101C2D" data-pptx-layer="master" data-pptx-editable="false" />
+  <image id="scene" x="0" y="0" width="1280" height="720" href="../images/space-01.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="0" y="0" width="1280" height="720" fill="#000000" fill-opacity="0.82" />
+  <image id="tile-1-1" x="0" y="0" width="1280" height="720" href="../images/space-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-tile-1-1)" />
+  <path d="M 153.52 103.44 Q 154 90 166.8 90.64 L 221.2 93.36 Q 234 94 233.84 107.44 L 233.16 164.56 Q 233 178 219.88 177.36 L 164.12 174.64 Q 151 174 151.48 160.56 Z" fill="none" stroke="#B2D6E4" stroke-width="1.6" stroke-opacity="0.52" />
+  <image id="tile-1-2" x="0" y="0" width="1280" height="720" href="../images/space-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-tile-1-2)" />
+  <path d="M 242.52 110.12 Q 243 97 256.12 97.64 L 311.88 100.36 Q 325 101 324.84 114.12 L 324.16 169.88 Q 324 183 310.56 182.36 L 253.44 179.64 Q 240 179 240.48 165.88 Z" fill="none" stroke="#B2D6E4" stroke-width="1.6" stroke-opacity="0.52" />
+  <image id="tile-1-3" x="0" y="0" width="1280" height="720" href="../images/space-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-tile-1-3)" />
+  <path d="M 331.52 116.8 Q 332 104 345.44 104.64 L 402.56 107.36 Q 416 108 415.84 120.8 L 415.16 175.2 Q 415 188 401.24 187.36 L 342.76 184.64 Q 329 184 329.48 171.2 Z" fill="none" stroke="#B2D6E4" stroke-width="1.6" stroke-opacity="0.52" />
+  <image id="tile-1-4" x="0" y="0" width="1280" height="720" href="../images/space-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-tile-1-4)" />
+  <path d="M 420.52 123.48 Q 421 111 434.76 111.64 L 493.24 114.36 Q 507 115 506.84 127.48 L 506.16 180.52 Q 506 193 491.92 192.36 L 432.08 189.64 Q 418 189 418.48 176.52 Z" fill="none" stroke="#B2D6E4" stroke-width="1.6" stroke-opacity="0.52" />
+  <image id="tile-1-5" x="0" y="0" width="1280" height="720" href="../images/space-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-tile-1-5)" />
+  <path d="M 509.52 130.16 Q 510 118 524.08 118.64 L 583.92 121.36 Q 598 122 597.84 134.16 L 597.16 185.84 Q 597 198 582.6 197.36 L 521.4 194.64 Q 507 194 507.48 181.84 Z" fill="none" stroke="#B2D6E4" stroke-width="1.6" stroke-opacity="0.52" />
+  <image id="tile-2-1" x="0" y="0" width="1280" height="720" href="../images/space-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-tile-2-1)" />
+  <path d="M 155.52 205.44 Q 156 192 168.8 192.64 L 223.2 195.36 Q 236 196 235.84 209.44 L 235.16 266.56 Q 235 280 221.88 279.36 L 166.12 276.64 Q 153 276 153.48 262.56 Z" fill="none" stroke="#B2D6E4" stroke-width="1.6" stroke-opacity="0.52" />
+  <image id="tile-2-2" x="0" y="0" width="1280" height="720" href="../images/space-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-tile-2-2)" />
+  <path d="M 244.52 212.12 Q 245 199 258.12 199.64 L 313.88 202.36 Q 327 203 326.84 216.12 L 326.16 271.88 Q 326 285 312.56 284.36 L 255.44 281.64 Q 242 281 242.48 267.88 Z" fill="none" stroke="#B2D6E4" stroke-width="1.6" stroke-opacity="0.52" />
+  <image id="tile-2-3" x="0" y="0" width="1280" height="720" href="../images/space-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-tile-2-3)" />
+  <path d="M 333.52 218.8 Q 334 206 347.44 206.64 L 404.56 209.36 Q 418 210 417.84 222.8 L 417.16 277.2 Q 417 290 403.24 289.36 L 344.76 286.64 Q 331 286 331.48 273.2 Z" fill="none" stroke="#B2D6E4" stroke-width="1.6" stroke-opacity="0.52" />
+  <image id="tile-2-4" x="0" y="0" width="1280" height="720" href="../images/space-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-tile-2-4)" />
+  <path d="M 422.52 225.48 Q 423 213 436.76 213.64 L 495.24 216.36 Q 509 217 508.84 229.48 L 508.16 282.52 Q 508 295 493.92 294.36 L 434.08 291.64 Q 420 291 420.48 278.52 Z" fill="none" stroke="#B2D6E4" stroke-width="1.6" stroke-opacity="0.52" />
+  <image id="tile-2-5" x="0" y="0" width="1280" height="720" href="../images/space-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-tile-2-5)" />
+  <path d="M 511.52 232.16 Q 512 220 526.08 220.64 L 585.92 223.36 Q 600 224 599.84 236.16 L 599.16 287.84 Q 599 300 584.6 299.36 L 523.4 296.64 Q 509 296 509.48 283.84 Z" fill="none" stroke="#B2D6E4" stroke-width="1.6" stroke-opacity="0.52" />
+  <image id="tile-3-1" x="0" y="0" width="1280" height="720" href="../images/space-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-tile-3-1)" />
+  <path d="M 157.52 307.44 Q 158 294 170.8 294.64 L 225.2 297.36 Q 238 298 237.84 311.44 L 237.16 368.56 Q 237 382 223.88 381.36 L 168.12 378.64 Q 155 378 155.48 364.56 Z" fill="none" stroke="#B2D6E4" stroke-width="1.6" stroke-opacity="0.52" />
+  <image id="tile-3-2" x="0" y="0" width="1280" height="720" href="../images/space-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-tile-3-2)" />
+  <path d="M 246.52 314.12 Q 247 301 260.12 301.64 L 315.88 304.36 Q 329 305 328.84 318.12 L 328.16 373.88 Q 328 387 314.56 386.36 L 257.44 383.64 Q 244 383 244.48 369.88 Z" fill="none" stroke="#B2D6E4" stroke-width="1.6" stroke-opacity="0.52" />
+  <image id="tile-3-3" x="0" y="0" width="1280" height="720" href="../images/space-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-tile-3-3)" />
+  <path d="M 335.52 320.8 Q 336 308 349.44 308.64 L 406.56 311.36 Q 420 312 419.84 324.8 L 419.16 379.2 Q 419 392 405.24 391.36 L 346.76 388.64 Q 333 388 333.48 375.2 Z" fill="none" stroke="#B2D6E4" stroke-width="1.6" stroke-opacity="0.52" />
+  <image id="tile-3-4" x="0" y="0" width="1280" height="720" href="../images/space-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-tile-3-4)" />
+  <path d="M 424.52 327.48 Q 425 315 438.76 315.64 L 497.24 318.36 Q 511 319 510.84 331.48 L 510.16 384.52 Q 510 397 495.92 396.36 L 436.08 393.64 Q 422 393 422.48 380.52 Z" fill="none" stroke="#B2D6E4" stroke-width="1.6" stroke-opacity="0.52" />
+  <image id="tile-3-5" x="0" y="0" width="1280" height="720" href="../images/space-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-tile-3-5)" />
+  <path d="M 513.52 334.16 Q 514 322 528.08 322.64 L 587.92 325.36 Q 602 326 601.84 338.16 L 601.16 389.84 Q 601 402 586.6 401.36 L 525.4 398.64 Q 511 398 511.48 385.84 Z" fill="none" stroke="#B2D6E4" stroke-width="1.6" stroke-opacity="0.52" />
+  <image id="tile-4-1" x="0" y="0" width="1280" height="720" href="../images/space-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-tile-4-1)" />
+  <path d="M 159.52 409.44 Q 160 396 172.8 396.64 L 227.2 399.36 Q 240 400 239.84 413.44 L 239.16 470.56 Q 239 484 225.88 483.36 L 170.12 480.64 Q 157 480 157.48 466.56 Z" fill="none" stroke="#B2D6E4" stroke-width="1.6" stroke-opacity="0.52" />
+  <image id="tile-4-2" x="0" y="0" width="1280" height="720" href="../images/space-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-tile-4-2)" />
+  <path d="M 248.52 416.12 Q 249 403 262.12 403.64 L 317.88 406.36 Q 331 407 330.84 420.12 L 330.16 475.88 Q 330 489 316.56 488.36 L 259.44 485.64 Q 246 485 246.48 471.88 Z" fill="none" stroke="#B2D6E4" stroke-width="1.6" stroke-opacity="0.52" />
+  <image id="tile-4-3" x="0" y="0" width="1280" height="720" href="../images/space-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-tile-4-3)" />
+  <path d="M 337.52 422.8 Q 338 410 351.44 410.64 L 408.56 413.36 Q 422 414 421.84 426.8 L 421.16 481.2 Q 421 494 407.24 493.36 L 348.76 490.64 Q 335 490 335.48 477.2 Z" fill="none" stroke="#B2D6E4" stroke-width="1.6" stroke-opacity="0.52" />
+  <image id="tile-4-4" x="0" y="0" width="1280" height="720" href="../images/space-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-tile-4-4)" />
+  <path d="M 426.52 429.48 Q 427 417 440.76 417.64 L 499.24 420.36 Q 513 421 512.84 433.48 L 512.16 486.52 Q 512 499 497.92 498.36 L 438.08 495.64 Q 424 495 424.48 482.52 Z" fill="none" stroke="#B2D6E4" stroke-width="1.6" stroke-opacity="0.52" />
+  <image id="tile-4-5" x="0" y="0" width="1280" height="720" href="../images/space-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-tile-4-5)" />
+  <path d="M 515.52 436.16 Q 516 424 530.08 424.64 L 589.92 427.36 Q 604 428 603.84 440.16 L 603.16 491.84 Q 603 504 588.6 503.36 L 527.4 500.64 Q 513 500 513.48 487.84 Z" fill="none" stroke="#B2D6E4" stroke-width="1.6" stroke-opacity="0.52" />
+  <image id="tile-5-1" x="0" y="0" width="1280" height="720" href="../images/space-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-tile-5-1)" />
+  <path d="M 161.52 511.44 Q 162 498 174.8 498.64 L 229.2 501.36 Q 242 502 241.84 515.44 L 241.16 572.56 Q 241 586 227.88 585.36 L 172.12 582.64 Q 159 582 159.48 568.56 Z" fill="none" stroke="#B2D6E4" stroke-width="1.6" stroke-opacity="0.52" />
+  <image id="tile-5-2" x="0" y="0" width="1280" height="720" href="../images/space-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-tile-5-2)" />
+  <path d="M 250.52 518.12 Q 251 505 264.12 505.64 L 319.88 508.36 Q 333 509 332.84 522.12 L 332.16 577.88 Q 332 591 318.56 590.36 L 261.44 587.64 Q 248 587 248.48 573.88 Z" fill="none" stroke="#B2D6E4" stroke-width="1.6" stroke-opacity="0.52" />
+  <image id="tile-5-3" x="0" y="0" width="1280" height="720" href="../images/space-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-tile-5-3)" />
+  <path d="M 339.52 524.8 Q 340 512 353.44 512.64 L 410.56 515.36 Q 424 516 423.84 528.8 L 423.16 583.2 Q 423 596 409.24 595.36 L 350.76 592.64 Q 337 592 337.48 579.2 Z" fill="none" stroke="#B2D6E4" stroke-width="1.6" stroke-opacity="0.52" />
+  <image id="tile-5-4" x="0" y="0" width="1280" height="720" href="../images/space-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-tile-5-4)" />
+  <path d="M 428.52 531.48 Q 429 519 442.76 519.64 L 501.24 522.36 Q 515 523 514.84 535.48 L 514.16 588.52 Q 514 601 499.92 600.36 L 440.08 597.64 Q 426 597 426.48 584.52 Z" fill="none" stroke="#B2D6E4" stroke-width="1.6" stroke-opacity="0.52" />
+  <image id="tile-5-5" x="0" y="0" width="1280" height="720" href="../images/space-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-tile-5-5)" />
+  <path d="M 517.52 538.16 Q 518 526 532.08 526.64 L 591.92 529.36 Q 606 530 605.84 542.16 L 605.16 593.84 Q 605 606 590.6 605.36 L 529.4 602.64 Q 515 602 515.48 589.84 Z" fill="none" stroke="#B2D6E4" stroke-width="1.6" stroke-opacity="0.52" />
+  <text id="kicker" x="818" y="169" font-size="29" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="818 140 420 36.54" data-text-level="label">{{KICKER}}</text>
+  <text id="title" x="818" y="220" font-size="46" font-family="Microsoft YaHei" font-weight="700" fill="#72C8FF" text-anchor="start" data-pptx-bounds="818 174 420 57.96" data-text-level="title">{{TITLE}}</text>
+  <text id="subtitle" x="818" y="255" font-size="24" font-family="Arial" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="818 231 420 30.24" data-text-level="label">{{SUBTITLE}}</text>
+  <text id="body-1" x="818" y="311" font-size="22" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="818 289 420 27.72">{{BODY_1}}</text>
+  <text id="body-2" x="818" y="342" font-size="22" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="818 320 420 27.72">{{BODY_2}}</text>
+  <text id="body-3" x="818" y="373" font-size="22" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="818 351 420 27.72">{{BODY_3}}</text>
+  <text id="body-4" x="818" y="404" font-size="22" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="818 382 420 27.72">{{BODY_4}}</text>
+  <rect x="818" y="471" width="170" height="43" rx="18.92" fill="#157CB9" id="paint-2" />
+  <text id="tag" x="903" y="501.1" font-size="20" font-family="Arial" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="825 481.1 156 25.2">{{TAG}}</text>
+</svg>

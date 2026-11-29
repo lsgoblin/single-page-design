@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-master="floating_myth_panels_master" data-pptx-master-name="立体悬浮五图轮播" data-pptx-layout="floating_myth_panels_main" data-pptx-layout-name="立体悬浮五图轮播">
+  <defs>
+    <clipPath id="clip-far-left" clipPathUnits="userSpaceOnUse">
+      <rect x="17" y="288" width="337" height="197" rx="38" />
+    </clipPath>
+    <clipPath id="clip-far-right" clipPathUnits="userSpaceOnUse">
+      <rect x="933" y="286" width="337" height="197" rx="38" />
+    </clipPath>
+    <clipPath id="clip-near-left" clipPathUnits="userSpaceOnUse">
+      <rect x="130" y="241" width="455" height="266" rx="38" />
+    </clipPath>
+    <clipPath id="clip-near-right" clipPathUnits="userSpaceOnUse">
+      <rect x="696" y="241" width="455" height="266" rx="38" />
+    </clipPath>
+    <clipPath id="clip-main-panel" clipPathUnits="userSpaceOnUse">
+      <rect x="258" y="143" width="764" height="447" rx="56" />
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="1280" height="720" id="background" fill="#F3E8D7" data-pptx-layer="master" data-pptx-editable="false" />
+  <image id="scene" x="0" y="0" width="1280" height="720" href="../images/myth-04.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="0" y="0" width="1280" height="720" fill="#FAEAD1" fill-opacity="0.72" />
+  <path d="M -30 140 q 21 -33 53 -21 q 12 -35 47 -23 q 33 9 29 35 q 61 -16 86 16" fill="none" stroke="#F7ECDE" stroke-width="6" stroke-opacity="0.85" />
+  <path d="M 252 103 q 21 -33 53 -21 q 12 -35 47 -23 q 33 9 29 35 q 61 -16 86 16" fill="none" stroke="#F7ECDE" stroke-width="6" stroke-opacity="0.85" />
+  <path d="M 1056 112 q 21 -33 53 -21 q 12 -35 47 -23 q 33 9 29 35 q 61 -16 86 16" fill="none" stroke="#F7ECDE" stroke-width="6" stroke-opacity="0.85" />
+  <path d="M 963 617 q 21 -33 53 -21 q 12 -35 47 -23 q 33 9 29 35 q 61 -16 86 16" fill="none" stroke="#F7ECDE" stroke-width="6" stroke-opacity="0.85" />
+  <path d="M 97 680 q 21 -33 53 -21 q 12 -35 47 -23 q 33 9 29 35 q 61 -16 86 16" fill="none" stroke="#F7ECDE" stroke-width="6" stroke-opacity="0.85" />
+  <path d="M 351 667 q 21 -33 53 -21 q 12 -35 47 -23 q 33 9 29 35 q 61 -16 86 16" fill="none" stroke="#F7ECDE" stroke-width="6" stroke-opacity="0.85" />
+  <rect x="20" y="294" width="334" height="191" rx="38" fill="#000000" fill-opacity="0.23" />
+  <image id="far-left" x="17" y="288" width="337" height="197" href="../images/sunset-00.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-far-left)" />
+  <rect x="17.5" y="288.5" width="336" height="196" rx="38" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.39" fill="none" />
+  <rect x="936" y="292" width="334" height="191" rx="38" fill="#000000" fill-opacity="0.23" />
+  <image id="far-right" x="933" y="286" width="337" height="197" href="../images/space-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-far-right)" />
+  <rect x="933.5" y="286.5" width="336" height="196" rx="38" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.39" fill="none" />
+  <rect x="133" y="247" width="452" height="260" rx="38" fill="#000000" fill-opacity="0.23" />
+  <image id="near-left" x="130" y="241" width="455" height="266" href="../images/desert-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-near-left)" />
+  <rect x="130.5" y="241.5" width="454" height="265" rx="38" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.39" fill="none" />
+  <rect x="699" y="247" width="452" height="260" rx="38" fill="#000000" fill-opacity="0.23" />
+  <image id="near-right" x="696" y="241" width="455" height="266" href="../images/wall-02.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-near-right)" />
+  <rect x="696.5" y="241.5" width="454" height="265" rx="38" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.39" fill="none" />
+  <rect x="261" y="149" width="761" height="441" rx="56" fill="#000000" fill-opacity="0.23" />
+  <image id="main-panel" x="258" y="143" width="764" height="447" href="../images/myth-00.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-main-panel)" />
+  <rect x="258.5" y="143.5" width="763" height="446" rx="56" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.39" fill="none" />
+  <text id="title" x="640" y="109" font-size="58" font-family="Microsoft YaHei" font-weight="700" fill="#8B201A" text-anchor="middle" data-pptx-bounds="250 51 780 73.08" data-text-level="title">{{TITLE}}</text>
+  <text id="body-1" x="640" y="639" font-size="21" font-family="Microsoft YaHei" font-weight="400" fill="#352418" text-anchor="middle" data-pptx-bounds="262 618 756 26.46">{{BODY_1}}</text>
+  <text id="body-2" x="640" y="670" font-size="21" font-family="Microsoft YaHei" font-weight="400" fill="#352418" text-anchor="middle" data-pptx-bounds="262 649 756 26.46">{{BODY_2}}</text>
+</svg>

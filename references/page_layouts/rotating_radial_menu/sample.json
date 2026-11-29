@@ -1,0 +1,36 @@
+{
+  "template_id": "rotating_radial_menu",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/rotating_radial_menu",
+  "preview": "preview.png",
+  "preview_kind": "svg-render",
+  "note": "原稿第 2 页，五栏都已展开。 扇区从圆后移出、双圆旋转、2 秒平滑和转场音效需原多页时间轴。",
+  "copy": {
+    "NUMBER_1": "01",
+    "TITLE_1": "工作进展",
+    "EN_1": "Work Progress",
+    "NUMBER_2": "02",
+    "TITLE_2": "现存问题",
+    "EN_2": "Existing Issues",
+    "NUMBER_3": "03",
+    "TITLE_3": "经验反思",
+    "EN_3": "Experience Review",
+    "NUMBER_4": "04",
+    "TITLE_4": "工作计划",
+    "EN_4": "Work Plan",
+    "NUMBER_5": "05",
+    "TITLE_5": "支持建议",
+    "EN_5": "Suggestions"
+  },
+  "picture_slots": {
+    "scene": "全幅场景",
+    "water-ring-1": "透景，使用与底景相同画幅可保持对位",
+    "water-ring-2": "透景，使用与底景相同画幅可保持对位"
+  },
+  "source": {
+    "type": "user-provided layout specifications",
+    "specification": "Distillation/23_rotating_radial_menu/README.md",
+    "comparison_preview": "Distillation/23_rotating_radial_menu/preview.png",
+    "original_pptx_name": "23_圆形旋转放大缩小目录.pptx"
+  }
+}

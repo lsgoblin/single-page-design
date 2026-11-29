@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-master="floating_photo_lanes_master" data-pptx-master-name="十五卡片分组漂移" data-pptx-layout="floating_photo_lanes_main" data-pptx-layout-name="十五卡片分组漂移">
+  <defs>
+    <linearGradient id="field-shade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#122841" stop-opacity="0.28" />
+      <stop offset="63%" stop-color="#151B2B" stop-opacity="0.62" />
+      <stop offset="100%" stop-color="#131827" stop-opacity="0.85" />
+    </linearGradient>
+    <clipPath id="clip-lane-1-1" clipPathUnits="userSpaceOnUse">
+      <path d="M 100.06 126.3 Q 105 112 126.32 108.23 L 247.68 86.77 Q 269 83 263.8 98.21 L 234.2 184.79 Q 229 200 207.94 202.86 L 88.06 219.14 Q 67 222 71.94 207.7 Z" />
+    </clipPath>
+    <clipPath id="clip-lane-1-2" clipPathUnits="userSpaceOnUse">
+      <path d="M 374.06 100.3 Q 379 86 400.32 82.23 L 521.68 60.77 Q 543 57 537.8 72.21 L 508.2 158.79 Q 503 174 481.94 176.86 L 362.06 193.14 Q 341 196 345.94 181.7 Z" />
+    </clipPath>
+    <clipPath id="clip-lane-1-3" clipPathUnits="userSpaceOnUse">
+      <path d="M 648.06 74.3 Q 653 60 674.32 56.23 L 795.68 34.77 Q 817 31 811.8 46.21 L 782.2 132.79 Q 777 148 755.94 150.86 L 636.06 167.14 Q 615 170 619.94 155.7 Z" />
+    </clipPath>
+    <clipPath id="clip-lane-1-4" clipPathUnits="userSpaceOnUse">
+      <path d="M 922.06 48.3 Q 927 34 948.32 30.23 L 1069.68 8.77 Q 1091 5 1085.8 20.21 L 1056.2 106.79 Q 1051 122 1029.94 124.86 L 910.06 141.14 Q 889 144 893.94 129.7 Z" />
+    </clipPath>
+    <clipPath id="clip-lane-2-1" clipPathUnits="userSpaceOnUse">
+      <path d="M 56.06 340.87 Q 61 328 78.81 324.23 L 180.19 302.77 Q 198 299 192.8 312.78 L 163.2 391.22 Q 158 405 140.45 407.86 L 40.55 424.14 Q 23 427 27.94 414.13 Z" />
+    </clipPath>
+    <clipPath id="clip-lane-2-2" clipPathUnits="userSpaceOnUse">
+      <path d="M 274.06 295.87 Q 279 283 296.81 279.23 L 398.19 257.77 Q 416 254 410.8 267.78 L 381.2 346.22 Q 376 360 358.45 362.86 L 258.55 379.14 Q 241 382 245.94 369.13 Z" />
+    </clipPath>
+    <clipPath id="clip-lane-2-3" clipPathUnits="userSpaceOnUse">
+      <path d="M 492.06 250.87 Q 497 238 514.81 234.23 L 616.19 212.77 Q 634 209 628.8 222.78 L 599.2 301.22 Q 594 315 576.45 317.86 L 476.55 334.14 Q 459 337 463.94 324.13 Z" />
+    </clipPath>
+    <clipPath id="clip-lane-2-4" clipPathUnits="userSpaceOnUse">
+      <path d="M 710.06 205.87 Q 715 193 732.81 189.23 L 834.19 167.77 Q 852 164 846.8 177.78 L 817.2 256.22 Q 812 270 794.45 272.86 L 694.55 289.14 Q 677 292 681.94 279.13 Z" />
+    </clipPath>
+    <clipPath id="clip-lane-2-5" clipPathUnits="userSpaceOnUse">
+      <path d="M 928.06 160.87 Q 933 148 950.81 144.23 L 1052.19 122.77 Q 1070 119 1064.8 132.78 L 1035.2 211.22 Q 1030 225 1012.45 227.86 L 912.55 244.14 Q 895 247 899.94 234.13 Z" />
+    </clipPath>
+    <clipPath id="clip-lane-3-1" clipPathUnits="userSpaceOnUse">
+      <path d="M 63.06 552.05 Q 68 541 80.48 537.23 L 151.52 515.77 Q 164 512 158.8 523.96 L 129.2 592.04 Q 124 604 111.78 606.86 L 42.22 623.14 Q 30 626 34.94 614.95 Z" />
+    </clipPath>
+    <clipPath id="clip-lane-3-2" clipPathUnits="userSpaceOnUse">
+      <path d="M 227.06 516.05 Q 232 505 244.48 501.23 L 315.52 479.77 Q 328 476 322.8 487.96 L 293.2 556.04 Q 288 568 275.78 570.86 L 206.22 587.14 Q 194 590 198.94 578.95 Z" />
+    </clipPath>
+    <clipPath id="clip-lane-3-3" clipPathUnits="userSpaceOnUse">
+      <path d="M 391.06 480.05 Q 396 469 408.48 465.23 L 479.52 443.77 Q 492 440 486.8 451.96 L 457.2 520.04 Q 452 532 439.78 534.86 L 370.22 551.14 Q 358 554 362.94 542.95 Z" />
+    </clipPath>
+    <clipPath id="clip-lane-3-4" clipPathUnits="userSpaceOnUse">
+      <path d="M 555.06 444.05 Q 560 433 572.48 429.23 L 643.52 407.77 Q 656 404 650.8 415.96 L 621.2 484.04 Q 616 496 603.78 498.86 L 534.22 515.14 Q 522 518 526.94 506.95 Z" />
+    </clipPath>
+    <clipPath id="clip-lane-3-5" clipPathUnits="userSpaceOnUse">
+      <path d="M 719.06 408.05 Q 724 397 736.48 393.23 L 807.52 371.77 Q 820 368 814.8 379.96 L 785.2 448.04 Q 780 460 767.78 462.86 L 698.22 479.14 Q 686 482 690.94 470.95 Z" />
+    </clipPath>
+    <clipPath id="clip-lane-3-6" clipPathUnits="userSpaceOnUse">
+      <path d="M 883.06 372.05 Q 888 361 900.48 357.23 L 971.52 335.77 Q 984 332 978.8 343.96 L 949.2 412.04 Q 944 424 931.78 426.86 L 862.22 443.14 Q 850 446 854.94 434.95 Z" />
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="1280" height="720" id="background" fill="#101C2D" data-pptx-layer="master" data-pptx-editable="false" />
+  <image id="scene" x="0" y="0" width="1280" height="720" href="../images/sunset-03.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="0" y="0" width="1280" height="720" fill="url(#field-shade)" />
+  <polygon points="109,120 273,91 233,208 71,230" fill="#101518" fill-opacity="0.46" />
+  <image id="lane-1-1" x="67" y="83" width="202" height="139" href="../images/surf-00.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-lane-1-1)" />
+  <path d="M 100.06 126.3 Q 105 112 126.32 108.23 L 247.68 86.77 Q 269 83 263.8 98.21 L 234.2 184.79 Q 229 200 207.94 202.86 L 88.06 219.14 Q 67 222 71.94 207.7 Z" fill="none" stroke="#EDF5F8" stroke-width="1.5" stroke-opacity="0.61" id="paint-2" />
+  <polygon points="383,94 547,65 507,182 345,204" fill="#101518" fill-opacity="0.46" />
+  <image id="lane-1-2" x="341" y="57" width="202" height="139" href="../images/grass-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-lane-1-2)" />
+  <path d="M 374.06 100.3 Q 379 86 400.32 82.23 L 521.68 60.77 Q 543 57 537.8 72.21 L 508.2 158.79 Q 503 174 481.94 176.86 L 362.06 193.14 Q 341 196 345.94 181.7 Z" fill="none" stroke="#EDF5F8" stroke-width="1.5" stroke-opacity="0.61" id="paint-3" />
+  <polygon points="657,68 821,39 781,156 619,178" fill="#101518" fill-opacity="0.46" />
+  <image id="lane-1-3" x="615" y="31" width="202" height="139" href="../images/palace-02.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-lane-1-3)" />
+  <path d="M 648.06 74.3 Q 653 60 674.32 56.23 L 795.68 34.77 Q 817 31 811.8 46.21 L 782.2 132.79 Q 777 148 755.94 150.86 L 636.06 167.14 Q 615 170 619.94 155.7 Z" fill="none" stroke="#EDF5F8" stroke-width="1.5" stroke-opacity="0.61" id="paint-4" />
+  <polygon points="931,42 1095,13 1055,130 893,152" fill="#101518" fill-opacity="0.46" />
+  <image id="lane-1-4" x="889" y="5" width="202" height="139" href="../images/aurora-03.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-lane-1-4)" />
+  <path d="M 922.06 48.3 Q 927 34 948.32 30.23 L 1069.68 8.77 Q 1091 5 1085.8 20.21 L 1056.2 106.79 Q 1051 122 1029.94 124.86 L 910.06 141.14 Q 889 144 893.94 129.7 Z" fill="none" stroke="#EDF5F8" stroke-width="1.5" stroke-opacity="0.61" id="paint-5" />
+  <polygon points="65,336 202,307 162,413 27,435" fill="#101518" fill-opacity="0.46" />
+  <image id="lane-2-1" x="23" y="299" width="175" height="128" href="../images/wall-04.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-lane-2-1)" />
+  <path d="M 56.06 340.87 Q 61 328 78.81 324.23 L 180.19 302.77 Q 198 299 192.8 312.78 L 163.2 391.22 Q 158 405 140.45 407.86 L 40.55 424.14 Q 23 427 27.94 414.13 Z" fill="none" stroke="#EDF5F8" stroke-width="1.5" stroke-opacity="0.61" id="paint-6" />
+  <polygon points="283,291 420,262 380,368 245,390" fill="#101518" fill-opacity="0.46" />
+  <image id="lane-2-2" x="241" y="254" width="175" height="128" href="../images/desert-05.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-lane-2-2)" />
+  <path d="M 274.06 295.87 Q 279 283 296.81 279.23 L 398.19 257.77 Q 416 254 410.8 267.78 L 381.2 346.22 Q 376 360 358.45 362.86 L 258.55 379.14 Q 241 382 245.94 369.13 Z" fill="none" stroke="#EDF5F8" stroke-width="1.5" stroke-opacity="0.61" id="paint-7" />
+  <polygon points="501,246 638,217 598,323 463,345" fill="#101518" fill-opacity="0.46" />
+  <image id="lane-2-3" x="459" y="209" width="175" height="128" href="../images/flower-06.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-lane-2-3)" />
+  <path d="M 492.06 250.87 Q 497 238 514.81 234.23 L 616.19 212.77 Q 634 209 628.8 222.78 L 599.2 301.22 Q 594 315 576.45 317.86 L 476.55 334.14 Q 459 337 463.94 324.13 Z" fill="none" stroke="#EDF5F8" stroke-width="1.5" stroke-opacity="0.61" id="paint-8" />
+  <polygon points="719,201 856,172 816,278 681,300" fill="#101518" fill-opacity="0.46" />
+  <image id="lane-2-4" x="677" y="164" width="175" height="128" href="../images/sunset-07.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-lane-2-4)" />
+  <path d="M 710.06 205.87 Q 715 193 732.81 189.23 L 834.19 167.77 Q 852 164 846.8 177.78 L 817.2 256.22 Q 812 270 794.45 272.86 L 694.55 289.14 Q 677 292 681.94 279.13 Z" fill="none" stroke="#EDF5F8" stroke-width="1.5" stroke-opacity="0.61" id="paint-9" />
+  <polygon points="937,156 1074,127 1034,233 899,255" fill="#101518" fill-opacity="0.46" />
+  <image id="lane-2-5" x="895" y="119" width="175" height="128" href="../images/myth-08.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-lane-2-5)" />
+  <path d="M 928.06 160.87 Q 933 148 950.81 144.23 L 1052.19 122.77 Q 1070 119 1064.8 132.78 L 1035.2 211.22 Q 1030 225 1012.45 227.86 L 912.55 244.14 Q 895 247 899.94 234.13 Z" fill="none" stroke="#EDF5F8" stroke-width="1.5" stroke-opacity="0.61" id="paint-10" />
+  <polygon points="72,549 168,520 128,612 34,634" fill="#101518" fill-opacity="0.46" />
+  <image id="lane-3-1" x="30" y="512" width="134" height="114" href="../images/space-09.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-lane-3-1)" />
+  <path d="M 63.06 552.05 Q 68 541 80.48 537.23 L 151.52 515.77 Q 164 512 158.8 523.96 L 129.2 592.04 Q 124 604 111.78 606.86 L 42.22 623.14 Q 30 626 34.94 614.95 Z" fill="none" stroke="#EDF5F8" stroke-width="1.5" stroke-opacity="0.61" id="paint-11" />
+  <polygon points="236,513 332,484 292,576 198,598" fill="#101518" fill-opacity="0.46" />
+  <image id="lane-3-2" x="194" y="476" width="134" height="114" href="../images/grass-10.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-lane-3-2)" />
+  <path d="M 227.06 516.05 Q 232 505 244.48 501.23 L 315.52 479.77 Q 328 476 322.8 487.96 L 293.2 556.04 Q 288 568 275.78 570.86 L 206.22 587.14 Q 194 590 198.94 578.95 Z" fill="none" stroke="#EDF5F8" stroke-width="1.5" stroke-opacity="0.61" id="paint-12" />
+  <polygon points="400,477 496,448 456,540 362,562" fill="#101518" fill-opacity="0.46" />
+  <image id="lane-3-3" x="358" y="440" width="134" height="114" href="../images/surf-11.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-lane-3-3)" />
+  <path d="M 391.06 480.05 Q 396 469 408.48 465.23 L 479.52 443.77 Q 492 440 486.8 451.96 L 457.2 520.04 Q 452 532 439.78 534.86 L 370.22 551.14 Q 358 554 362.94 542.95 Z" fill="none" stroke="#EDF5F8" stroke-width="1.5" stroke-opacity="0.61" id="paint-13" />
+  <polygon points="564,441 660,412 620,504 526,526" fill="#101518" fill-opacity="0.46" />
+  <image id="lane-3-4" x="522" y="404" width="134" height="114" href="../images/palace-12.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-lane-3-4)" />
+  <path d="M 555.06 444.05 Q 560 433 572.48 429.23 L 643.52 407.77 Q 656 404 650.8 415.96 L 621.2 484.04 Q 616 496 603.78 498.86 L 534.22 515.14 Q 522 518 526.94 506.95 Z" fill="none" stroke="#EDF5F8" stroke-width="1.5" stroke-opacity="0.61" id="paint-14" />
+  <polygon points="728,405 824,376 784,468 690,490" fill="#101518" fill-opacity="0.46" />
+  <image id="lane-3-5" x="686" y="368" width="134" height="114" href="../images/wall-13.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-lane-3-5)" />
+  <path d="M 719.06 408.05 Q 724 397 736.48 393.23 L 807.52 371.77 Q 820 368 814.8 379.96 L 785.2 448.04 Q 780 460 767.78 462.86 L 698.22 479.14 Q 686 482 690.94 470.95 Z" fill="none" stroke="#EDF5F8" stroke-width="1.5" stroke-opacity="0.61" id="paint-15" />
+  <polygon points="892,369 988,340 948,432 854,454" fill="#101518" fill-opacity="0.46" />
+  <image id="lane-3-6" x="850" y="332" width="134" height="114" href="../images/desert-14.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-lane-3-6)" />
+  <path d="M 883.06 372.05 Q 888 361 900.48 357.23 L 971.52 335.77 Q 984 332 978.8 343.96 L 949.2 412.04 Q 944 424 931.78 426.86 L 862.22 443.14 Q 850 446 854.94 434.95 Z" fill="none" stroke="#EDF5F8" stroke-width="1.5" stroke-opacity="0.61" id="paint-16" />
+  <text id="verse-1-1" x="1149" y="410" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="1132.5 388 33 27.72">{{VERSE_1_1}}</text>
+  <text id="verse-1-2" x="1149" y="434" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="1132.5 412 33 27.72">{{VERSE_1_2}}</text>
+  <text id="verse-1-3" x="1149" y="458" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="1132.5 436 33 27.72">{{VERSE_1_3}}</text>
+  <text id="verse-1-4" x="1149" y="482" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="1132.5 460 33 27.72">{{VERSE_1_4}}</text>
+  <text id="verse-1-5" x="1149" y="506" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="1132.5 484 33 27.72">{{VERSE_1_5}}</text>
+  <text id="verse-1-6" x="1149" y="530" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="1132.5 508 33 27.72">{{VERSE_1_6}}</text>
+  <text id="verse-1-7" x="1149" y="554" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="1132.5 532 33 27.72">{{VERSE_1_7}}</text>
+  <text id="verse-1-8" x="1149" y="578" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="1132.5 556 33 27.72">{{VERSE_1_8}}</text>
+  <text id="verse-2-1" x="1053" y="451" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="1036.5 429 33 27.72">{{VERSE_2_1}}</text>
+  <text id="verse-2-2" x="1053" y="475" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="1036.5 453 33 27.72">{{VERSE_2_2}}</text>
+  <text id="verse-2-3" x="1053" y="499" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="1036.5 477 33 27.72">{{VERSE_2_3}}</text>
+  <text id="verse-2-4" x="1053" y="523" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="1036.5 501 33 27.72">{{VERSE_2_4}}</text>
+  <text id="verse-2-5" x="1053" y="547" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="1036.5 525 33 27.72">{{VERSE_2_5}}</text>
+  <text id="verse-2-6" x="1053" y="571" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="1036.5 549 33 27.72">{{VERSE_2_6}}</text>
+  <text id="verse-2-7" x="1053" y="595" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="1036.5 573 33 27.72">{{VERSE_2_7}}</text>
+  <text id="verse-3-1" x="957" y="471" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="940.5 449 33 27.72">{{VERSE_3_1}}</text>
+  <text id="verse-3-2" x="957" y="495" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="940.5 473 33 27.72">{{VERSE_3_2}}</text>
+  <text id="verse-3-3" x="957" y="519" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="940.5 497 33 27.72">{{VERSE_3_3}}</text>
+  <text id="verse-3-4" x="957" y="543" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="940.5 521 33 27.72">{{VERSE_3_4}}</text>
+  <text id="verse-3-5" x="957" y="567" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="940.5 545 33 27.72">{{VERSE_3_5}}</text>
+  <text id="verse-3-6" x="957" y="591" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="940.5 569 33 27.72">{{VERSE_3_6}}</text>
+  <text id="verse-3-7" x="957" y="615" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="940.5 593 33 27.72">{{VERSE_3_7}}</text>
+  <text id="verse-3-8" x="957" y="639" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="940.5 617 33 27.72">{{VERSE_3_8}}</text>
+  <text id="verse-4-1" x="861" y="483" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="844.5 461 33 27.72">{{VERSE_4_1}}</text>
+  <text id="verse-4-2" x="861" y="507" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="844.5 485 33 27.72">{{VERSE_4_2}}</text>
+  <text id="verse-4-3" x="861" y="531" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="844.5 509 33 27.72">{{VERSE_4_3}}</text>
+  <text id="verse-4-4" x="861" y="555" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="844.5 533 33 27.72">{{VERSE_4_4}}</text>
+  <text id="verse-4-5" x="861" y="579" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="844.5 557 33 27.72">{{VERSE_4_5}}</text>
+  <text id="verse-4-6" x="861" y="603" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="844.5 581 33 27.72">{{VERSE_4_6}}</text>
+  <text id="verse-4-7" x="861" y="627" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="844.5 605 33 27.72">{{VERSE_4_7}}</text>
+  <text id="verse-5-1" x="749" y="574" font-size="22" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="732.5 552 33 27.72">{{VERSE_5_1}}</text>
+  <text id="verse-5-2" x="749" y="598" font-size="22" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="732.5 576 33 27.72">{{VERSE_5_2}}</text>
+  <text id="verse-5-3" x="749" y="622" font-size="22" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="732.5 600 33 27.72">{{VERSE_5_3}}</text>
+  <text id="verse-5-4" x="749" y="646" font-size="22" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="732.5 624 33 27.72">{{VERSE_5_4}}</text>
+</svg>

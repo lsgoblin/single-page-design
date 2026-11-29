@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-master="nested_rotating_circles_master" data-pptx-master-name="同心透景圆旋转" data-pptx-layout="nested_rotating_circles_main" data-pptx-layout-name="同心透景圆旋转">
+  <defs>
+    <clipPath id="clip-circle-1" clipPathUnits="userSpaceOnUse">
+      <path d="M 735 360 A 196 196 0 1 0 1127 360 A 196 196 0 1 0 735 360 Z" />
+    </clipPath>
+    <clipPath id="clip-circle-2" clipPathUnits="userSpaceOnUse">
+      <path d="M 793 360 A 138 138 0 1 0 1069 360 A 138 138 0 1 0 793 360 Z" />
+    </clipPath>
+    <clipPath id="clip-circle-3" clipPathUnits="userSpaceOnUse">
+      <path d="M 850.5 360 A 80.5 80.5 0 1 0 1011.5 360 A 80.5 80.5 0 1 0 850.5 360 Z" />
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="1280" height="720" id="background" fill="#101C2D" data-pptx-layer="master" data-pptx-editable="false" />
+  <image id="scene" x="0" y="0" width="1280" height="720" href="../images/palace-00.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="0" y="0" width="1280" height="720" fill="#000000" fill-opacity="0.58" />
+  <image id="circle-1" x="0" y="0" width="1280" height="720" href="../images/palace-00.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-circle-1)" />
+  <circle cx="931" cy="360" r="196" fill="none" stroke="#DCC19A" stroke-width="2.7" stroke-opacity="0.76" />
+  <image id="circle-2" x="0" y="0" width="1280" height="720" href="../images/palace-02.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-circle-2)" />
+  <circle cx="931" cy="360" r="138" fill="none" stroke="#DCC19A" stroke-width="2.7" stroke-opacity="0.76" />
+  <image id="circle-3" x="0" y="0" width="1280" height="720" href="../images/palace-00.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-circle-3)" />
+  <circle cx="931" cy="360" r="80.5" fill="none" stroke="#DCC19A" stroke-width="2.7" stroke-opacity="0.76" />
+  <text id="kicker" x="190" y="185" font-size="29" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="190 156 459 36.54" data-text-level="label">{{KICKER}}</text>
+  <text id="title" x="190" y="236" font-size="46" font-family="Microsoft YaHei" font-weight="700" fill="#72C8FF" text-anchor="start" data-pptx-bounds="190 190 459 57.96" data-text-level="title">{{TITLE}}</text>
+  <text id="subtitle" x="190" y="271" font-size="24" font-family="Arial" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="190 247 459 30.24" data-text-level="label">{{SUBTITLE}}</text>
+  <text id="body-1" x="190" y="327" font-size="22" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="190 305 459 27.72">{{BODY_1}}</text>
+  <text id="body-2" x="190" y="358" font-size="22" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="190 336 459 27.72">{{BODY_2}}</text>
+  <text id="body-3" x="190" y="389" font-size="22" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="190 367 459 27.72">{{BODY_3}}</text>
+  <text id="body-4" x="190" y="420" font-size="22" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="190 398 459 27.72">{{BODY_4}}</text>
+  <rect x="190" y="487" width="170" height="43" rx="18.92" fill="#157CB9" id="paint-2" />
+  <text id="tag" x="275" y="517.1" font-size="20" font-family="Arial" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="197 497.1 156 25.2">{{TAG}}</text>
+</svg>

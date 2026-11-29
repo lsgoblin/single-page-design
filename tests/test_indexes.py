@@ -20,7 +20,7 @@ PALETTES_INDEX = REPO_ROOT / 'templates/color_palettes/color_palettes_index.json
 
 INDEX_FILES = [LAYOUTS_INDEX, STYLES_INDEX, PALETTES_INDEX]
 EXPECTED_COUNTS = {LAYOUTS_INDEX: 27, STYLES_INDEX: 36, PALETTES_INDEX: 56}
-LAYOUT_CATEGORIES = ('cover', 'toc', 'chapter', 'quote', 'data', 'comparison', 'process', 'image_text', 'team')
+LAYOUT_CATEGORIES = {'cover': 6, 'toc': 3, 'closing': 1, 'image_text': 16, 'people': 1}
 COLOR_PATTERN = re.compile(r'^#[0-9A-Fa-f]{6}$')
 
 
@@ -61,7 +61,7 @@ def test_index_paths_exist(index_path):
 
 def test_page_layout_categories_and_packages():
     layouts = load_index(LAYOUTS_INDEX)
-    assert Counter(entry['category'] for entry in layouts.values()) == dict.fromkeys(LAYOUT_CATEGORIES, 3)
+    assert Counter(entry['category'] for entry in layouts.values()) == LAYOUT_CATEGORIES
     for layout, entry in layouts.items():
         workspace = REPO_ROOT / entry['template']
         sources = workspace / 'templates'
@@ -69,7 +69,10 @@ def test_page_layout_categories_and_packages():
         assert svg.stem == '01_' + entry['page_types'][0], layout
         spec = (sources / 'design_spec.md').read_text(encoding='utf-8')
         assert f'layout_id: {layout}\n' in spec, layout
-        for picture in ET.parse(svg).iter('{http://www.w3.org/2000/svg}image'):
+        xml = ET.parse(svg)
+        pictures = {}
+        for picture in xml.iter('{http://www.w3.org/2000/svg}image'):
+            pictures[picture.get('id')] = picture
             href = picture.get('href') or picture.get('{http://www.w3.org/1999/xlink}href', '')
             if not href.startswith('data:'):
                 asset = (sources / href).resolve()
@@ -78,6 +81,10 @@ def test_page_layout_categories_and_packages():
         sample = load_index(reference)
         assert sample['template_id'] == layout
         assert (reference.parent / sample['preview']).resolve() == (REPO_ROOT / entry['preview']).resolve()
+        assert set(pictures) == sample['picture_slots'].keys(), layout
+        assert set(re.findall(r'\{\{([A-Z0-9_]+)\}\}', ''.join(xml.getroot().itertext()))) == sample['copy'].keys(), layout
+        assert sample['preview_kind'] == 'svg-render'
+        assert sample['source']['specification'].startswith('Distillation/')
 
 
 def test_image_style_ids_match_index():

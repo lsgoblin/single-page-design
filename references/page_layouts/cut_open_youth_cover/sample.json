@@ -1,0 +1,29 @@
+{
+  "template_id": "cut_open_youth_cover",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/cut_open_youth_cover",
+  "preview": "preview.png",
+  "preview_kind": "svg-render",
+  "note": "原稿第 1 页，箭头已离开画布、全部标题已显现。 箭头 4.10 秒划过、底图文字填充揭幕和十字浮现需要时间轴。",
+  "copy": {
+    "TITLE_1_1": "致",
+    "TITLE_1_2": "青",
+    "TITLE_1_3": "春",
+    "TITLE_2_1": "我",
+    "TITLE_2_2": "们",
+    "TITLE_2_3": "终",
+    "TITLE_2_4": "将",
+    "TITLE_2_5": "逝",
+    "TITLE_2_6": "去",
+    "TITLE_2_7": "的"
+  },
+  "picture_slots": {
+    "scene": "全幅场景"
+  },
+  "source": {
+    "type": "user-provided layout specifications",
+    "specification": "Distillation/21_cut_open_youth_cover/README.md",
+    "comparison_preview": "Distillation/21_cut_open_youth_cover/preview.png",
+    "original_pptx_name": "21_画面剪开动画创意ppt《致青春》.pptx"
+  }
+}

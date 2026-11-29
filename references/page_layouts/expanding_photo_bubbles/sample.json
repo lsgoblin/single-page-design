@@ -1,0 +1,38 @@
+{
+  "template_id": "expanding_photo_bubbles",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/expanding_photo_bubbles",
+  "preview": "preview.png",
+  "preview_kind": "svg-render",
+  "note": "原稿第 1 页，右端主题圆为活动图。 气泡玻璃高光重绘为原生描边和弧线，逐次放大及左右换序需要多页。",
+  "copy": {
+    "KICKER": "ONE",
+    "TITLE": "自我认知",
+    "SUBTITLE": "明确“我是谁”",
+    "FOOT_1": "FIELD NOTES",
+    "FOOT_2": "MAPPING OUR STRENGTHS",
+    "FOOT_3": "KNOW YOURSELF",
+    "BODY_1": "自我认知从留意日常决定开始。",
+    "BODY_2": "记录哪些场景让自己专注，",
+    "BODY_3": "并回看影响表现的环境。",
+    "BODY_4": "与同事分享这一观察，",
+    "BODY_5": "用具体反馈调整下一步。",
+    "BODY_B_1": "图像记录五个不同视角。",
+    "BODY_B_2": "每一个视角都可以引出",
+    "BODY_B_3": "独立的一组思考与行动。"
+  },
+  "picture_slots": {
+    "scene": "全幅场景",
+    "bubble-1": "按画面位置替换",
+    "bubble-2": "按画面位置替换",
+    "bubble-3": "按画面位置替换",
+    "bubble-4": "按画面位置替换",
+    "bubble-5": "按画面位置替换"
+  },
+  "source": {
+    "type": "user-provided layout specifications",
+    "specification": "Distillation/18_expanding_photo_bubbles/README.md",
+    "comparison_preview": "Distillation/18_expanding_photo_bubbles/preview.png",
+    "original_pptx_name": "18_PPT气泡调换位置图片放大排版.pptx"
+  }
+}

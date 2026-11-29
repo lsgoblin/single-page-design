@@ -10,7 +10,7 @@
 
 配色可由图、描述或显式色卡自动匹配。完整单页 PPT 还需要结构参考、模板来源与实际上页的文案；明确选好模板时可直接使用它的结构，不用额外上传图片。不注册模板、不编辑源 PPTX、不生成多页演示。图片模式不制作可交互网页。
 
-受支持的模板可以用 `python scripts/single_page.py compose request.json <包外新目录>` 生成 PPTX、同源 PNG、可修改的 SVG 源工作区和决策记录；模板范围与请求示例见[单页工作流](workflows/single-page.md#从设计输入生成整页)。
+27 个注册版式都可以用 `python scripts/single_page.py compose request.json <包外新目录>` 生成 PPTX、同源 PNG、可修改的 SVG 源工作区和决策记录。请求示例见[单页工作流](workflows/single-page.md#从设计输入生成整页)。
 
 图片排版可用 `python scripts/image_layout.py input.json --output-dir <新目录>`。模板、文案字段和焦点框见[图片排版工作流](workflows/image-layout.md)。
 
@@ -42,7 +42,7 @@ ln -s "<本包绝对路径>" ~/.dsh/skills/single-page-design
 
 ## 资源
 
-- [版式库](templates/page_layouts/README.md)：九类各 3 个，共 27 个单页版式。原型在 `templates/page_layouts/`，样张在 `references/page_layouts/`。历史三维或多状态样张不改变单页交付范围。
+- 从 Distillation 重建的 27 个可编辑单页版式，涵盖封面、目录、图文、致谢和姓名云。各版式规格记录采用的静态状态和原动态效果。[版式库](templates/page_layouts/README.md)
 - [模板索引与契约](templates/README.md)：还包含 36 个图片改造风格和共用配色的发现入口；样张只作参考，不替代用户素材或文案。
 - [样张及来源](references/README.md)：包括配色和字体资料。可直接查看 [56 组色卡](references/color_palettes/overview.svg) 和 [字体与字号规范](references/typography.md)。
 

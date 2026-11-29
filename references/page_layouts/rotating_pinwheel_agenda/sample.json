@@ -1,0 +1,33 @@
+{
+  "template_id": "rotating_pinwheel_agenda",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/rotating_pinwheel_agenda",
+  "preview": "preview.png",
+  "preview_kind": "svg-render",
+  "note": "原稿第 2 页，第二进度点和编号 02 活动。 轮轴旋转、亮点跳转及章节文案换位需要连续幻灯片。",
+  "copy": {
+    "TITLE": "存在的问题与不足",
+    "BODY_1": "从流程回顾问题的成因，",
+    "BODY_2": "将阻碍拆成可验证的事项。",
+    "BODY_3": "结合下一阶段的目标，",
+    "BODY_4": "逐项明确负责人和验收方式。",
+    "PAGE_NUMBER": "02"
+  },
+  "picture_slots": {
+    "scene": "全幅场景",
+    "blade-1": "透景，使用与底景相同画幅可保持对位",
+    "blade-2": "透景，使用与底景相同画幅可保持对位",
+    "blade-3": "透景，使用与底景相同画幅可保持对位",
+    "blade-4": "透景，使用与底景相同画幅可保持对位",
+    "blade-5": "透景，使用与底景相同画幅可保持对位",
+    "blade-6": "透景，使用与底景相同画幅可保持对位",
+    "blade-7": "透景，使用与底景相同画幅可保持对位",
+    "blade-8": "透景，使用与底景相同画幅可保持对位"
+  },
+  "source": {
+    "type": "user-provided layout specifications",
+    "specification": "Distillation/20_rotating_pinwheel_agenda/README.md",
+    "comparison_preview": "Distillation/20_rotating_pinwheel_agenda/preview.png",
+    "original_pptx_name": "20_工作总结过渡页-大风车旋转效果.pptx"
+  }
+}

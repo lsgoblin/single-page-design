@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-master="ocean_thanks_video_master" data-pptx-master-name="海浪视频致谢页" data-pptx-layout="ocean_thanks_video_main" data-pptx-layout-name="海浪视频致谢页">
+  <defs>
+    <linearGradient id="surf-shade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#10282B" stop-opacity="0.02" />
+      <stop offset="54%" stop-color="#10282B" stop-opacity="0.54" />
+      <stop offset="100%" stop-color="#10282B" stop-opacity="0.21" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1280" height="720" id="background" fill="#101C2D" data-pptx-layer="master" data-pptx-editable="false" />
+  <image id="scene" x="0" y="0" width="1280" height="720" href="../images/surf-01.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="0" y="0" width="1280" height="720" fill="url(#surf-shade)" />
+  <text id="title-shadow" x="644" y="468" font-size="208" font-family="Arial" font-weight="700" fill="#163D40" text-anchor="middle" fill-opacity="0.58" data-pptx-bounds="129 260 1030 262.08">{{TITLE}}</text>
+  <text id="title" x="635" y="456" font-size="208" font-family="Arial" font-weight="700" fill="#F8F5E6" text-anchor="middle" data-pptx-bounds="120 248 1030 262.08" data-text-level="title">{{TITLE}}</text>
+  <line x1="242" y1="501" x2="1037" y2="501" stroke="#D1E4DA" stroke-width="2" id="paint-2" />
+</svg>

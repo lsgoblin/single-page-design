@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-master="rotating_teardrops_master" data-pptx-master-name="水滴形组旋转揭景" data-pptx-layout="rotating_teardrops_main" data-pptx-layout-name="水滴形组旋转揭景">
+  <defs>
+    <linearGradient id="wall-shade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B161C" stop-opacity="0.79" />
+      <stop offset="63%" stop-color="#0B161C" stop-opacity="0.57" />
+      <stop offset="100%" stop-color="#0B161C" stop-opacity="0.27" />
+    </linearGradient>
+    <clipPath id="clip-drop-1" clipPathUnits="userSpaceOnUse">
+      <path d="M 650 360 C 747 295 832 121 1015 99 C 1131 89 1227 192 1280 283 L 1280 409 C 1176 505 1083 624 976 602 C 831 589 744 462 650 360 Z" />
+    </clipPath>
+    <clipPath id="clip-drop-2" clipPathUnits="userSpaceOnUse">
+      <path d="M 1027 0 L 1280 0 L 1280 363 C 1137 336 960 291 1027 0 Z" />
+    </clipPath>
+    <clipPath id="clip-drop-3" clipPathUnits="userSpaceOnUse">
+      <path d="M 995 720 C 927 605 968 508 1083 454 C 1142 425 1210 415 1280 391 L 1280 720 Z" />
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="1280" height="720" id="background" fill="#101C2D" data-pptx-layer="master" data-pptx-editable="false" />
+  <image id="scene" x="0" y="0" width="1280" height="720" href="../images/wall-01.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="0" y="0" width="1280" height="720" fill="url(#wall-shade)" />
+  <image id="drop-1" x="0" y="0" width="1280" height="720" href="../images/wall-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-drop-1)" />
+  <path d="M 650 360 C 747 295 832 121 1015 99 C 1131 89 1227 192 1280 283 L 1280 409 C 1176 505 1083 624 976 602 C 831 589 744 462 650 360 Z" fill="none" stroke="#F1F8FD" stroke-width="5" stroke-opacity="0.89" />
+  <image id="drop-2" x="0" y="0" width="1280" height="720" href="../images/wall-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-drop-2)" />
+  <path d="M 1027 0 L 1280 0 L 1280 363 C 1137 336 960 291 1027 0 Z" fill="none" stroke="#F1F8FD" stroke-width="5" stroke-opacity="0.89" />
+  <image id="drop-3" x="0" y="0" width="1280" height="720" href="../images/wall-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-drop-3)" />
+  <path d="M 995 720 C 927 605 968 508 1083 454 C 1142 425 1210 415 1280 391 L 1280 720 Z" fill="none" stroke="#F1F8FD" stroke-width="5" stroke-opacity="0.89" />
+  <text id="watermark" x="185" y="150" font-size="63" font-family="Arial" font-weight="700" fill="#FFFFFF" text-anchor="start" fill-opacity="0.17" data-pptx-bounds="185 87 448 79.38">{{WATERMARK}}</text>
+  <text id="kicker" x="185" y="184" font-size="29" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="185 155 448 36.54" data-text-level="label">{{KICKER}}</text>
+  <text id="title" x="185" y="235" font-size="46" font-family="Microsoft YaHei" font-weight="700" fill="#72C8FF" text-anchor="start" data-pptx-bounds="185 189 448 57.96" data-text-level="title">{{TITLE}}</text>
+  <text id="subtitle" x="185" y="270" font-size="24" font-family="Arial" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="185 246 448 30.24" data-text-level="label">{{SUBTITLE}}</text>
+  <text id="body-1" x="185" y="326" font-size="22" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="185 304 448 27.72">{{BODY_1}}</text>
+  <text id="body-2" x="185" y="357" font-size="22" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="185 335 448 27.72">{{BODY_2}}</text>
+  <text id="body-3" x="185" y="388" font-size="22" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="185 366 448 27.72">{{BODY_3}}</text>
+  <text id="body-4" x="185" y="419" font-size="22" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="185 397 448 27.72">{{BODY_4}}</text>
+  <rect x="185" y="486" width="170" height="43" rx="18.92" fill="#157CB9" id="paint-2" />
+  <text id="tag" x="270" y="516.1" font-size="20" font-family="Arial" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="192 496.1 156 25.2">{{TAG}}</text>
+</svg>

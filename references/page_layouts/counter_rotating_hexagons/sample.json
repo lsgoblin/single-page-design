@@ -1,0 +1,26 @@
+{
+  "template_id": "counter_rotating_hexagons",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/counter_rotating_hexagons",
+  "preview": "preview.png",
+  "preview_kind": "svg-render",
+  "note": "原稿第 3 页，外框约 240°、内窗约 120°。 以不同大小的原生裁切保留对位；两轮反转和前后文换场需要五页平滑。",
+  "copy": {
+    "STEP": "THREE",
+    "TITLE": "目标设定",
+    "SUBTITLE": "确定“去哪里”",
+    "BODY_1": "SET A DIRECTION",
+    "BODY_2": "MAKE A FIRST MOVE",
+    "BODY_3": "REVIEW THE RESULT"
+  },
+  "picture_slots": {
+    "scene": "全幅场景",
+    "hex-window": "透景，使用与底景相同画幅可保持对位"
+  },
+  "source": {
+    "type": "user-provided layout specifications",
+    "specification": "Distillation/26_counter_rotating_hexagons/README.md",
+    "comparison_preview": "Distillation/26_counter_rotating_hexagons/preview.png",
+    "original_pptx_name": "26_圆角六边形旋转动画效果.pptx"
+  }
+}

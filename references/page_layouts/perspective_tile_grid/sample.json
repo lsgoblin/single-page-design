@@ -1,0 +1,52 @@
+{
+  "template_id": "perspective_tile_grid",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/perspective_tile_grid",
+  "preview": "preview.png",
+  "preview_kind": "svg-render",
+  "note": "原稿第 2 页，透视格位于左侧，说明为地球。 用可编辑的梯形裁切框近似三维相机；缩放淡入与逐页交换需多页。",
+  "copy": {
+    "KICKER": "地球",
+    "TITLE": "生命的蓝色摇篮",
+    "SUBTITLE": "The Blue Cradle of Life",
+    "BODY_1": "地球的大气和水共同调节温度，",
+    "BODY_2": "从海洋深处到大陆边缘，",
+    "BODY_3": "不同环境孕育了丰盛的生命。",
+    "BODY_4": "这些系统不断交换能量和物质。",
+    "TAG": "PLANETS"
+  },
+  "picture_slots": {
+    "scene": "全幅场景",
+    "tile-1-1": "透景，使用与底景相同画幅可保持对位",
+    "tile-1-2": "透景，使用与底景相同画幅可保持对位",
+    "tile-1-3": "透景，使用与底景相同画幅可保持对位",
+    "tile-1-4": "透景，使用与底景相同画幅可保持对位",
+    "tile-1-5": "透景，使用与底景相同画幅可保持对位",
+    "tile-2-1": "透景，使用与底景相同画幅可保持对位",
+    "tile-2-2": "透景，使用与底景相同画幅可保持对位",
+    "tile-2-3": "透景，使用与底景相同画幅可保持对位",
+    "tile-2-4": "透景，使用与底景相同画幅可保持对位",
+    "tile-2-5": "透景，使用与底景相同画幅可保持对位",
+    "tile-3-1": "透景，使用与底景相同画幅可保持对位",
+    "tile-3-2": "透景，使用与底景相同画幅可保持对位",
+    "tile-3-3": "透景，使用与底景相同画幅可保持对位",
+    "tile-3-4": "透景，使用与底景相同画幅可保持对位",
+    "tile-3-5": "透景，使用与底景相同画幅可保持对位",
+    "tile-4-1": "透景，使用与底景相同画幅可保持对位",
+    "tile-4-2": "透景，使用与底景相同画幅可保持对位",
+    "tile-4-3": "透景，使用与底景相同画幅可保持对位",
+    "tile-4-4": "透景，使用与底景相同画幅可保持对位",
+    "tile-4-5": "透景，使用与底景相同画幅可保持对位",
+    "tile-5-1": "透景，使用与底景相同画幅可保持对位",
+    "tile-5-2": "透景，使用与底景相同画幅可保持对位",
+    "tile-5-3": "透景，使用与底景相同画幅可保持对位",
+    "tile-5-4": "透景，使用与底景相同画幅可保持对位",
+    "tile-5-5": "透景，使用与底景相同画幅可保持对位"
+  },
+  "source": {
+    "type": "user-provided layout specifications",
+    "specification": "Distillation/11_perspective_tile_grid/README.md",
+    "comparison_preview": "Distillation/11_perspective_tile_grid/preview.png",
+    "original_pptx_name": "11_正方形透视平滑过渡页切换.pptx"
+  }
+}

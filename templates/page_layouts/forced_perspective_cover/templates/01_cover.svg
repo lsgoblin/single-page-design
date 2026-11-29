@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-master="forced_perspective_cover_master" data-pptx-master-name="裸眼 3D 透视封面" data-pptx-layout="forced_perspective_cover_main" data-pptx-layout-name="裸眼 3D 透视封面">
+  <defs>
+    <linearGradient id="platform-scrim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E2A24" stop-opacity="0.57" />
+      <stop offset="39%" stop-color="#252423" stop-opacity="0.42" />
+      <stop offset="70%" stop-color="#1C1E21" stop-opacity="0.02" />
+      <stop offset="100%" stop-color="#1C1E21" stop-opacity="0.17" />
+    </linearGradient>
+    <clipPath id="clip-platform-view" clipPathUnits="userSpaceOnUse">
+      <polygon points="142,720 323,600 965,600 1149,720" />
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="1280" height="720" id="background" fill="#101C2D" data-pptx-layer="master" data-pptx-editable="false" />
+  <image id="scene" x="0" y="0" width="1280" height="720" href="../images/sunset-07.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="0" y="0" width="1280" height="720" fill="url(#platform-scrim)" />
+  <polygon points="0,693 252,574 1000,574 1280,688 1280,720 0,720" fill="#ECE3D5" />
+  <polygon points="95,712 303,594 971,594 1194,712" fill="#392C2D" />
+  <image id="platform-view" x="142" y="600" width="1007" height="120" href="../images/desert-03.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-platform-view)" />
+  <line x1="321" y1="595" x2="967" y2="595" stroke="#C4B7A5" stroke-width="4" id="paint-2" />
+  <image id="foreground-team" x="296" y="134" width="612" height="580" href="../images/original-field-team.png" preserveAspectRatio="xMidYMid slice" />
+  <text id="title" x="186" y="212" font-size="208" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="186 4 462 262.08" data-text-level="title">{{TITLE}}</text>
+  <text id="title-right" x="627" y="128" font-size="89" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="627 39 375 112.14">{{TITLE_RIGHT}}</text>
+  <text id="subtitle" x="78" y="389" font-size="96" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="78 293 492 120.96" data-text-level="label">{{SUBTITLE}}</text>
+  <text id="kicker" x="906" y="220" font-size="76" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="906 144 310 95.76">{{KICKER}}</text>
+  <rect x="1021" y="49" width="192" height="52" rx="22.88" fill="#9F4B2E" id="paint-3" />
+  <text id="badge" x="1117" y="85.4" font-size="20" font-family="Arial" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="1028 65.4 178 25.2">{{BADGE}}</text>
+</svg>

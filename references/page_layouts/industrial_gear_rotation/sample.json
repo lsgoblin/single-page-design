@@ -1,0 +1,26 @@
+{
+  "template_id": "industrial_gear_rotation",
+  "mode": "ppt-layout",
+  "template": "templates/page_layouts/industrial_gear_rotation",
+  "preview": "preview.png",
+  "preview_kind": "svg-render",
+  "note": "原稿第 3 页，第二次工业革命、电气时代，齿轮约 90°。 画外轮齿、四页旋转和自动平滑仅记录；可见轮齿与内轮以独立轮廓重建。",
+  "copy": {
+    "WATERMARK": "TWO",
+    "KICKER": "第二次工业革命",
+    "TITLE": "电气时代",
+    "BODY_1": "集中式发电让能源进入街道、住宅和工厂。",
+    "BODY_2": "电机使生产线重新安排动力与空间。",
+    "BODY_3": "照明、通信和城市交通也随之发生变化。"
+  },
+  "picture_slots": {
+    "scene": "全幅场景",
+    "wheel": "透景，使用与底景相同画幅可保持对位"
+  },
+  "source": {
+    "type": "user-provided layout specifications",
+    "specification": "Distillation/16_industrial_gear_rotation/README.md",
+    "comparison_preview": "Distillation/16_industrial_gear_rotation/preview.png",
+    "original_pptx_name": "16_丝滑齿轮转动效果+内容展示《工业革命》升级版.pptx"
+  }
+}

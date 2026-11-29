@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-master="cuisine_ring_carousel_master" data-pptx-master-name="八大菜系环形轮播" data-pptx-layout="cuisine_ring_carousel_main" data-pptx-layout-name="八大菜系环形轮播">
+  <defs>
+    <linearGradient id="restaurant-shade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#180B06" stop-opacity="0.66" />
+      <stop offset="55%" stop-color="#210D09" stop-opacity="0.51" />
+      <stop offset="100%" stop-color="#130D0C" stop-opacity="0.37" />
+    </linearGradient>
+    <clipPath id="clip-dish-01" clipPathUnits="userSpaceOnUse">
+      <ellipse cx="64.5" cy="160.5" rx="52.5" ry="39.5" />
+    </clipPath>
+    <clipPath id="clip-dish-02" clipPathUnits="userSpaceOnUse">
+      <ellipse cx="205" cy="154.5" rx="86" ry="48.5" />
+    </clipPath>
+    <clipPath id="clip-dish-03" clipPathUnits="userSpaceOnUse">
+      <ellipse cx="430" cy="175.5" rx="156" ry="118.5" />
+    </clipPath>
+    <clipPath id="clip-dish-04" clipPathUnits="userSpaceOnUse">
+      <ellipse cx="357" cy="389.5" rx="78" ry="52.5" />
+    </clipPath>
+    <clipPath id="clip-dish-05" clipPathUnits="userSpaceOnUse">
+      <ellipse cx="307.5" cy="531" rx="83.5" ry="47" />
+    </clipPath>
+    <clipPath id="clip-dish-06" clipPathUnits="userSpaceOnUse">
+      <ellipse cx="217.5" cy="622" rx="88.5" ry="52" />
+    </clipPath>
+    <clipPath id="clip-dish-07" clipPathUnits="userSpaceOnUse">
+      <ellipse cx="93.5" cy="573" rx="84.5" ry="53" />
+    </clipPath>
+    <clipPath id="clip-dish-08" clipPathUnits="userSpaceOnUse">
+      <ellipse cx="51" cy="410.5" rx="51" ry="40.5" />
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="1280" height="720" id="background" fill="#101C2D" data-pptx-layer="master" data-pptx-editable="false" />
+  <image id="scene" x="0" y="0" width="1280" height="720" href="../images/cuisine-00.jpg" preserveAspectRatio="xMidYMid slice" />
+  <rect x="0" y="0" width="1280" height="720" fill="url(#restaurant-shade)" />
+  <ellipse cx="64.5" cy="163.5" rx="52.5" ry="39.5" fill="#160A07" fill-opacity="0.55" />
+  <image id="dish-01" x="12" y="121" width="105" height="79" href="../images/cuisine-01.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-dish-01)" />
+  <ellipse cx="64.5" cy="160.5" rx="51.5" ry="38.5" stroke="#F5DAB4" stroke-width="2" fill="none" stroke-opacity="0.64" />
+  <ellipse cx="205" cy="157.5" rx="86" ry="48.5" fill="#160A07" fill-opacity="0.55" />
+  <image id="dish-02" x="119" y="106" width="172" height="97" href="../images/cuisine-02.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-dish-02)" />
+  <ellipse cx="205" cy="154.5" rx="85" ry="47.5" stroke="#F5DAB4" stroke-width="2" fill="none" stroke-opacity="0.64" />
+  <ellipse cx="430" cy="178.5" rx="156" ry="118.5" fill="#160A07" fill-opacity="0.55" />
+  <image id="dish-03" x="274" y="57" width="312" height="237" href="../images/cuisine-03.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-dish-03)" />
+  <ellipse cx="430" cy="175.5" rx="155" ry="117.5" stroke="#F5DAB4" stroke-width="2" fill="none" stroke-opacity="0.64" id="paint-2" />
+  <ellipse cx="357" cy="392.5" rx="78" ry="52.5" fill="#160A07" fill-opacity="0.55" />
+  <image id="dish-04" x="279" y="337" width="156" height="105" href="../images/cuisine-04.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-dish-04)" />
+  <ellipse cx="357" cy="389.5" rx="77" ry="51.5" stroke="#F5DAB4" stroke-width="2" fill="none" stroke-opacity="0.64" />
+  <ellipse cx="307.5" cy="534" rx="83.5" ry="47" fill="#160A07" fill-opacity="0.55" />
+  <image id="dish-05" x="224" y="484" width="167" height="94" href="../images/cuisine-05.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-dish-05)" />
+  <ellipse cx="307.5" cy="531" rx="82.5" ry="46" stroke="#F5DAB4" stroke-width="2" fill="none" stroke-opacity="0.64" />
+  <ellipse cx="217.5" cy="625" rx="88.5" ry="52" fill="#160A07" fill-opacity="0.55" />
+  <image id="dish-06" x="129" y="570" width="177" height="104" href="../images/cuisine-06.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-dish-06)" />
+  <ellipse cx="217.5" cy="622" rx="87.5" ry="51" stroke="#F5DAB4" stroke-width="2" fill="none" stroke-opacity="0.64" />
+  <ellipse cx="93.5" cy="576" rx="84.5" ry="53" fill="#160A07" fill-opacity="0.55" />
+  <image id="dish-07" x="9" y="520" width="169" height="106" href="../images/cuisine-07.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-dish-07)" />
+  <ellipse cx="93.5" cy="573" rx="83.5" ry="52" stroke="#F5DAB4" stroke-width="2" fill="none" stroke-opacity="0.64" />
+  <ellipse cx="51" cy="413.5" rx="51" ry="40.5" fill="#160A07" fill-opacity="0.55" />
+  <image id="dish-08" x="0" y="370" width="102" height="81" href="../images/cuisine-08.jpg" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-dish-08)" />
+  <ellipse cx="51" cy="410.5" rx="50" ry="39.5" stroke="#F5DAB4" stroke-width="2" fill="none" stroke-opacity="0.64" />
+  <text id="ring-title-1" x="128" y="332" font-size="104" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="6.5 228 243 131.04">{{RING_TITLE_1}}</text>
+  <text id="ring-title-2" x="128" y="443" font-size="104" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-bounds="6.5 339 243 131.04">{{RING_TITLE_2}}</text>
+  <text id="title" x="625" y="228" font-size="53" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="625 175 441 66.78" data-text-level="title">{{TITLE}}</text>
+  <text id="body-1" x="625" y="276" font-size="29" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="625 247 470 36.54">{{BODY_1}}</text>
+  <text id="body-2" x="625" y="315" font-size="29" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="625 286 470 36.54">{{BODY_2}}</text>
+  <text id="body-3" x="625" y="354" font-size="29" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="625 325 470 36.54">{{BODY_3}}</text>
+  <text id="body-4" x="625" y="393" font-size="29" font-family="Microsoft YaHei" font-weight="400" fill="#FFFFFF" text-anchor="start" data-pptx-bounds="625 364 470 36.54">{{BODY_4}}</text>
+</svg>

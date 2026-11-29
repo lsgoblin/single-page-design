@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-master="assembling_name_cloud_master" data-pptx-master-name="十八姓名汇集" data-pptx-layout="assembling_name_cloud_main" data-pptx-layout-name="十八姓名汇集">
+  <rect x="0" y="0" width="1280" height="720" id="background" fill="#C6DEB9" data-pptx-layer="master" data-pptx-editable="false" />
+  <text id="name-01" x="657" y="425" font-size="118" font-family="Microsoft YaHei" font-weight="700" fill="#142214" text-anchor="middle" data-pptx-bounds="534.5 307 245 148.68" data-text-level="title">{{NAME_01}}</text>
+  <text id="name-02" x="379" y="450" font-size="92" font-family="Microsoft YaHei" font-weight="700" fill="#142214" text-anchor="middle" data-pptx-bounds="264 358 230 115.92">{{NAME_02}}</text>
+  <text id="name-03" x="887" y="274" font-size="76" font-family="Microsoft YaHei" font-weight="700" fill="#142214" text-anchor="middle" data-pptx-bounds="801 198 172 95.76">{{NAME_03}}</text>
+  <text id="name-04" x="894" y="496" font-size="67" font-family="Microsoft YaHei" font-weight="400" fill="#142214" text-anchor="middle" data-pptx-bounds="784 429 220 84.42">{{NAME_04}}</text>
+  <text id="name-05" x="570" y="272" font-size="62" font-family="Microsoft YaHei" font-weight="400" fill="#142214" text-anchor="middle" data-pptx-bounds="467 210 206 78.12">{{NAME_05}}</text>
+  <text id="name-06" x="663" y="570" font-size="62" font-family="Microsoft YaHei" font-weight="400" fill="#142214" text-anchor="middle" data-pptx-bounds="559 508 208 78.12">{{NAME_06}}</text>
+  <text id="name-07" x="452" y="183" font-size="48" font-family="Microsoft YaHei" font-weight="400" fill="#142214" text-anchor="middle" data-pptx-bounds="400 135 104 60.48">{{NAME_07}}</text>
+  <text id="name-08" x="630" y="146" font-size="40" font-family="Microsoft YaHei" font-weight="400" fill="#142214" text-anchor="middle" data-pptx-bounds="562 106 136 50.4">{{NAME_08}}</text>
+  <text id="name-09" x="752" y="174" font-size="34" font-family="Microsoft YaHei" font-weight="400" fill="#142214" text-anchor="middle" data-pptx-bounds="695.5 140 113 42.84">{{NAME_09}}</text>
+  <text id="name-10" x="404" y="311" font-size="36" font-family="Microsoft YaHei" font-weight="400" fill="#142214" text-anchor="middle" data-pptx-bounds="341.5 275 125 45.36">{{NAME_10}}</text>
+  <text id="name-11" x="735" y="292" font-size="36" font-family="Microsoft YaHei" font-weight="400" fill="#142214" text-anchor="middle" data-pptx-bounds="693 256 84 45.36">{{NAME_11}}</text>
+  <text id="name-12" x="987" y="320" font-size="35" font-family="Microsoft YaHei" font-weight="400" fill="#142214" text-anchor="middle" data-pptx-bounds="945.5 285 83 44.1">{{NAME_12}}</text>
+  <text id="name-13" x="936" y="390" font-size="43" font-family="Microsoft YaHei" font-weight="400" fill="#142214" text-anchor="middle" data-pptx-bounds="867.5 347 137 54.18">{{NAME_13}}</text>
+  <text id="name-14" x="544" y="493" font-size="46" font-family="Microsoft YaHei" font-weight="400" fill="#142214" text-anchor="middle" data-pptx-bounds="488.5 447 111 57.96">{{NAME_14}}</text>
+  <text id="name-15" x="680" y="473" font-size="35" font-family="Microsoft YaHei" font-weight="400" fill="#142214" text-anchor="middle" data-pptx-bounds="637 438 86 44.1">{{NAME_15}}</text>
+  <text id="name-16" x="463" y="554" font-size="40" font-family="Microsoft YaHei" font-weight="400" fill="#142214" text-anchor="middle" data-pptx-bounds="390.5 514 145 50.4">{{NAME_16}}</text>
+  <text id="name-17" x="855" y="565" font-size="40" font-family="Microsoft YaHei" font-weight="400" fill="#142214" text-anchor="middle" data-pptx-bounds="804.5 525 101 50.4">{{NAME_17}}</text>
+  <text id="name-18" x="681" y="650" font-size="36" font-family="Microsoft YaHei" font-weight="400" fill="#142214" text-anchor="middle" data-pptx-bounds="607.5 614 147 45.36">{{NAME_18}}</text>
+</svg>
